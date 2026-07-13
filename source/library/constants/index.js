@@ -48,3 +48,43 @@ export const commentedDirectives = /** @type {const} */ ([
 ]);
 /** @public */
 export const commentedDirectivesSet = new Set(commentedDirectives);
+
+/* commentedDirectives_commentedModules */
+
+export const commentedDirectives_commentedModules = Object.freeze({
+  [USE_SERVER_LOGICS]: composedVariablesExclusives.serverLogicsModule.value,
+  [USE_CLIENT_LOGICS]: composedVariablesExclusives.clientLogicsModule.value,
+  [USE_AGNOSTIC_LOGICS]: composedVariablesExclusives.agnosticLogicsModule.value,
+  [USE_SERVER_COMPONENTS]:
+    composedVariablesExclusives.serverComponentsModule.value,
+  [USE_CLIENT_COMPONENTS]:
+    composedVariablesExclusives.clientComponentsModule.value,
+  [USE_AGNOSTIC_COMPONENTS]:
+    composedVariablesExclusives.agnosticComponentsModule.value,
+  [USE_SERVER_FUNCTIONS]:
+    composedVariablesExclusives.serverFunctionsModule.value,
+  [USE_CLIENT_CONTEXTS]: composedVariablesExclusives.clientContextsModule.value,
+  [USE_AGNOSTIC_CONDITIONS]:
+    composedVariablesExclusives.agnosticConditionsModule.value,
+  [USE_AGNOSTIC_STRATEGIES]:
+    composedVariablesExclusives.agnosticStrategiesModule.value,
+});
+
+/* commentedDirectives_extensionRules */
+
+/**
+ * If the value is `true`, the extension of the commented module must end with `"x"`, making it JSX-enabled with write access to React components. If it's `false`, the extension of the commented module must NOT end with `"x"`, being focused on logics and functions while excluding write access to React components.
+ * @public
+ */
+export const commentedDirectives_extensionRules = Object.freeze({
+  [USE_SERVER_LOGICS]: false,
+  [USE_CLIENT_LOGICS]: false,
+  [USE_AGNOSTIC_LOGICS]: false,
+  [USE_SERVER_COMPONENTS]: true,
+  [USE_CLIENT_COMPONENTS]: true,
+  [USE_AGNOSTIC_COMPONENTS]: true,
+  [USE_SERVER_FUNCTIONS]: false,
+  [USE_CLIENT_CONTEXTS]: true,
+  [USE_AGNOSTIC_CONDITIONS]: true,
+  [USE_AGNOSTIC_STRATEGIES]: true,
+});

@@ -1,0 +1,32 @@
+import { commentedDirectives_commentedModules } from "../constants/index.js";
+
+/**
+ * @typedef {import("../../../types/index.ts").CommentedDirective} CommentedDirective
+ */
+
+/* makeSpecificViolationMessage */
+
+const makeIntroForSpecificViolationMessage =
+  /** @template {CommentedDirective} T, @template {CommentedDirective} U */ (
+    /** @type {T} */ importingFileCommentedDirective,
+    /** @type {U} */ importedFileCommentedDirective,
+  ) => {
+    const importingFileCommentedModule =
+      commentedDirectives_commentedModules[importingFileCommentedDirective];
+    const importedFileCommentedModule =
+      commentedDirectives_commentedModules[importedFileCommentedDirective];
+
+    return /** @type {const} */ (
+      `${importingFileCommentedModule}s are not allowed to import ${importedFileCommentedModule}s.`
+    );
+  };
+
+export const makeSpecificViolationMessage =
+  /** @template {CommentedDirective} T, @template {CommentedDirective} U, @template {string} V */ (
+    /** @type {T} */ importingFileCommentedDirective,
+    /** @type {U} */ importedFileCommentedDirective,
+    /** @type {V} */ cannotMessage,
+  ) =>
+    /** @type {const} */ (
+      `${makeIntroForSpecificViolationMessage(importingFileCommentedDirective, importedFileCommentedDirective)} ${cannotMessage}`
+    );
