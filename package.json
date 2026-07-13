@@ -1,0 +1,40 @@
+{
+  "name": "@xtsx/core-readonly",
+  "version": "0.1.0",
+  "description": "The shared package at the very heart of the Directive-First Architecture, exporting eslint-plugin-dfa-readonly.",
+  "keywords": [
+    "agnostic",
+    "client",
+    "nextjs",
+    "react",
+    "rsc",
+    "server"
+  ],
+  "license": "UNLICENSED",
+  "author": "Luther Tchofo Safo <luther@tchofo-safo-portfolio.me>",
+  "type": "module",
+  "main": "source/library/index.js",
+  "scripts": {
+    "types": "tsc",
+    "doc": "comvar doc",
+    "api": "api-extractor run",
+    "build": "tsdown",
+    "test": "node --test",
+    "lint": "oxlint",
+    "prepare": "npm run types && npm run doc && npm run api && npm run build && npm run test && npm run lint"
+  },
+  "dependencies": {
+    "@lutherts/error-handling": "^0.1.22",
+    "eslint": "^10.7.0",
+    "oxc-resolver": "^11.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "eslint-plugin-tsdoc": "^0.5.2",
+    "oxfmt": "^0.58.0",
+    "oxlint": "^1.73.0",
+    "tsdown": "^0.22.7",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
+  }
+}

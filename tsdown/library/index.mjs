@@ -1,0 +1,1 @@
+const e=Object.freeze({rules:{}});export{e as dfaReadonlyPlugin};
