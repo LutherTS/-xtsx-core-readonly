@@ -4,7 +4,7 @@ export default defineConfig({
   categories: {
     correctness: "warn",
   },
-  ignorePatterns: ["comments.example.js"],
+  ignorePatterns: ["tsdown/library/index.mjs"],
   overrides: [
     {
       jsPlugins: ["eslint-plugin-tsdoc"],

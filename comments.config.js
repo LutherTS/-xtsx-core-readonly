@@ -1,45 +1,6 @@
-// The Comment Variables config template generated in case no config file has been found.
-
-/* variants and labels */
-
-const EN = "en";
-const ENGLISH = "English";
-
-const FR = "fr";
-const FRANÇAIS = "français";
-
 /* data */
 
-const enData = Object.freeze({
-  comment:
-    "This is a comment." /* variations: $COMMENT#COMMENT / core: $COMMENT#EN#COMMENT */,
-  alias:
-    "EN#COMMENT" /* variations: $COMMENT#ALIAS / core: $COMMENT#EN#ALIAS */,
-  composed:
-    "$COMMENT#EN#COMMENT $COMMENT#EN#COMMENTS#YES. $COMMENT#EN#ALIAS" /* variations: $COMMENT#COMPOSED / core: $COMMENT#EN#COMPOSED */,
-  comments: Object.freeze({
-    yes: "Yes" /* variations: $COMMENT#COMMENTS#YES / core: $COMMENT#EN#COMMENTS#YES */,
-    no: "No." /* variations: $COMMENT#COMMENTS#NO / core: $COMMENT#EN#COMMENTS#NO */,
-  }),
-});
-
-const frData = Object.freeze({
-  comment:
-    "Ceci est un commentaire." /* variations: $COMMENT#COMMENT / core: $COMMENT#FR#COMMENT */,
-  alias:
-    "FR#COMMENT" /* variations: $COMMENT#ALIAS / core: $COMMENT#FR#ALIAS */,
-  composed:
-    "$COMMENT#FR#COMMENT $COMMENT#FR#COMMENTS#YES. $COMMENT#FR#ALIAS" /* variations: $COMMENT#COMPOSED / core: $COMMENT#FR#COMPOSED */,
-  comments: Object.freeze({
-    yes: "Oui" /* variations: $COMMENT#COMMENTS#YES / core: $COMMENT#FR#COMMENTS#YES */,
-    no: "Non." /* variations: $COMMENT#COMMENTS#NO / core: $COMMENT#FR#COMMENTS#NO */,
-  }),
-});
-
-const data = Object.freeze({
-  [EN]: enData,
-  [FR]: frData,
-});
+import { data } from "./comment-variables/data/index.js";
 
 /* myIgnoresOnly */
 
@@ -55,12 +16,8 @@ const lintConfigImports = false; // can be omitted // if `true`, userland files 
 
 /* composedVariablesExclusives */
 
-const enComposedVariablesExclusives = /** @type {string[]} */ ([
-  "EN#COMMENTS#YES",
-]);
-const frComposedVariablesExclusives = /** @type {string[]} */ ([
-  "FR#COMMENTS#YES",
-]);
+import { enComposedVariablesExclusives } from "./comment-variables/data/en/index.js";
+import { frComposedVariablesExclusives } from "./comment-variables/data/fr/index.js";
 
 const composedVariablesExclusives = [
   ...enComposedVariablesExclusives,
@@ -69,6 +26,8 @@ const composedVariablesExclusives = [
 
 /* variations */
 
+import { EN, ENGLISH, FR, FRANÇAIS } from "./comment-variables/index.js";
+import { enData } from "./comment-variables/data/en/index.js";
 import tsConfigJson from "./tsconfig.json" with { type: "json" };
 
 const variations = Object.freeze({
@@ -89,9 +48,14 @@ const variations = Object.freeze({
 
 /* libraries */
 
+import { resolvedPublicData as coreReadonlyCommentVariablesData } from "./comments.config.public.mjs";
+
 import { commentVariablesData as errorHandlingCommentVariablesData } from "@lutherts/error-handling";
 
 const libraries = {
+  [coreReadonlyCommentVariablesData.libraryKey]:
+    coreReadonlyCommentVariablesData.libraryVariations.FR,
+
   [errorHandlingCommentVariablesData.libraryKey]:
     errorHandlingCommentVariablesData.libraryVariations.EN,
 }; // can be omitted // enables internationalized JSDoc with compatible libraries
@@ -109,12 +73,3 @@ const config = {
 };
 
 export default config;
-
-// Just flip the `variations.variant` key back and forth between `EN` and `FR` and see what happens when running commands via the CLI and when hovering on the accompanying `comments.example.js` file that has also been generated.
-
-// The `comvar resolve` command resolves Comment Variables placeholers into comments.
-// The `comvar compress` command compresses comments into Comment Variables placeholders.
-// The `comvar placeholders` command generates Comment Variables placeholders right next to where their values are canonically defined.
-// The `comvar doc` command accurately annotates your API's declaration files with the public Comment Variables made available via `variations.public`. (Requires `"removeComments": true,` in `tsconfig.json` to take ownership of the comments applied in declaration files.)
-
-// Hover resolutions take effect through the dedicated VS Code extension for Comment Variables.

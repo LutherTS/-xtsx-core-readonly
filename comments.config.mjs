@@ -1,51 +1,180 @@
 /** @private */
-export const resolvedConfigData = /** @type {{"en":{"comment":{"key":"EN#COMMENT","value":"This is a comment."},"alias":{"key":"EN#ALIAS","value":"This is a comment."},"composed":{"key":"EN#COMPOSED","value":"This is a comment. Yes. This is a comment."},"comments":{"yes":{"key":"EN#COMMENTS#YES","value":"Yes"},"no":{"key":"EN#COMMENTS#NO","value":"No."}}},"fr":{"comment":{"key":"FR#COMMENT","value":"Ceci est un commentaire."},"alias":{"key":"FR#ALIAS","value":"Ceci est un commentaire."},"composed":{"key":"FR#COMPOSED","value":"Ceci est un commentaire. Oui. Ceci est un commentaire."},"comments":{"yes":{"key":"FR#COMMENTS#YES","value":"Oui"},"no":{"key":"FR#COMMENTS#NO","value":"Non."}}}}} */ ({
+export const resolvedConfigData = /** @type {{"en":{"tsDoc":{"src":{"lib":{"consts":{}},"eslint":{"public":{"consts":{"names":{"plugins":{"dfaReadonly":{"key":"EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#PLUGINS#DFAREADONLY","value":"dfa-readonly-plugin"}},"rules":{"importRules":{"key":"EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES","value":"import-rules-rule"}}},"descriptions":{"plugins":{"dfaReadonly":{"key":"EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY","value":"DFA Readonly's core ESLint plugin, powering the DFA Readonly config through its unique `import-rules-rule` validating cross-environment imports in the Fullstack React Architecture."}},"_theRulesAre":{"key":"EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE","value":"The rules are"},"rules":{},"_theMessagesAre":{"key":"EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE","value":"The messages are"}},"ids":{"messages":{},"data":{}}}}}}},"composedVariablesExclusives":{"variables":{},"arguments":{},"useServerLogics":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS","value":"use server logics"},"useClientLogics":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTLOGICS","value":"use client logics"},"useAgnosticLogics":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICLOGICS","value":"use agnostic logics"},"useServerComponents":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERCOMPONENTS","value":"use server components"},"useClientComponents":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCOMPONENTS","value":"use client components"},"useAgnosticComponents":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCOMPONENTS","value":"use agnostic components"},"useServerFunctions":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERFUNCTIONS","value":"use server functions"},"useClientContexts":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCONTEXTS","value":"use client contexts"},"useAgnosticConditions":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCONDITIONS","value":"use agnostic conditions"},"useAgnosticStrategies":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICSTRATEGIES","value":"use agnostic strategies"},"use":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#USE","value":"use"},"server":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#SERVER","value":"server"},"client":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENT","value":"client"},"agnostic":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTIC","value":"agnostic"},"logics":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#LOGICS","value":"logics"},"components":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#COMPONENTS","value":"components"},"plugin":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#PLUGIN","value":"plugin"},"rule":{"key":"EN#COMPOSEDVARIABLESEXCLUSIVES#RULE","value":"rule"}}},"fr":{"tsdoc":{"src":{"eslint":{"public":{"consts":{"names":{"plugins":{"dfaReadonly":{"key":"FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#PLUGINS#DFAREADONLY","value":"dfa-readonly-plugin"}},"rules":{"importRules":{"key":"FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES","value":"import-rules-rule"}}},"descriptions":{"plugins":{"dfaReadonly":{"key":"FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY","value":"Le plugin ESLint au cœur de DFA Readonly, alimentant la config DFA Readonly à travers son unique `import-rules-rule` validant les imports inter-environnements sous l'architecture full-stack React."}},"_theRulesAre":{"key":"FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE","value":"Les règles sont"},"rules":{},"_theMessagesAre":{"key":"FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE","value":"Les messages sont"}},"ids":{"messages":{},"data":{}}}}}}},"composedVariablesExclusives":{"variables":{},"arguments":{}}}}} */ ({
   "en": {
-    "comment": {
-      "key": "EN#COMMENT",
-      "value": "This is a comment."
+    "tsDoc": {
+      "src": {
+        "lib": {
+          "consts": {}
+        },
+        "eslint": {
+          "public": {
+            "consts": {
+              "names": {
+                "plugins": {
+                  "dfaReadonly": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#PLUGINS#DFAREADONLY",
+                    "value": "dfa-readonly-plugin"
+                  }
+                },
+                "rules": {
+                  "importRules": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES",
+                    "value": "import-rules-rule"
+                  }
+                }
+              },
+              "descriptions": {
+                "plugins": {
+                  "dfaReadonly": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY",
+                    "value": "DFA Readonly's core ESLint plugin, powering the DFA Readonly config through its unique `import-rules-rule` validating cross-environment imports in the Fullstack React Architecture."
+                  }
+                },
+                "_theRulesAre": {
+                  "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE",
+                  "value": "The rules are"
+                },
+                "rules": {},
+                "_theMessagesAre": {
+                  "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE",
+                  "value": "The messages are"
+                }
+              },
+              "ids": {
+                "messages": {},
+                "data": {}
+              }
+            }
+          }
+        }
+      }
     },
-    "alias": {
-      "key": "EN#ALIAS",
-      "value": "This is a comment."
-    },
-    "composed": {
-      "key": "EN#COMPOSED",
-      "value": "This is a comment. Yes. This is a comment."
-    },
-    "comments": {
-      "yes": {
-        "key": "EN#COMMENTS#YES",
-        "value": "Yes"
+    "composedVariablesExclusives": {
+      "variables": {},
+      "arguments": {},
+      "useServerLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS",
+        "value": "use server logics"
       },
-      "no": {
-        "key": "EN#COMMENTS#NO",
-        "value": "No."
+      "useClientLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTLOGICS",
+        "value": "use client logics"
+      },
+      "useAgnosticLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICLOGICS",
+        "value": "use agnostic logics"
+      },
+      "useServerComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERCOMPONENTS",
+        "value": "use server components"
+      },
+      "useClientComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCOMPONENTS",
+        "value": "use client components"
+      },
+      "useAgnosticComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCOMPONENTS",
+        "value": "use agnostic components"
+      },
+      "useServerFunctions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERFUNCTIONS",
+        "value": "use server functions"
+      },
+      "useClientContexts": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCONTEXTS",
+        "value": "use client contexts"
+      },
+      "useAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCONDITIONS",
+        "value": "use agnostic conditions"
+      },
+      "useAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICSTRATEGIES",
+        "value": "use agnostic strategies"
+      },
+      "use": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USE",
+        "value": "use"
+      },
+      "server": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVER",
+        "value": "server"
+      },
+      "client": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENT",
+        "value": "client"
+      },
+      "agnostic": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTIC",
+        "value": "agnostic"
+      },
+      "logics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#LOGICS",
+        "value": "logics"
+      },
+      "components": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#COMPONENTS",
+        "value": "components"
+      },
+      "plugin": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PLUGIN",
+        "value": "plugin"
+      },
+      "rule": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RULE",
+        "value": "rule"
       }
     }
   },
   "fr": {
-    "comment": {
-      "key": "FR#COMMENT",
-      "value": "Ceci est un commentaire."
-    },
-    "alias": {
-      "key": "FR#ALIAS",
-      "value": "Ceci est un commentaire."
-    },
-    "composed": {
-      "key": "FR#COMPOSED",
-      "value": "Ceci est un commentaire. Oui. Ceci est un commentaire."
-    },
-    "comments": {
-      "yes": {
-        "key": "FR#COMMENTS#YES",
-        "value": "Oui"
-      },
-      "no": {
-        "key": "FR#COMMENTS#NO",
-        "value": "Non."
+    "tsdoc": {
+      "src": {
+        "eslint": {
+          "public": {
+            "consts": {
+              "names": {
+                "plugins": {
+                  "dfaReadonly": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#PLUGINS#DFAREADONLY",
+                    "value": "dfa-readonly-plugin"
+                  }
+                },
+                "rules": {
+                  "importRules": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES",
+                    "value": "import-rules-rule"
+                  }
+                }
+              },
+              "descriptions": {
+                "plugins": {
+                  "dfaReadonly": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY",
+                    "value": "Le plugin ESLint au cœur de DFA Readonly, alimentant la config DFA Readonly à travers son unique `import-rules-rule` validant les imports inter-environnements sous l'architecture full-stack React."
+                  }
+                },
+                "_theRulesAre": {
+                  "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE",
+                  "value": "Les règles sont"
+                },
+                "rules": {},
+                "_theMessagesAre": {
+                  "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE",
+                  "value": "Les messages sont"
+                }
+              },
+              "ids": {
+                "messages": {},
+                "data": {}
+              }
+            }
+          }
+        }
       }
+    },
+    "composedVariablesExclusives": {
+      "variables": {},
+      "arguments": {}
     }
   }
 })
