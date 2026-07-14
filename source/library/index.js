@@ -20,6 +20,8 @@ export {
   USE_AGNOSTIC_STRATEGIES,
   commentedDirectives,
   commentedDirectivesSet,
+  commentedDirectives_commentedModules,
+  commentedDirectives_extensionRules,
 } from "./constants/index.js";
 
 export {

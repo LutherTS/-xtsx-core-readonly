@@ -1,0 +1,36 @@
+export declare const serverFunctionsCanServerLogics: "Prime Server Logics, being from the server, can safely support Special Server Functions.";
+export declare const serverFunctionsCanAgnosticLogics: "Prime Agnostic Logics can run safely on the server just like they can on the client.";
+export declare const serverFunctionsCanServerFunctions: "Special Server Functions can compose with one another.";
+export declare const serverFunctionsValidImports_validRationales: Readonly<{
+    "use server logics": "Prime Server Logics, being from the server, can safely support Special Server Functions.";
+    "use agnostic logics": "Prime Agnostic Logics can run safely on the server just like they can on the client.";
+    "use server functions": "Special Server Functions can compose with one another.";
+}>;
+export declare const serverFunctionsCannotClientLogics: "Prime Client Logics should never leak to the server.";
+export declare const serverFunctionsCannotServerComponents: "Lineal Server Components aren't allowed because Special Server Functions have no business working with React Components.";
+export declare const serverFunctionsCannotClientComponents: "Lineal Client Components aren't allowed because Special Server Functions have no business working with React Components.";
+export declare const serverFunctionsCannotAgnosticComponents: "Lineal Agnostic Components aren't allowed because Special Server Functions have no business working with React Components.";
+export declare const serverFunctionsCannotClientContexts: "Special Client Contexts Components aren't allowed because Special Server Functions have no business working with React Components.";
+export declare const serverFunctionsCannotAgnosticConditions: "Special Agnostic Conditions Components and/or Logics aren't allowed because Special Server Functions have no business working with React Components.";
+export declare const serverFunctionsCannotAgnosticStrategies: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+export declare const serverFunctionsInvalidImports_invalidRationales: Readonly<{
+    "use client logics": "Special Server Functions Modules are not allowed to import Prime Client Logics Modules. Prime Client Logics should never leak to the server.";
+    "use server components": "Special Server Functions Modules are not allowed to import Lineal Server Components Modules. Lineal Server Components aren't allowed because Special Server Functions have no business working with React Components.";
+    "use client components": "Special Server Functions Modules are not allowed to import Lineal Client Components Modules. Lineal Client Components aren't allowed because Special Server Functions have no business working with React Components.";
+    "use agnostic components": "Special Server Functions Modules are not allowed to import Lineal Agnostic Components Modules. Lineal Agnostic Components aren't allowed because Special Server Functions have no business working with React Components.";
+    "use client contexts": "Special Server Functions Modules are not allowed to import Special Client Contexts Modules. Special Client Contexts Components aren't allowed because Special Server Functions have no business working with React Components.";
+    "use agnostic conditions": "Special Server Functions Modules are not allowed to import Special Agnostic Conditions Modules. Special Agnostic Conditions Components and/or Logics aren't allowed because Special Server Functions have no business working with React Components.";
+    "use agnostic strategies": "Special Server Functions Modules are not allowed to import Special Agnostic Strategies Modules. Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+}>;
+export declare const serverFunctionsImports_rationales: Readonly<{
+    "use server logics": "Prime Server Logics, being from the server, can safely support Special Server Functions.";
+    "use agnostic logics": "Prime Agnostic Logics can run safely on the server just like they can on the client.";
+    "use server functions": "Special Server Functions can compose with one another.";
+    "use client logics": "Special Server Functions Modules are not allowed to import Prime Client Logics Modules. Prime Client Logics should never leak to the server.";
+    "use server components": "Special Server Functions Modules are not allowed to import Lineal Server Components Modules. Lineal Server Components aren't allowed because Special Server Functions have no business working with React Components.";
+    "use client components": "Special Server Functions Modules are not allowed to import Lineal Client Components Modules. Lineal Client Components aren't allowed because Special Server Functions have no business working with React Components.";
+    "use agnostic components": "Special Server Functions Modules are not allowed to import Lineal Agnostic Components Modules. Lineal Agnostic Components aren't allowed because Special Server Functions have no business working with React Components.";
+    "use client contexts": "Special Server Functions Modules are not allowed to import Special Client Contexts Modules. Special Client Contexts Components aren't allowed because Special Server Functions have no business working with React Components.";
+    "use agnostic conditions": "Special Server Functions Modules are not allowed to import Special Agnostic Conditions Modules. Special Agnostic Conditions Components and/or Logics aren't allowed because Special Server Functions have no business working with React Components.";
+    "use agnostic strategies": "Special Server Functions Modules are not allowed to import Special Agnostic Strategies Modules. Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+}>;
