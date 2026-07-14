@@ -17,55 +17,55 @@ import {
 
 /* valid */
 
-export const clientComponentsClientLogics =
+export const clientComponentsCanClientLogics =
   composedVariablesExclusives.clientComponentsClientLogics.value;
-export const clientComponentsAgnosticLogics =
+export const clientComponentsCanAgnosticLogics =
   composedVariablesExclusives.clientComponentsAgnosticLogics.value;
-export const clientComponentsClientComponents =
+export const clientComponentsCanClientComponents =
   composedVariablesExclusives.clientComponentsClientComponents.value;
-export const clientComponentsAgnosticComponents =
+export const clientComponentsCanAgnosticComponents =
   composedVariablesExclusives.clientComponentsAgnosticComponents.value;
-export const clientComponentsServerFunctions =
+export const clientComponentsCanServerFunctions =
   composedVariablesExclusives.clientComponentsServerFunctions.value;
-export const clientComponentsClientContexts =
+export const clientComponentsCanClientContexts =
   composedVariablesExclusives.clientComponentsClientContexts.value;
-export const clientComponentsAgnosticConditions =
+export const clientComponentsCanAgnosticConditions =
   composedVariablesExclusives.clientComponentsAgnosticConditions.value;
 
 export const clientComponentsValidImports_validRationales = Object.freeze({
-  [USE_CLIENT_LOGICS]: clientComponentsClientLogics,
-  [USE_AGNOSTIC_LOGICS]: clientComponentsAgnosticLogics,
-  [USE_CLIENT_COMPONENTS]: clientComponentsClientComponents,
-  [USE_AGNOSTIC_COMPONENTS]: clientComponentsAgnosticComponents,
-  [USE_SERVER_FUNCTIONS]: clientComponentsServerFunctions,
-  [USE_CLIENT_CONTEXTS]: clientComponentsClientContexts,
-  [USE_AGNOSTIC_CONDITIONS]: clientComponentsAgnosticConditions,
+  [USE_CLIENT_LOGICS]: clientComponentsCanClientLogics,
+  [USE_AGNOSTIC_LOGICS]: clientComponentsCanAgnosticLogics,
+  [USE_CLIENT_COMPONENTS]: clientComponentsCanClientComponents,
+  [USE_AGNOSTIC_COMPONENTS]: clientComponentsCanAgnosticComponents,
+  [USE_SERVER_FUNCTIONS]: clientComponentsCanServerFunctions,
+  [USE_CLIENT_CONTEXTS]: clientComponentsCanClientContexts,
+  [USE_AGNOSTIC_CONDITIONS]: clientComponentsCanAgnosticConditions,
 });
 
 /* invalid */
 
-export const clientComponentsServerLogics =
+export const clientComponentsCannotServerLogics =
   composedVariablesExclusives.clientComponentsServerLogics.value;
-export const clientComponentsServerComponents =
+export const clientComponentsCannotServerComponents =
   composedVariablesExclusives.clientComponentsServerComponents.value;
-export const clientComponentsAgnosticStrategies =
+export const clientComponentsCannotAgnosticStrategies =
   composedVariablesExclusives.clientComponentsAgnosticStrategies.value;
 
 export const clientComponentsInvalidImports_invalidRationales = Object.freeze({
   [USE_SERVER_LOGICS]: makeSpecificViolationMessage(
     USE_CLIENT_COMPONENTS,
     USE_SERVER_LOGICS,
-    clientComponentsServerLogics,
+    clientComponentsCannotServerLogics,
   ),
   [USE_SERVER_COMPONENTS]: makeSpecificViolationMessage(
     USE_CLIENT_COMPONENTS,
     USE_SERVER_COMPONENTS,
-    clientComponentsServerComponents,
+    clientComponentsCannotServerComponents,
   ),
   [USE_AGNOSTIC_STRATEGIES]: makeSpecificViolationMessage(
     USE_CLIENT_COMPONENTS,
     USE_AGNOSTIC_STRATEGIES,
-    clientComponentsAgnosticStrategies,
+    clientComponentsCannotAgnosticStrategies,
   ),
 });
 
