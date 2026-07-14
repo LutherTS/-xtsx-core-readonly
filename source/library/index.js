@@ -27,6 +27,7 @@ export {
 export {
   commentedDirectives_allowedImports,
   commentedDirectives_blockedImports,
+  commentedDirectives_rationales,
 } from "./constants/rationales/index.js";
 
 export { commentVariablesData } from "../comment-variables/public.js";
