@@ -22,4 +22,9 @@ export {
   commentedDirectivesSet,
 } from "./constants/index.js";
 
+export {
+  commentedDirectives_allowedImports,
+  commentedDirectives_blockedImports,
+} from "./constants/rationales/index.js";
+
 export { commentVariablesData } from "../comment-variables/public.js";
