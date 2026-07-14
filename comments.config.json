@@ -117,7 +117,7 @@
       },
       "serverLogicsServerLogics": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSERVERLOGICS",
-        "value": "Prime Server Logics can composed with one another."
+        "value": "Prime Server Logics can compose with one another."
       },
       "serverLogicsClientLogics": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSCLIENTLOGICS",
@@ -149,10 +149,90 @@
       },
       "serverLogicsAgnosticConditions": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSAGNOSTICCONDITIONS",
-        "value": "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the server just like they can on the client"
+        "value": "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the server just like they can on the client."
       },
       "serverLogicsAgnosticStrategies": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSAGNOSTICSTRATEGIES",
+        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they need to be imported via the strategized files they generate instead."
+      },
+      "clientLogicsServerLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSERVERLOGICS",
+        "value": "Prime Server Logics should never leak to the client."
+      },
+      "clientLogicsClientLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSCLIENTLOGICS",
+        "value": "Prime Client Logics can compose with one another."
+      },
+      "clientLogicsAgnosticLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICLOGICS",
+        "value": "Prime Agnostic Logics can run safely on the client just like they can on the server."
+      },
+      "clientLogicsServerComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSERVERCOMPONENTS",
+        "value": "Lineal Server Components cannot be tinkered with on the client."
+      },
+      "clientLogicsClientComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSCLIENTCOMPONENTS",
+        "value": "Lineal Client Components are OK to be composed with Prime Client Logics as long as the importing Prime Client Logics Module, by convention, does not export React components."
+      },
+      "clientLogicsAgnosticComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICCOMPONENTS",
+        "value": "Lineal Agnostic Components are OK to be composed with Prime Environment Logics of any environment agnostically, as long as the importing Prime Environment Logics Module, by convention, does not export React components."
+      },
+      "clientLogicsServerFunctions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSERVERFUNCTIONS",
+        "value": "Special Server Functions can technically be assigned to Lineal Client Components being tinkered with within Prime Client Logics Modules."
+      },
+      "clientLogicsClientContexts": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSCLIENTCONTEXTS",
+        "value": "Special Client Contexts Components are OK to be composed with Prime Client Logics as long as the importing Prime Client Logics Module, by convention, does not export React components."
+      },
+      "clientLogicsAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICCONDITIONS",
+        "value": "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the client just like they can on the server."
+      },
+      "clientLogicsAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICSTRATEGIES",
+        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they need to be imported via the strategized files they generate instead."
+      },
+      "agnosticLogicsServerLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSERVERLOGICS",
+        "value": "Prime Server Logics cannot run on both the server and the client."
+      },
+      "agnosticLogicsClientLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSCLIENTLOGICS",
+        "value": "Prime Client Logics cannot run on both the client and the server."
+      },
+      "agnosticLogicsAgnosticLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICLOGICS",
+        "value": "Prime Agnostic Logics can compose with one another."
+      },
+      "agnosticLogicsServerComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSERVERCOMPONENTS",
+        "value": "Lineal Server Components cannot be tinkered with on both the server and the client."
+      },
+      "agnosticLogicsClientComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSCLIENTCOMPONENTS",
+        "value": "Lineal Client Components cannot be tinkered with on both the client and the server."
+      },
+      "agnosticLogicsAgnosticComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICCOMPONENTS",
+        "value": "Lineal Agnostic Components are OK to be composed with Prime Environment Logics of any environment agnostically, as long as the importing Prime Environment Logics Module, by convention, does not export React components."
+      },
+      "agnosticLogicsServerFunctions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSERVERFUNCTIONS",
+        "value": "Special Server Functions can be modified on the server and on the client, but their use cases on both environments are not one-to-one compatible, since they're being addressed as functions on the server and as references on the client."
+      },
+      "agnosticLogicsClientContexts": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSCLIENTCONTEXTS",
+        "value": "Special Client Contexts Components cannot be tinkered with on both the client and the server."
+      },
+      "agnosticLogicsAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICCONDITIONS",
+        "value": "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only strictly on the Concrete Environments that are the server and the client."
+      },
+      "agnosticLogicsAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICSTRATEGIES",
         "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they need to be imported via the strategized files they generate instead."
       },
       "serverLogicsShortName": {
@@ -331,6 +411,14 @@
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_ENVIRONMENT",
         "value": "Environment"
       },
+      "_Concrete": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_CONCRETE",
+        "value": "Concrete"
+      },
+      "_Abstract": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_ABSTRACT",
+        "value": "Abstract"
+      },
       "_Logics": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_LOGICS",
         "value": "Logics"
@@ -345,7 +433,7 @@
       },
       "canComposeOneAnother": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANCOMPOSEONEANOTHER",
-        "value": "can composed with one another"
+        "value": "can compose with one another"
       },
       "shouldNeverServer": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SHOULDNEVERSERVER",
@@ -387,13 +475,45 @@
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTONCLIENT",
         "value": "cannot be tinkered with on the client"
       },
+      "cannotOn": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTON",
+        "value": "cannot be tinkered with on"
+      },
       "asIfLinealThemselves": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ASIFLINEALTHEMSELVES",
         "value": "as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves"
       },
+      "cannotServerAndClient": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTSERVERANDCLIENT",
+        "value": "cannot run on both the server and the client"
+      },
+      "cannotClientAndServer": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTCLIENTANDSERVER",
+        "value": "cannot run on both the client and the server"
+      },
+      "cannotOnServerAndClient": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTONSERVERANDCLIENT",
+        "value": "cannot be tinkered with on both the server and the client"
+      },
+      "cannotOnClientAndServer": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTONCLIENTANDSERVER",
+        "value": "cannot be tinkered with on both the client and the server"
+      },
+      "bothServerAndClient": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#BOTHSERVERANDCLIENT",
+        "value": "both the server and the client"
+      },
+      "bothClientAndServer": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#BOTHCLIENTANDSERVER",
+        "value": "both the client and the server"
+      },
       "agnosticComponentsCanAnyLogics": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSCANANYLOGICS",
         "value": "Lineal Agnostic Components are OK to be composed with Prime Environment Logics of any environment agnostically, as long as the importing Prime Environment Logics Module, by convention, does not export React components."
+      },
+      "agnosticConditionsInvalid": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSINVALID",
+        "value": "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only strictly on the Concrete Environments that are the server and the client."
       },
       "agnosticStrategiesInvalid": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESINVALID",
