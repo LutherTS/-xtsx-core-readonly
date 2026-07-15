@@ -1,3 +1,5 @@
+import type { TSESLint } from '@typescript-eslint/utils';
+
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES */
 export declare const commentedDirectives: readonly ["use server logics", "use client logics", "use agnostic logics", "use server components", "use client components", "use agnostic components", "use server functions", "use client contexts", "use agnostic conditions", "use agnostic strategies"];
 
@@ -332,6 +334,7 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_ALLOWEDIMPORTS": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_BLOCKEDIMPORTS": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_RATIONALES": "";
+            "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGINNAME": "";
         };
@@ -359,6 +362,7 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_ALLOWEDIMPORTS": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_BLOCKEDIMPORTS": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_RATIONALES": "";
+            "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGINNAME": "";
         };
@@ -370,11 +374,28 @@ export declare const commentVariablesData: {
  * @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN
  */
 export declare const dfaReadonlyPlugin: Readonly<{
-    rules: {};
+    rules: {
+        "import-rules-rule": ImportRulesRule;
+    };
 }>;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGINNAME */
 export declare const dfaReadonlyPluginName: "dfa-readonly-plugin";
+
+declare type ImportRulesRule = RuleModule;
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME */
+export declare const importRulesRuleName: "import-rules-rule";
+
+declare type RuleDocs<T extends string = string> = {
+    description: T;
+};
+
+declare type RuleMessageIds<T extends string = string> = T;
+
+declare type RuleModule<T extends string = string, U extends unknown[] = [], V extends string = string> = TSESLint.RuleModule<RuleMessageIds<T>, RuleOptions<U>, RuleDocs<V>>;
+
+declare type RuleOptions<T extends unknown[] = []> = T;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#USE_AGNOSTIC_COMPONENTS */
 export declare const USE_AGNOSTIC_COMPONENTS: "use agnostic components";

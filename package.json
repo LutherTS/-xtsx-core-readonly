@@ -13,7 +13,7 @@
   "license": "UNLICENSED",
   "author": "Luther Tchofo Safo <luther@tchofo-safo-portfolio.me>",
   "type": "module",
-  "main": "source/library/index.js",
+  "main": "tsdown/library/index.mjs",
   "scripts": {
     "types": "tsc",
     "doc": "comvar doc",

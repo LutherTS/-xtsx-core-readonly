@@ -422,6 +422,10 @@
       "default": {
         "logLevel": "warning"
         // "addToApiReportFile": false
+      },
+      "ae-forgotten-export": {
+        // "logLevel": "warning"
+        "logLevel": "none"
       }
       // "ae-missing-release-tag": {
       //   "logLevel": "none"

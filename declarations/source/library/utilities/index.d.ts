@@ -1,4 +1,4 @@
-export type CommentedDirective = import("../../../types/index.ts").CommentedDirective;
+export type CommentedDirective = import("../../types/index.js").CommentedDirective;
 export declare const makeSpecificViolationMessage: <T extends CommentedDirective, U extends CommentedDirective, V extends string>(importingFileCommentedDirective: T, importedFileCommentedDirective: U, cannotMessage: V) => `${Readonly<{
     "use server logics": "Prime Server Logics Module";
     "use client logics": "Prime Client Logics Module";
