@@ -1,88 +1,25 @@
-import { composedVariablesExclusives } from "../../comment-variables/index.js";
+/* JavaScript extensions */
 
-/* commented directives */
-
-/** @public */
-export const USE_SERVER_LOGICS =
-  composedVariablesExclusives.useServerLogics.value;
-/** @public */
-export const USE_CLIENT_LOGICS =
-  composedVariablesExclusives.useClientLogics.value;
-/** @public */
-export const USE_AGNOSTIC_LOGICS =
-  composedVariablesExclusives.useAgnosticLogics.value;
-/** @public */
-export const USE_SERVER_COMPONENTS =
-  composedVariablesExclusives.useServerComponents.value;
-/** @public */
-export const USE_CLIENT_COMPONENTS =
-  composedVariablesExclusives.useClientComponents.value;
-/** @public */
-export const USE_AGNOSTIC_COMPONENTS =
-  composedVariablesExclusives.useAgnosticComponents.value;
-/** @public */
-export const USE_SERVER_FUNCTIONS =
-  composedVariablesExclusives.useServerFunctions.value;
-/** @public */
-export const USE_CLIENT_CONTEXTS =
-  composedVariablesExclusives.useClientContexts.value;
-/** @public */
-export const USE_AGNOSTIC_CONDITIONS =
-  composedVariablesExclusives.useAgnosticConditions.value;
-/** @public */
-export const USE_AGNOSTIC_STRATEGIES =
-  composedVariablesExclusives.useAgnosticStrategies.value;
-
-/** @public */
-export const commentedDirectives = /** @type {const} */ ([
-  USE_SERVER_LOGICS,
-  USE_CLIENT_LOGICS,
-  USE_AGNOSTIC_LOGICS,
-  USE_SERVER_COMPONENTS,
-  USE_CLIENT_COMPONENTS,
-  USE_AGNOSTIC_COMPONENTS,
-  USE_SERVER_FUNCTIONS,
-  USE_CLIENT_CONTEXTS,
-  USE_AGNOSTIC_CONDITIONS,
-  USE_AGNOSTIC_STRATEGIES,
+export const jsExtensions = /** @type {const} */ ([
+  ".js",
+  ".mjs",
+  ".cjs",
+  ".jsx",
+  ".mjsx",
+  ".cjsx",
 ]);
-/** @public */
-export const commentedDirectivesSet = new Set(commentedDirectives);
 
-/* commentedDirectives_commentedModules */
+export const jsExtensionsSet = new Set(jsExtensions);
 
-/** @public */
-export const commentedDirectives_commentedModules = Object.freeze({
-  [USE_SERVER_LOGICS]: composedVariablesExclusives.serverLogicsModule.value,
-  [USE_CLIENT_LOGICS]: composedVariablesExclusives.clientLogicsModule.value,
-  [USE_AGNOSTIC_LOGICS]: composedVariablesExclusives.agnosticLogicsModule.value,
-  [USE_SERVER_COMPONENTS]:
-    composedVariablesExclusives.serverComponentsModule.value,
-  [USE_CLIENT_COMPONENTS]:
-    composedVariablesExclusives.clientComponentsModule.value,
-  [USE_AGNOSTIC_COMPONENTS]:
-    composedVariablesExclusives.agnosticComponentsModule.value,
-  [USE_SERVER_FUNCTIONS]:
-    composedVariablesExclusives.serverFunctionsModule.value,
-  [USE_CLIENT_CONTEXTS]: composedVariablesExclusives.clientContextsModule.value,
-  [USE_AGNOSTIC_CONDITIONS]:
-    composedVariablesExclusives.agnosticConditionsModule.value,
-  [USE_AGNOSTIC_STRATEGIES]:
-    composedVariablesExclusives.agnosticStrategiesModule.value,
-});
+/* TypeScript extensions */
 
-/* commentedDirectives_extensionRules */
+export const tsExtensions = /** @type {const} */ ([
+  ".ts",
+  ".mts",
+  ".cts",
+  ".tsx",
+  ".mtsx",
+  ".ctsx",
+]);
 
-/** @public */
-export const commentedDirectives_extensionRules = Object.freeze({
-  [USE_SERVER_LOGICS]: false,
-  [USE_CLIENT_LOGICS]: false,
-  [USE_AGNOSTIC_LOGICS]: false,
-  [USE_SERVER_COMPONENTS]: true,
-  [USE_CLIENT_COMPONENTS]: true,
-  [USE_AGNOSTIC_COMPONENTS]: true,
-  [USE_SERVER_FUNCTIONS]: false,
-  [USE_CLIENT_CONTEXTS]: true,
-  [USE_AGNOSTIC_CONDITIONS]: true,
-  [USE_AGNOSTIC_STRATEGIES]: true,
-}); // If the value is `true`, the extension of the commented module must end with `"x"`, making it JSX-enabled with write access to React components. If it's `false`, the extension of the commented module must NOT end with `"x"`, being focused on logics and functions while excluding write access to React components.
+export const tsExtensionsSet = new Set(tsExtensions);

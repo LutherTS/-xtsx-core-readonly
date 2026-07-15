@@ -1,11 +1,15 @@
 import { dfaReadonlyName } from "../constants/names/plugins/index.js";
 
+import importRulesRule, { importRulesRuleName } from "../rules/import-rules.js";
+
 /**
  * $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY
  * @public
  */
 export const dfaReadonlyPlugin = Object.freeze({
-  rules: {},
+  rules: {
+    [importRulesRuleName]: importRulesRule,
+  },
 });
 
 export default dfaReadonlyPlugin;

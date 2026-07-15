@@ -13,7 +13,7 @@ import {
   USE_CLIENT_CONTEXTS,
   USE_AGNOSTIC_CONDITIONS,
   USE_AGNOSTIC_STRATEGIES,
-} from "../index.js";
+} from "../commented-directives.js";
 
 /* valid */
 

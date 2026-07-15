@@ -3,7 +3,9 @@
 export {
   dfaReadonlyPlugin,
   dfaReadonlyPluginName,
-} from "../eslint/plugins/dfa-readonly";
+} from "../eslint/plugins/dfa-readonly.js";
+
+export { importRulesRuleName } from "../eslint/rules/import-rules.js";
 
 /* secondary exports */
 
@@ -22,7 +24,7 @@ export {
   commentedDirectivesSet,
   commentedDirectives_commentedModules,
   commentedDirectives_extensionRules,
-} from "./constants/index.js";
+} from "./constants/commented-directives.js";
 
 export {
   commentedDirectives_allowedImports,

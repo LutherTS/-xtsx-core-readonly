@@ -1,7 +1,7 @@
-import { commentedDirectives_commentedModules } from "../constants/index.js";
+import { commentedDirectives_commentedModules } from "../constants/commented-directives.js";
 
 /**
- * @typedef {import("../../../types/index.ts").CommentedDirective} CommentedDirective
+ * @typedef {import("../../types/index.js").CommentedDirective} CommentedDirective
  */
 
 /* makeSpecificViolationMessage */
