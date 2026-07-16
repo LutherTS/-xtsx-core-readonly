@@ -1,10 +1,15 @@
-import ts from "typescript";
+import path from "path";
 
-// import { resolver } from "../constants/index.js";
+import { getTsconfig } from "get-tsconfig";
+import { ResolverFactory } from "oxc-resolver";
+
+import { tsExtensions } from "../../library/constants/index.js";
+
 import { importRulesName } from "../constants/names/rules/index.js";
 
 import { getTsExtensionFromFilename } from "../utilities/index.js";
 import { getCommentedDirectiveIntelReadonly } from "../utilities/get-cd-intel-readonly.js";
+import { getSourceCodeFromPath } from "get-sourcecode";
 
 /**
  * @typedef {import("../../types/index.js").ImportRulesRule} ImportRulesRule
@@ -30,27 +35,38 @@ const rule = /** @type {ImportRulesRule} */ ({
     const { tsExtension } = getTsExtensionFromFilenameResults;
     console.debug("tsExtension is:", tsExtension);
 
+    // Also makes sure there's an actual governing tsconfig.json.
+    const tsconfigResults = getTsconfig(filename);
+    if (!tsconfigResults) return {};
+
     // Gets the validated commented directive.
     const getCommentedDirectiveIntelReadonlyResults =
       getCommentedDirectiveIntelReadonly(sourceCode, tsExtension);
     if (!getCommentedDirectiveIntelReadonlyResults.success) return {};
 
-    const { commentedDirective, reactDirective } =
-      getCommentedDirectiveIntelReadonlyResults;
+    const { commentedDirective } = getCommentedDirectiveIntelReadonlyResults;
     console.debug("commentedDirective is:", commentedDirective);
-    console.debug("reactDirective is:", reactDirective);
 
-    console.debug("Commented directive validated.");
+    console.debug("Importing file commented directive validated.");
 
-    // Find tsconfig.json file
-    const tsconfigPath = ts.findConfigFile(
-      context.cwd,
-      tsSys.fileExists,
-      "tsconfig.json",
+    // Retrieves the paths from the governing tsconfig.json.
+    const paths = tsconfigResults.config.compilerOptions?.paths ?? {};
+
+    // Dynamically creates the resolver for the rule.
+    const tsconfigDirectoryPath = path.dirname(tsconfigResults.path);
+    const absoluteTsConfigPaths = Object.entries(paths).reduce(
+      (acc, [alias, targets]) => {
+        acc[alias] = targets.map((p) => path.resolve(tsconfigDirectoryPath, p));
+        return acc;
+      },
+      /** @type {Record<string, string[]>} */ ({}),
     );
-    if (!tsconfigPath) return {};
 
-    console.debug("tsconfigPath is:", tsconfigPath);
+    const resolver = new ResolverFactory({
+      extensions: tsExtensions, // needed to resolve TypeScript files (now only checks the commented directives of TS files)
+      alias: absoluteTsConfigPaths, // needed to resolve aliased imports
+      modules: [], // voluntarily ignoring "node_modules"
+    });
 
     return {
       ImportDeclaration: (node) => {
@@ -58,14 +74,44 @@ const rule = /** @type {ImportRulesRule} */ ({
         if (node.importKind === "type") return;
 
         // Gets the import path as a specifier.
-        // const importPath = node.source.value;
+        const importPath = node.source.value;
 
         // Resolves the import path.
-        // const resolveResults = resolver.resolveFileSync(filename, importPath);
-        // console.debug("resolveResults are:", resolveResults);
-        // const resolvedImportPath =
-        //   resolver.resolveFileSync(filename, importPath).path ?? null;
-        // console.debug("resolvedImportPath is:", resolvedImportPath);
+        const absoluteImportFilename =
+          resolver.resolveFileSync(filename, importPath).path ?? null;
+        console.debug("absoluteImportFilename is:", absoluteImportFilename);
+
+        // Does not operate on paths it could not resolve.
+        if (!absoluteImportFilename) return;
+
+        // Does not operate on paths that aren't TypeScript paths.
+        const getTsExtensionFromFilenameResults = getTsExtensionFromFilename(
+          absoluteImportFilename,
+        );
+        if (!getTsExtensionFromFilenameResults.success) return;
+
+        const { tsExtension } = getTsExtensionFromFilenameResults;
+
+        console.debug("Resolved import path obtained.");
+
+        // Now gets the source code of the imported path. (Specific to readonly. In DFA, will simply read directives.json instead.)
+        const getSourceCodeFromPathResults = getSourceCodeFromPath(
+          absoluteImportFilename,
+        );
+        if (!getSourceCodeFromPathResults.success) return;
+
+        const { sourceCode } = getSourceCodeFromPathResults;
+
+        // Gets the validated commented directive of the imported file.
+        const getCommentedDirectiveIntelReadonlyResults =
+          getCommentedDirectiveIntelReadonly(sourceCode, tsExtension);
+        if (!getCommentedDirectiveIntelReadonlyResults.success) return;
+
+        const { commentedDirective } =
+          getCommentedDirectiveIntelReadonlyResults;
+        console.debug("commentedDirective is:", commentedDirective);
+
+        console.debug("Imported file commented directive validated.");
       },
     };
   },
