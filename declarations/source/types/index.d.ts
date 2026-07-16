@@ -1,5 +1,8 @@
 import type { TSESLint } from "@typescript-eslint/utils";
+import { jsExtensions, tsExtensions } from "../library/constants/index.js";
 import { commentedDirectives, reactDirectives } from "../library/constants/commented-directives.js";
+export type JsExtension = (typeof jsExtensions)[number];
+export type TsExtension = (typeof tsExtensions)[number];
 export type CommentedDirective = (typeof commentedDirectives)[number];
 export type RuleMessageIds<T extends string = string> = T;
 export type RuleOptions<T extends unknown[] = []> = T;
@@ -10,3 +13,4 @@ export type RuleModule<T extends string = string, U extends unknown[] = [], V ex
 export type ImportRulesRule = RuleModule;
 export type { SourceCode } from "eslint";
 export type ReactDirective = (typeof reactDirectives)[number];
+export type ReactDirectiveWithNull = ReactDirective | null;

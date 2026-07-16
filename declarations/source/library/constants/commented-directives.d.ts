@@ -35,18 +35,18 @@ export declare const commentedDirectives_commentedModules: Readonly<{
     "use agnostic conditions": "Special Agnostic Conditions Module";
     "use agnostic strategies": "Special Agnostic Strategies Module";
 }>;
-/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_EXTENSIONRULES */
-export declare const commentedDirectives_extensionRules: Readonly<{
-    "use server logics": false;
-    "use client logics": false;
-    "use agnostic logics": false;
-    "use server components": true;
-    "use client components": true;
-    "use agnostic components": true;
-    "use server functions": false;
-    "use client contexts": true;
-    "use agnostic conditions": true;
-    "use agnostic strategies": true;
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_TSEXTENSIONSSETS */
+export declare const commentedDirectives_tsExtensionsSets: Readonly<{
+    "use server logics": Set<".cts" | ".mts" | ".ts">;
+    "use client logics": Set<".cts" | ".mts" | ".ts">;
+    "use agnostic logics": Set<".cts" | ".mts" | ".ts">;
+    "use server components": Set<".ctsx" | ".mtsx" | ".tsx">;
+    "use client components": Set<".ctsx" | ".mtsx" | ".tsx">;
+    "use agnostic components": Set<".ctsx" | ".mtsx" | ".tsx">;
+    "use server functions": Set<".cts" | ".mts" | ".ts">;
+    "use client contexts": Set<".ctsx" | ".mtsx" | ".tsx">;
+    "use agnostic conditions": Set<".ctsx" | ".mtsx" | ".tsx">;
+    "use agnostic strategies": Set<".ctsx" | ".mtsx" | ".tsx">;
 }>;
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#NODIRECTIVE */
 export declare const noDirective: null;
