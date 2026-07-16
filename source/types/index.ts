@@ -1,6 +1,9 @@
 import type { TSESLint } from "@typescript-eslint/utils";
 
-import { commentedDirectives } from "../library/constants/commented-directives.js";
+import {
+  commentedDirectives,
+  reactDirectives,
+} from "../library/constants/commented-directives.js";
 
 export type CommentedDirective = (typeof commentedDirectives)[number];
 
@@ -19,3 +22,7 @@ export type RuleModule<
 > = TSESLint.RuleModule<RuleMessageIds<T>, RuleOptions<U>, RuleDocs<V>>;
 
 export type ImportRulesRule = RuleModule;
+
+export type { SourceCode } from "eslint";
+
+export type ReactDirective = (typeof reactDirectives)[number];

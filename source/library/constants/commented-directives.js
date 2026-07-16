@@ -86,3 +86,38 @@ export const commentedDirectives_extensionRules = Object.freeze({
   [USE_AGNOSTIC_CONDITIONS]: true,
   [USE_AGNOSTIC_STRATEGIES]: true,
 }); // If the value is `true`, the extension of the commented module must end with `"x"`, making it JSX-enabled with write access to React components. If it's `false`, the extension of the commented module must NOT end with `"x"`, being focused on logics and functions while excluding write access to React components.
+
+/* React directives (including "use agnostic") */
+
+/** @public */
+export const noDirective = null;
+/** @public */
+export const USE_SERVER = composedVariablesExclusives.useServer.value;
+/** @public */
+export const USE_CLIENT = composedVariablesExclusives.useClient.value;
+/** @public */
+export const USE_AGNOSTIC = composedVariablesExclusives.useAgnostic.value;
+
+export const reactDirectives = /** @type {const} */ ([
+  USE_SERVER,
+  USE_CLIENT,
+  USE_AGNOSTIC,
+]);
+
+export const reactDirectivesSet = new Set(reactDirectives);
+
+/* commentedDirectives_reactDirectives */
+
+/** @public */
+export const commentedDirectives_reactDirectives = Object.freeze({
+  [USE_SERVER_LOGICS]: noDirective,
+  [USE_CLIENT_LOGICS]: USE_CLIENT,
+  [USE_AGNOSTIC_LOGICS]: USE_AGNOSTIC,
+  [USE_SERVER_COMPONENTS]: noDirective,
+  [USE_CLIENT_COMPONENTS]: USE_CLIENT,
+  [USE_AGNOSTIC_COMPONENTS]: USE_AGNOSTIC,
+  [USE_SERVER_FUNCTIONS]: USE_SERVER,
+  [USE_CLIENT_CONTEXTS]: USE_CLIENT,
+  [USE_AGNOSTIC_CONDITIONS]: noDirective,
+  [USE_AGNOSTIC_STRATEGIES]: noDirective,
+});
