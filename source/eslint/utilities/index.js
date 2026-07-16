@@ -1,9 +1,12 @@
 import path from "path";
 
+import { ResolverFactory } from "oxc-resolver";
+
 import { successFalse, successTrue } from "@lutherts/error-handling";
 
 import {
   jsExtensionsSet,
+  tsExtensions,
   tsExtensionsSet,
 } from "../../library/constants/index.js";
 import {
@@ -20,10 +23,12 @@ import {
  * @typedef {import("../../types/index.ts").CommentedDirective} CommentedDirective
  * @typedef {import("../../types/index.ts").ReactDirective} ReactDirective
  * @typedef {import("../../types/index.ts").ReactDirectiveWithNull} ReactDirectiveWithNull
+ * @typedef {import("../../types/index.ts").TsconfigResults} TsconfigResults
  */
 
 /* getTsExtensionFromFilename */
 
+/** @public */
 export const getTsExtensionFromFilename = (/** @type {string} */ filename) => {
   const extension = path.extname(filename);
 
@@ -86,6 +91,7 @@ const stringIsSingleQuoted = (/** @type {string} */ string) => {
   }
 };
 
+/** @public */
 export const getCommentedDirectiveFromSourceCode = (
   /** @type {SourceCode} */ sourceCode,
 ) => {
@@ -129,6 +135,7 @@ export const getCommentedDirectiveFromSourceCode = (
 
 /* getReactDirectiveFromSourceCode */
 
+/** @public */
 export const getReactDirectiveFromSourceCode = (
   /** @type {SourceCode} */ sourceCode,
 ) => {
@@ -159,8 +166,9 @@ export const getReactDirectiveFromSourceCode = (
   return null;
 };
 
-/* validateCommentedDirectiveExtension */
+/* validateCommentedDirectiveWithTsExtension */
 
+/** @public */
 export const validateCommentedDirectiveWithTsExtension = (
   /** @type {CommentedDirective} */ commentedDirective,
   /** @type {TsExtension} */ tsExtension,
@@ -178,8 +186,9 @@ export const validateCommentedDirectiveWithTsExtension = (
     });
 };
 
-/* validateCommentedDirectiveReactDirective */
+/* validateCommentedDirectiveWithReactDirective */
 
+/** @public */
 export const validateCommentedDirectiveWithReactDirective = (
   /** @type {CommentedDirective} */ commentedDirective,
   /** @type {ReactDirectiveWithNull} */ reactDirective,
@@ -195,4 +204,32 @@ export const validateCommentedDirectiveWithReactDirective = (
     return /** @type {const} */ ({
       ...successFalse,
     });
+};
+
+/* makeResolver */
+
+/** @public */
+export const makeResolver = (
+  /** @type {TsconfigResults} */ tsconfigResults,
+) => {
+  // Retrieves the paths from the governing tsconfig.json.
+  const paths = tsconfigResults.config.compilerOptions?.paths ?? {};
+
+  // Dynamically creates the resolver for the rule.
+  const tsconfigDirectoryPath = path.dirname(tsconfigResults.path);
+  const absoluteTsConfigPaths = Object.entries(paths).reduce(
+    (acc, [alias, targets]) => {
+      acc[alias] = targets.map((p) => path.resolve(tsconfigDirectoryPath, p));
+      return acc;
+    },
+    /** @type {Record<string, string[]>} */ ({}),
+  );
+
+  const resolver = new ResolverFactory({
+    extensions: tsExtensions, // needed to resolve TypeScript files (now only checks the commented directives of TS files)
+    alias: absoluteTsConfigPaths, // needed to resolve aliased imports
+    modules: [], // voluntarily ignoring "node_modules"
+  });
+
+  return resolver;
 };

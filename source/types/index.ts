@@ -1,7 +1,8 @@
 import type { TSESLint } from "@typescript-eslint/utils";
+import type { getTsconfig } from "get-tsconfig";
 
-import { jsExtensions, tsExtensions } from "../library/constants/index.js";
-import {
+import type { jsExtensions, tsExtensions } from "../library/constants/index.js";
+import type {
   commentedDirectives,
   reactDirectives,
 } from "../library/constants/commented-directives.js";
@@ -10,7 +11,8 @@ export type JsExtension = (typeof jsExtensions)[number];
 
 export type TsExtension = (typeof tsExtensions)[number];
 
-export type CommentedDirective = (typeof commentedDirectives)[number];
+/** @public */
+export type CommentedDirective = (typeof commentedDirectives)[number]; // (I still need to update `comvar doc` for this.)
 
 export type RuleMessageIds<T extends string = string> = T;
 
@@ -33,3 +35,5 @@ export type { SourceCode } from "eslint";
 export type ReactDirective = (typeof reactDirectives)[number];
 
 export type ReactDirectiveWithNull = ReactDirective | null;
+
+export type TsconfigResults = NonNullable<ReturnType<typeof getTsconfig>>;

@@ -32,4 +32,13 @@ export {
   commentedDirectives_rationales,
 } from "./constants/rationales/index.js";
 
+export {
+  getTsExtensionFromFilename,
+  getCommentedDirectiveFromSourceCode,
+  getReactDirectiveFromSourceCode,
+  validateCommentedDirectiveWithTsExtension,
+  validateCommentedDirectiveWithReactDirective,
+  makeResolver,
+} from "../eslint/utilities/index.js";
+
 export { commentVariablesData } from "../comment-variables/public.js";

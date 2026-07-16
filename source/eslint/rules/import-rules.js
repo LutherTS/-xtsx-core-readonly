@@ -1,15 +1,14 @@
-import path from "path";
+import { getSourceCodeFromPath } from "get-sourcecode";
 
 import { getTsconfig } from "get-tsconfig";
-import { ResolverFactory } from "oxc-resolver";
-
-import { tsExtensions } from "../../library/constants/index.js";
 
 import { importRulesName } from "../constants/names/rules/index.js";
 
-import { getTsExtensionFromFilename } from "../utilities/index.js";
+import {
+  getTsExtensionFromFilename,
+  makeResolver,
+} from "../utilities/index.js";
 import { getCommentedDirectiveIntelReadonly } from "../utilities/get-cd-intel-readonly.js";
-import { getSourceCodeFromPath } from "get-sourcecode";
 
 /**
  * @typedef {import("../../types/index.js").ImportRulesRule} ImportRulesRule
@@ -49,24 +48,8 @@ const rule = /** @type {ImportRulesRule} */ ({
 
     console.debug("Importing file commented directive validated.");
 
-    // Retrieves the paths from the governing tsconfig.json.
-    const paths = tsconfigResults.config.compilerOptions?.paths ?? {};
-
-    // Dynamically creates the resolver for the rule.
-    const tsconfigDirectoryPath = path.dirname(tsconfigResults.path);
-    const absoluteTsConfigPaths = Object.entries(paths).reduce(
-      (acc, [alias, targets]) => {
-        acc[alias] = targets.map((p) => path.resolve(tsconfigDirectoryPath, p));
-        return acc;
-      },
-      /** @type {Record<string, string[]>} */ ({}),
-    );
-
-    const resolver = new ResolverFactory({
-      extensions: tsExtensions, // needed to resolve TypeScript files (now only checks the commented directives of TS files)
-      alias: absoluteTsConfigPaths, // needed to resolve aliased imports
-      modules: [], // voluntarily ignoring "node_modules"
-    });
+    // Makes the resolver to resolve import paths.
+    const resolver = makeResolver(tsconfigResults);
 
     return {
       ImportDeclaration: (node) => {

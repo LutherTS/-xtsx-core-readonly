@@ -1,4 +1,11 @@
+import type { getTsconfig } from 'get-tsconfig';
+import { ResolverFactory } from 'oxc-resolver';
+import { SourceCode as SourceCode_2 } from 'eslint';
 import type { TSESLint } from '@typescript-eslint/utils';
+
+declare type CommentedDirective = CommentedDirective_2;
+
+declare type CommentedDirective_2 = (typeof commentedDirectives)[number];
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES */
 export declare const commentedDirectives: readonly ["use server logics", "use client logics", "use agnostic logics", "use server components", "use client components", "use agnostic components", "use server functions", "use client contexts", "use agnostic conditions", "use agnostic strategies"];
@@ -339,6 +346,12 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_ALLOWEDIMPORTS": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_BLOCKEDIMPORTS": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_RATIONALES": "";
+            "_XTSX_CORE_READONLY#PUBLIC#GETTSEXTENSIONFROMFILENAME": "";
+            "_XTSX_CORE_READONLY#PUBLIC#GETCOMMENTEDDIRECTIVEFROMSOURCECODE": "";
+            "_XTSX_CORE_READONLY#PUBLIC#GETREACTDIRECTIVEFROMSOURCECODE": "";
+            "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVEWITHTSEXTENSION": "";
+            "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVEWITHREACTDIRECTIVE": "";
+            "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGINNAME": "";
@@ -372,6 +385,12 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_ALLOWEDIMPORTS": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_BLOCKEDIMPORTS": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_RATIONALES": "";
+            "_XTSX_CORE_READONLY#PUBLIC#GETTSEXTENSIONFROMFILENAME": "";
+            "_XTSX_CORE_READONLY#PUBLIC#GETCOMMENTEDDIRECTIVEFROMSOURCECODE": "";
+            "_XTSX_CORE_READONLY#PUBLIC#GETREACTDIRECTIVEFROMSOURCECODE": "";
+            "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVEWITHTSEXTENSION": "";
+            "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVEWITHREACTDIRECTIVE": "";
+            "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGINNAME": "";
@@ -392,10 +411,49 @@ export declare const dfaReadonlyPlugin: Readonly<{
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGINNAME */
 export declare const dfaReadonlyPluginName: "dfa-readonly-plugin";
 
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#GETCOMMENTEDDIRECTIVEFROMSOURCECODE */
+export declare const getCommentedDirectiveFromSourceCode: (sourceCode: SourceCode) => "use agnostic components" | "use agnostic conditions" | "use agnostic logics" | "use agnostic strategies" | "use client components" | "use client contexts" | "use client logics" | "use server components" | "use server functions" | "use server logics" | null;
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#GETREACTDIRECTIVEFROMSOURCECODE */
+export declare const getReactDirectiveFromSourceCode: (sourceCode: SourceCode) => "use agnostic" | "use client" | "use server" | null;
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#GETTSEXTENSIONFROMFILENAME */
+export declare const getTsExtensionFromFilename: (filename: string) => {
+    readonly success: true;
+    readonly tsExtension: TsExtension;
+    readonly extension: string;
+    readonly isTypeScriptExtension: true;
+} | {
+    readonly success: false;
+    readonly jsExtension: JsExtension;
+    readonly isTypeScriptExtension: false;
+} | {
+    readonly success: false;
+    readonly extension: string;
+    readonly isTypeScriptExtension: null;
+};
+
 declare type ImportRulesRule = RuleModule;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME */
 export declare const importRulesRuleName: "import-rules-rule";
+
+declare type JsExtension = JsExtension_2;
+
+declare type JsExtension_2 = (typeof jsExtensions)[number];
+
+declare const jsExtensions: readonly [".js", ".mjs", ".cjs", ".jsx", ".mjsx", ".cjsx"];
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER */
+export declare const makeResolver: (tsconfigResults: TsconfigResults) => ResolverFactory;
+
+declare type ReactDirective = (typeof reactDirectives)[number];
+
+declare const reactDirectives: readonly ["use server", "use client", "use agnostic"];
+
+declare type ReactDirectiveWithNull = ReactDirectiveWithNull_2;
+
+declare type ReactDirectiveWithNull_2 = ReactDirective | null;
 
 declare type RuleDocs<T extends string = string> = {
     description: T;
@@ -406,6 +464,18 @@ declare type RuleMessageIds<T extends string = string> = T;
 declare type RuleModule<T extends string = string, U extends unknown[] = [], V extends string = string> = TSESLint.RuleModule<RuleMessageIds<T>, RuleOptions<U>, RuleDocs<V>>;
 
 declare type RuleOptions<T extends unknown[] = []> = T;
+
+declare type SourceCode = SourceCode_2;
+
+declare type TsconfigResults = TsconfigResults_2;
+
+declare type TsconfigResults_2 = NonNullable<ReturnType<typeof getTsconfig>>;
+
+declare type TsExtension = TsExtension_2;
+
+declare type TsExtension_2 = (typeof tsExtensions)[number];
+
+declare const tsExtensions: readonly [".ts", ".mts", ".cts", ".tsx", ".mtsx", ".ctsx"];
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#USE_AGNOSTIC_COMPONENTS */
 export declare const USE_AGNOSTIC_COMPONENTS: "use agnostic components";
@@ -436,5 +506,19 @@ export declare const USE_SERVER_FUNCTIONS: "use server functions";
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#USE_SERVER_LOGICS */
 export declare const USE_SERVER_LOGICS: "use server logics";
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVEWITHREACTDIRECTIVE */
+export declare const validateCommentedDirectiveWithReactDirective: (commentedDirective: CommentedDirective, reactDirective: ReactDirectiveWithNull) => {
+    readonly success: true;
+} | {
+    readonly success: false;
+};
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVEWITHTSEXTENSION */
+export declare const validateCommentedDirectiveWithTsExtension: (commentedDirective: CommentedDirective, tsExtension: TsExtension) => {
+    readonly success: true;
+} | {
+    readonly success: false;
+};
 
 export { }

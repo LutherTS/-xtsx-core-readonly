@@ -1,6 +1,7 @@
 import type { TSESLint } from "@typescript-eslint/utils";
-import { jsExtensions, tsExtensions } from "../library/constants/index.js";
-import { commentedDirectives, reactDirectives } from "../library/constants/commented-directives.js";
+import type { getTsconfig } from "get-tsconfig";
+import type { jsExtensions, tsExtensions } from "../library/constants/index.js";
+import type { commentedDirectives, reactDirectives } from "../library/constants/commented-directives.js";
 export type JsExtension = (typeof jsExtensions)[number];
 export type TsExtension = (typeof tsExtensions)[number];
 export type CommentedDirective = (typeof commentedDirectives)[number];
@@ -14,3 +15,4 @@ export type ImportRulesRule = RuleModule;
 export type { SourceCode } from "eslint";
 export type ReactDirective = (typeof reactDirectives)[number];
 export type ReactDirectiveWithNull = ReactDirective | null;
+export type TsconfigResults = NonNullable<ReturnType<typeof getTsconfig>>;
