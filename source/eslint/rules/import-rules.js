@@ -1,4 +1,6 @@
-import { resolver } from "../constants/index.js";
+import ts from "typescript";
+
+// import { resolver } from "../constants/index.js";
 import { importRulesName } from "../constants/names/rules/index.js";
 
 import { getTsExtensionFromFilename } from "../utilities/index.js";
@@ -40,18 +42,30 @@ const rule = /** @type {ImportRulesRule} */ ({
 
     console.debug("Commented directive validated.");
 
+    // Find tsconfig.json file
+    const tsconfigPath = ts.findConfigFile(
+      context.cwd,
+      tsSys.fileExists,
+      "tsconfig.json",
+    );
+    if (!tsconfigPath) return {};
+
+    console.debug("tsconfigPath is:", tsconfigPath);
+
     return {
       ImportDeclaration: (node) => {
         // Does not operate on `import type`.
         if (node.importKind === "type") return;
 
         // Gets the import path as a specifier.
-        const importPath = node.source.value;
+        // const importPath = node.source.value;
 
         // Resolves the import path.
-        const resolvedImportPath =
-          resolver.resolveFileSync(filename, importPath).path ?? null;
-        console.debug("resolvedImportPath is:", resolvedImportPath);
+        // const resolveResults = resolver.resolveFileSync(filename, importPath);
+        // console.debug("resolveResults are:", resolveResults);
+        // const resolvedImportPath =
+        //   resolver.resolveFileSync(filename, importPath).path ?? null;
+        // console.debug("resolvedImportPath is:", resolvedImportPath);
       },
     };
   },
