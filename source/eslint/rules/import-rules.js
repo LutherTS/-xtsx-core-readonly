@@ -1,3 +1,4 @@
+import { resolver } from "../constants/index.js";
 import { importRulesName } from "../constants/names/rules/index.js";
 
 import { getTsExtensionFromFilename } from "../utilities/index.js";
@@ -39,7 +40,20 @@ const rule = /** @type {ImportRulesRule} */ ({
 
     console.debug("Commented directive validated.");
 
-    return {};
+    return {
+      ImportDeclaration: (node) => {
+        // Does not operate on `import type`.
+        if (node.importKind === "type") return;
+
+        // Gets the import path as a specifier.
+        const importPath = node.source.value;
+
+        // Resolves the import path.
+        const resolvedImportPath =
+          resolver.resolveFileSync(filename, importPath).path ?? null;
+        console.debug("resolvedImportPath is:", resolvedImportPath);
+      },
+    };
   },
 });
 
