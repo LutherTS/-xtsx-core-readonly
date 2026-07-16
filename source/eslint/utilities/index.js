@@ -9,12 +9,17 @@ import {
 import {
   commentedDirectivesSet,
   reactDirectivesSet,
+  commentedDirectives_tsExtensionsSets,
+  commentedDirectives_reactDirectives,
 } from "../../library/constants/commented-directives.js";
 
 /**
  * @typedef {import("../../types/index.ts").SourceCode} SourceCode
+ * @typedef {import("../../types/index.ts").JsExtension} JsExtension
+ * @typedef {import("../../types/index.ts").TsExtension} TsExtension
  * @typedef {import("../../types/index.ts").CommentedDirective} CommentedDirective
  * @typedef {import("../../types/index.ts").ReactDirective} ReactDirective
+ * @typedef {import("../../types/index.ts").ReactDirectiveWithNull} ReactDirectiveWithNull
  */
 
 /* getTsExtensionFromFilename */
@@ -24,6 +29,7 @@ export const getTsExtensionFromFilename = (/** @type {string} */ filename) => {
 
   if (tsExtensionsSet.has(extension)) {
     return /** @type {const} */ ({
+      tsExtension: /** @type {TsExtension} */ (extension),
       extension,
       isTypeScriptExtension: true,
       ...successTrue,
@@ -32,7 +38,7 @@ export const getTsExtensionFromFilename = (/** @type {string} */ filename) => {
 
   if (jsExtensionsSet.has(extension)) {
     return /** @type {const} */ ({
-      extension,
+      jsExtension: /** @type {JsExtension} */ (extension),
       isTypeScriptExtension: false,
       ...successFalse,
     });
@@ -151,4 +157,42 @@ export const getReactDirectiveFromSourceCode = (
 
   // Unrecognized directives default to `null`, so that non-React directives like "use cache" can be correctly understood as borne from a module without a React directive.
   return null;
+};
+
+/* validateCommentedDirectiveExtension */
+
+export const validateCommentedDirectiveWithTsExtension = (
+  /** @type {CommentedDirective} */ commentedDirective,
+  /** @type {TsExtension} */ tsExtension,
+) => {
+  const tsExtensionsSet =
+    commentedDirectives_tsExtensionsSets[commentedDirective];
+
+  if (tsExtensionsSet.has(tsExtension))
+    return /** @type {const} */ ({
+      ...successTrue,
+    });
+  else
+    return /** @type {const} */ ({
+      ...successFalse,
+    });
+};
+
+/* validateCommentedDirectiveReactDirective */
+
+export const validateCommentedDirectiveWithReactDirective = (
+  /** @type {CommentedDirective} */ commentedDirective,
+  /** @type {ReactDirectiveWithNull} */ reactDirective,
+) => {
+  const expectedReactDirective =
+    commentedDirectives_reactDirectives[commentedDirective];
+
+  if (expectedReactDirective === reactDirective)
+    return /** @type {const} */ ({
+      ...successTrue,
+    });
+  else
+    return /** @type {const} */ ({
+      ...successFalse,
+    });
 };

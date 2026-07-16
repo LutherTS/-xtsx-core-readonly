@@ -23,7 +23,7 @@ export {
   commentedDirectives,
   commentedDirectivesSet,
   commentedDirectives_commentedModules,
-  commentedDirectives_extensionRules,
+  commentedDirectives_tsExtensionsSets as commentedDirectives_extensionRules,
 } from "./constants/commented-directives.js";
 
 export {

@@ -91,6 +91,18 @@ export declare const resolvedConfigData: {
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICSTRATEGIES";
                 "value": "use agnostic strategies";
             };
+            "useServer": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVER";
+                "value": "use server";
+            };
+            "useClient": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENT";
+                "value": "use client";
+            };
+            "useAgnostic": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTIC";
+                "value": "use agnostic";
+            };
             "use": {
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USE";
                 "value": "use";

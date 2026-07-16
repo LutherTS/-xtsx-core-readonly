@@ -4,6 +4,8 @@ import {
   getTsExtensionFromFilename,
   getCommentedDirectiveFromSourceCode,
   getReactDirectiveFromSourceCode,
+  validateCommentedDirectiveWithTsExtension,
+  validateCommentedDirectiveWithReactDirective,
 } from "../utilities/index.js";
 
 /**
@@ -28,14 +30,39 @@ const rule = /** @type {ImportRulesRule} */ ({
       getTsExtensionFromFilename(filename);
     if (!getTsExtensionFromFilenameResults.success) return {};
 
-    const { extension } = getTsExtensionFromFilenameResults;
-    console.debug("extension is:", extension);
+    const { tsExtension } = getTsExtensionFromFilenameResults;
+    console.debug("tsExtension is:", tsExtension);
 
-    // Second, gets the commented directive from the `sourceCode`. Which needs to include the addition of the React directives there.
+    // getCommentedDirectiveIntelReadonly
+    // (In DFA, returns the messages that need to be triggered on errors.)
+
+    // Second, gets the commented directive from the `sourceCode`.
     const commentedDirective = getCommentedDirectiveFromSourceCode(sourceCode);
     console.debug("commentedDirective is:", commentedDirective);
+    // Does nothing if the file doesn't have a commented directive.
+    if (!commentedDirective) return {};
+
+    // Third, gets the React directive or lack thereof too.
     const reactDirective = getReactDirectiveFromSourceCode(sourceCode);
     console.debug("reactDirective is:", reactDirective);
+
+    // Validates the commented directive to its TS extension.
+    const validateCommentedDirectiveWithTsExtensionResults =
+      validateCommentedDirectiveWithTsExtension(
+        commentedDirective,
+        tsExtension,
+      );
+    if (!validateCommentedDirectiveWithTsExtensionResults.success) return {};
+
+    // Validates the commented directive to its React directive.
+    const validateCommentedDirectiveWithReactDirectiveResults =
+      validateCommentedDirectiveWithReactDirective(
+        commentedDirective,
+        reactDirective,
+      );
+    if (!validateCommentedDirectiveWithReactDirectiveResults.success) return {};
+
+    console.debug("Commented directive validated.");
 
     return {};
   },

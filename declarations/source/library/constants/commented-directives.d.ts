@@ -48,3 +48,26 @@ export declare const commentedDirectives_extensionRules: Readonly<{
     "use agnostic conditions": true;
     "use agnostic strategies": true;
 }>;
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#NODIRECTIVE */
+export declare const noDirective: null;
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#USE_SERVER */
+export declare const USE_SERVER: "use server";
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#USE_CLIENT */
+export declare const USE_CLIENT: "use client";
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#USE_AGNOSTIC */
+export declare const USE_AGNOSTIC: "use agnostic";
+export declare const reactDirectives: readonly ["use server", "use client", "use agnostic"];
+export declare const reactDirectivesSet: Set<"use agnostic" | "use client" | "use server">;
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_REACTDIRECTIVES */
+export declare const commentedDirectives_reactDirectives: Readonly<{
+    "use server logics": null;
+    "use client logics": "use client";
+    "use agnostic logics": "use agnostic";
+    "use server components": null;
+    "use client components": "use client";
+    "use agnostic components": "use agnostic";
+    "use server functions": "use server";
+    "use client contexts": "use client";
+    "use agnostic conditions": null;
+    "use agnostic strategies": null;
+}>;
