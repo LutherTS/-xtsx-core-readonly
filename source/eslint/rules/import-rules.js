@@ -11,6 +11,7 @@ import {
 import {
   tsExtensionFailedDataId,
   reactDirectiveFailedDataId,
+  blockedImportDataId,
   dissimilarExportDataId,
 } from "../constants/ids/data/index.js";
 
@@ -45,7 +46,7 @@ const rule = /** @type {ImportRulesRule} */ ({
 {{ ${tsExtensionFailedDataId} }} `,
       [reactDirectiveFailedMessageId]: `${messageIds.reactDirectiveFailedMessageIdA.value}
 {{ ${reactDirectiveFailedDataId} }} `,
-      [blockedImportMessageId]: `blockedImportMessageId`,
+      [blockedImportMessageId]: `{{ ${blockedImportDataId} }} `,
       [dissimilarExportMessageId]: `${messageIds.dissimilarExportMessageIdA.value}
 {{ ${dissimilarExportDataId} }} `,
     },

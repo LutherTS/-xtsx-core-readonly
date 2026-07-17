@@ -103,7 +103,7 @@ export const commentedDirectives_dissimilarExportsMessages =
     },
     [USE_CLIENT_LOGICS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportClientLogicsClientLogics
+        composedVariablesExclusives.dissimilarExportClientLogicsServerLogics
           .value,
       [USE_AGNOSTIC_LOGICS]:
         composedVariablesExclusives.dissimilarExportClientLogicsAgnosticLogics
@@ -132,7 +132,7 @@ export const commentedDirectives_dissimilarExportsMessages =
     },
     [USE_AGNOSTIC_LOGICS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportAgnosticLogicsClientLogics
+        composedVariablesExclusives.dissimilarExportAgnosticLogicsServerLogics
           .value,
       [USE_CLIENT_LOGICS]:
         composedVariablesExclusives.dissimilarExportAgnosticLogicsClientLogics
@@ -161,7 +161,7 @@ export const commentedDirectives_dissimilarExportsMessages =
     },
     [USE_SERVER_COMPONENTS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportServerComponentsClientLogics
+        composedVariablesExclusives.dissimilarExportServerComponentsServerLogics
           .value,
       [USE_CLIENT_LOGICS]:
         composedVariablesExclusives.dissimilarExportServerComponentsClientLogics
@@ -190,7 +190,7 @@ export const commentedDirectives_dissimilarExportsMessages =
     },
     [USE_CLIENT_COMPONENTS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportClientComponentsClientLogics
+        composedVariablesExclusives.dissimilarExportClientComponentsServerLogics
           .value,
       [USE_CLIENT_LOGICS]:
         composedVariablesExclusives.dissimilarExportClientComponentsClientLogics
@@ -220,7 +220,7 @@ export const commentedDirectives_dissimilarExportsMessages =
     [USE_AGNOSTIC_COMPONENTS]: {
       [USE_SERVER_LOGICS]:
         composedVariablesExclusives
-          .dissimilarExportAgnosticComponentsClientLogics.value,
+          .dissimilarExportAgnosticComponentsServerLogics.value,
       [USE_CLIENT_LOGICS]:
         composedVariablesExclusives
           .dissimilarExportAgnosticComponentsClientLogics.value,
@@ -248,7 +248,7 @@ export const commentedDirectives_dissimilarExportsMessages =
     },
     [USE_SERVER_FUNCTIONS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportServerFunctionsClientLogics
+        composedVariablesExclusives.dissimilarExportServerFunctionsServerLogics
           .value,
       [USE_CLIENT_LOGICS]:
         composedVariablesExclusives.dissimilarExportServerFunctionsClientLogics
@@ -277,7 +277,7 @@ export const commentedDirectives_dissimilarExportsMessages =
     },
     [USE_CLIENT_CONTEXTS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportClientContextsClientLogics
+        composedVariablesExclusives.dissimilarExportClientContextsServerLogics
           .value,
       [USE_CLIENT_LOGICS]:
         composedVariablesExclusives.dissimilarExportClientContextsClientLogics

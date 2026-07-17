@@ -5,6 +5,7 @@ import { getSourceCodeFromPath } from "get-sourcecode";
 import { commentedDirectives_blockedImports } from "../../library/constants/rationales/index.js";
 
 import { blockedImportMessageId } from "../constants/ids/messages/index.js";
+import { blockedImportDataId } from "../constants/ids/data/index.js";
 
 import { getTsExtensionFromFilename } from "../utilities/index.js";
 import { getCommentedDirectiveIntelReadonly } from "../utilities/get-cd-intel-readonly.js";
@@ -73,7 +74,11 @@ export const importSubFlow = (
   );
 
   if (blockedImportRationale) {
-    report({ loc, messageId: blockedImportMessageId });
+    const data = {
+      [blockedImportDataId]: blockedImportRationale,
+    };
+
+    report({ loc, messageId: blockedImportMessageId, data });
     return successFalse;
   }
 

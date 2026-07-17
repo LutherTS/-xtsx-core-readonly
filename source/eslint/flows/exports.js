@@ -70,15 +70,9 @@ export const exportNamedDeclarationFlow = (
       [dissimilarExportDataId]: dissimilarExportRationale,
     };
 
-    report({ loc, messageId: dissimilarExportMessageId, data });
-    return successFalse;
+    report({ loc: node.loc, messageId: dissimilarExportMessageId, data });
+    return;
   }
-
-  // // Reports on dissimilar commented directives.
-  // if (importingFileCommentedDirective !== importedFileCommentedDirective) {
-  //   report({ loc: node.loc, messageId: dissimilarExportMessageId });
-  //   return;
-  // }
 };
 
 // exportAllDeclarationFlow
