@@ -21,9 +21,49 @@ export declare const messageIds: {
         "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED";
         "value": "tsExtensionFailedMessageId";
     };
+    tsExtensionFailedMessageIdA: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDA";
+        "value": "The commented directive could not pass validation due to an incompatible combination with its file extension.";
+    };
+    tsExtensionFailedMessageIdB: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDB";
+        "value": "In this context,";
+    };
+    tsExtensionFailedMessageIdC1: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDC1";
+        "value": "must not have React JSX extensions (like `.tsx`).";
+    };
+    tsExtensionFailedMessageIdC2: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDC2";
+        "value": "must have React JSX extensions (such as `.tsx`).";
+    };
     reactDirectiveFailed: {
         "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED";
         "value": "reactDirectiveFailedMessageId";
+    };
+    reactDirectiveFailedMessageIdA: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDA";
+        "value": "The commented directive could not pass validation due to an incompatible combination with its React directive.";
+    };
+    reactDirectiveFailedMessageIdB: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDB";
+        "value": "In this context,";
+    };
+    reactDirectiveFailedMessageIdC1: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDC1";
+        "value": "must have the `\"use server\"` React directive.";
+    };
+    reactDirectiveFailedMessageIdC2: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDC2";
+        "value": "must have the `\"use client\"` React directive.";
+    };
+    reactDirectiveFailedMessageIdC3: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDC3";
+        "value": "must have the `\"use agnostic\"` React directive.";
+    };
+    reactDirectiveFailedMessageIdC4: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDC4";
+        "value": "must have no React directive.";
     };
     blockedImport: {
         "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT";
@@ -34,7 +74,16 @@ export declare const messageIds: {
         "value": "dissimilarExportMessageId";
     };
 };
-export declare const dataIds: {};
+export declare const dataIds: {
+    tsExtensionFailed: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#TSEXTENSIONFAILED";
+        "value": "tsExtensionFailedDataId";
+    };
+    reactDirectiveFailed: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#REACTDIRECTIVEFAILED";
+        "value": "reactDirectiveFailedDataId";
+    };
+};
 export declare const composedVariablesExclusives: {
     variables: {};
     arguments: {};
@@ -857,5 +906,105 @@ export declare const composedVariablesExclusives: {
     rule: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RULE";
         "value": "rule";
+    };
+    mustHave: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#MUSTHAVE";
+        "value": "must have";
+    };
+    mustNotHave: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#MUSTNOTHAVE";
+        "value": "must not have";
+    };
+    incompatibleCombination: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#INCOMPATIBLECOMBINATION";
+        "value": "The commented directive could not pass validation due to an incompatible combination with its";
+    };
+    fileExtension: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSION";
+        "value": "file extension";
+    };
+    fileExtensionServerLogics: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONSERVERLOGICS";
+        "value": "In this context, Prime Server Logics Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    fileExtensionClientLogics: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONCLIENTLOGICS";
+        "value": "In this context, Prime Client Logics Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    fileExtensionAgnosticLogics: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONAGNOSTICLOGICS";
+        "value": "In this context, Prime Agnostic Logics Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    fileExtensionServerComponents: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONSERVERCOMPONENTS";
+        "value": "In this context, Lineal Server Components Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    fileExtensionClientComponents: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONCLIENTCOMPONENTS";
+        "value": "In this context, Lineal Client Components Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    fileExtensionAgnosticComponents: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONAGNOSTICCOMPONENTS";
+        "value": "In this context, Lineal Agnostic Components Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    fileExtensionServerFunctions: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONSERVERFUNCTIONS";
+        "value": "In this context, Special Server Functions Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    fileExtensionClientContexts: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONCLIENTCONTEXTS";
+        "value": "In this context, Special Client Contexts Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    fileExtensionAgnosticConditions: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONAGNOSTICCONDITIONS";
+        "value": "In this context, Special Agnostic Conditions Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    fileExtensionAgnosticStrategies: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONAGNOSTICSTRATEGIES";
+        "value": "In this context, Special Agnostic Strategies Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    reactDirective: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVE";
+        "value": "React directive";
+    };
+    reactDirectiveServerLogics: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVESERVERLOGICS";
+        "value": "In this context, Prime Server Logics Modules must have no React directive.";
+    };
+    reactDirectiveClientLogics: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVECLIENTLOGICS";
+        "value": "In this context, Prime Client Logics Modules must have the `\"use client\"` React directive.";
+    };
+    reactDirectiveAgnosticLogics: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICLOGICS";
+        "value": "In this context, Prime Agnostic Logics Modules must have the `\"use agnostic\"` React directive.";
+    };
+    reactDirectiveServerComponents: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVESERVERCOMPONENTS";
+        "value": "In this context, Lineal Server Components Modules must have no React directive.";
+    };
+    reactDirectiveClientComponents: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVECLIENTCOMPONENTS";
+        "value": "In this context, Lineal Client Components Modules must have the `\"use client\"` React directive.";
+    };
+    reactDirectiveAgnosticComponents: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICCOMPONENTS";
+        "value": "In this context, Lineal Agnostic Components Modules must have the `\"use agnostic\"` React directive.";
+    };
+    reactDirectiveServerFunctions: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVESERVERFUNCTIONS";
+        "value": "In this context, Special Server Functions Modules must have the `\"use server\"` React directive.";
+    };
+    reactDirectiveClientContexts: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVECLIENTCONTEXTS";
+        "value": "In this context, Special Client Contexts Modules must have the `\"use client\"` React directive.";
+    };
+    reactDirectiveAgnosticConditions: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICCONDITIONS";
+        "value": "In this context, Special Agnostic Conditions Modules must have no React directive.";
+    };
+    reactDirectiveAgnosticStrategies: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICSTRATEGIES";
+        "value": "In this context, Special Agnostic Strategies Modules must have no React directive.";
     };
 };

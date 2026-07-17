@@ -3,7 +3,7 @@ import { successFalse, successTrue } from "@lutherts/error-handling";
 import {
   commentedDirectives_tsExtensionsMessages,
   commentedDirectives_reactDirectivesMessages,
-} from "../../library/constants/commented-directives.js";
+} from "../constants/commented-directives.js";
 
 import {
   tsExtensionFailedMessageId,

@@ -72,7 +72,6 @@ export const importSubFlow = (
     ]
   );
 
-  // That's where the blocked import gets reported.
   if (blockedImportRationale) {
     report({ loc, messageId: blockedImportMessageId });
     return successFalse;

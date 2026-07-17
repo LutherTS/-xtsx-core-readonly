@@ -52,7 +52,7 @@
                   },
                   "tsExtensionFailedMessageIdA": {
                     "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDA",
-                    "value": "The commented directive could not pass validation due to an incompatible combination with its file extension."
+                    "value": "The commented directive could not pass validation due to an incompatible combination with its TypeScript extension."
                   },
                   "tsExtensionFailedMessageIdB": {
                     "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDB",
@@ -98,9 +98,37 @@
                     "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT",
                     "value": "blockedImportMessageId"
                   },
+                  "blockedImportMessageIdA": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDA",
+                    "value": "The kind of the current module is incompatible with that of the module of the import or re-export highlighted here."
+                  },
+                  "blockedImportMessageIdB": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDB",
+                    "value": "In this context,"
+                  },
                   "dissimilarExport": {
                     "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT",
                     "value": "dissimilarExportMessageId"
+                  },
+                  "dissimilarExportMessageIdA": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDA",
+                    "value": "The kind of the current module is dissimilar to that of the module of the re-export highlighted here."
+                  },
+                  "dissimilarExportMessageIdB": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDB",
+                    "value": "In this context,"
+                  },
+                  "dissimilarExportMessageIdC": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDC",
+                    "value": "from the current module and"
+                  },
+                  "dissimilarExportMessageIdD": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDD",
+                    "value": "from the module of the re-export need to be same."
+                  },
+                  "dissimilarExportMessageIdE": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDE",
+                    "value": "can only re-export from modules of the same kind."
                   }
                 },
                 "data": {
@@ -111,6 +139,14 @@
                   "reactDirectiveFailed": {
                     "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#REACTDIRECTIVEFAILED",
                     "value": "reactDirectiveFailedDataId"
+                  },
+                  "blockedImport": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#BLOCKEDIMPORT",
+                    "value": "blockedImportDataId"
+                  },
+                  "dissimilarExport": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#DISSIMILAREXPORT",
+                    "value": "dissimilarExportDataId"
                   }
                 }
               }
@@ -954,48 +990,60 @@
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#INCOMPATIBLECOMBINATION",
         "value": "The commented directive could not pass validation due to an incompatible combination with its"
       },
-      "fileExtension": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSION",
-        "value": "file extension"
+      "_theKindIs": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_THEKINDIS",
+        "value": "The kind of the current module is"
       },
-      "fileExtensionServerLogics": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONSERVERLOGICS",
+      "thatOfTheModuleOfThe": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#THATOFTHEMODULEOFTHE",
+        "value": "that of the module of the"
+      },
+      "highlightedHere": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#HIGHLIGHTEDHERE",
+        "value": "highlighted here"
+      },
+      "tsExtension": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSION",
+        "value": "TypeScript extension"
+      },
+      "tsExtensionServerLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONSERVERLOGICS",
         "value": "In this context, Prime Server Logics Modules must not have React JSX extensions (like `.tsx`)."
       },
-      "fileExtensionClientLogics": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONCLIENTLOGICS",
+      "tsExtensionClientLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONCLIENTLOGICS",
         "value": "In this context, Prime Client Logics Modules must not have React JSX extensions (like `.tsx`)."
       },
-      "fileExtensionAgnosticLogics": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONAGNOSTICLOGICS",
+      "tsExtensionAgnosticLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICLOGICS",
         "value": "In this context, Prime Agnostic Logics Modules must not have React JSX extensions (like `.tsx`)."
       },
-      "fileExtensionServerComponents": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONSERVERCOMPONENTS",
+      "tsExtensionServerComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONSERVERCOMPONENTS",
         "value": "In this context, Lineal Server Components Modules must have React JSX extensions (such as `.tsx`)."
       },
-      "fileExtensionClientComponents": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONCLIENTCOMPONENTS",
+      "tsExtensionClientComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONCLIENTCOMPONENTS",
         "value": "In this context, Lineal Client Components Modules must have React JSX extensions (such as `.tsx`)."
       },
-      "fileExtensionAgnosticComponents": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONAGNOSTICCOMPONENTS",
+      "tsExtensionAgnosticComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICCOMPONENTS",
         "value": "In this context, Lineal Agnostic Components Modules must have React JSX extensions (such as `.tsx`)."
       },
-      "fileExtensionServerFunctions": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONSERVERFUNCTIONS",
+      "tsExtensionServerFunctions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONSERVERFUNCTIONS",
         "value": "In this context, Special Server Functions Modules must not have React JSX extensions (like `.tsx`)."
       },
-      "fileExtensionClientContexts": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONCLIENTCONTEXTS",
+      "tsExtensionClientContexts": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONCLIENTCONTEXTS",
         "value": "In this context, Special Client Contexts Modules must have React JSX extensions (such as `.tsx`)."
       },
-      "fileExtensionAgnosticConditions": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONAGNOSTICCONDITIONS",
+      "tsExtensionAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICCONDITIONS",
         "value": "In this context, Special Agnostic Conditions Modules must have React JSX extensions (such as `.tsx`)."
       },
-      "fileExtensionAgnosticStrategies": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#FILEEXTENSIONAGNOSTICSTRATEGIES",
+      "tsExtensionAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICSTRATEGIES",
         "value": "In this context, Special Agnostic Strategies Modules must have React JSX extensions (such as `.tsx`)."
       },
       "reactDirective": {
@@ -1041,6 +1089,294 @@
       "reactDirectiveAgnosticStrategies": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICSTRATEGIES",
         "value": "In this context, Special Agnostic Strategies Modules must have no React directive."
+      },
+      "dissimilarExportServerLogicsClientLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSCLIENTLOGICS",
+        "value": "In this context, `'use server logics'` from the current module and `'use client logics'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerLogicsAgnosticLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICLOGICS",
+        "value": "In this context, `'use server logics'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerLogicsServerComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSSERVERCOMPONENTS",
+        "value": "In this context, `'use server logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerLogicsClientComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSCLIENTCOMPONENTS",
+        "value": "In this context, `'use server logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerLogicsAgnosticComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICCOMPONENTS",
+        "value": "In this context, `'use server logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerLogicsServerFunctions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSSERVERFUNCTIONS",
+        "value": "In this context, `'use server logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerLogicsClientContexts": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSCLIENTCONTEXTS",
+        "value": "In this context, `'use server logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerLogicsAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICCONDITIONS",
+        "value": "In this context, `'use server logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerLogicsAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICSTRATEGIES",
+        "value": "In this context, `'use server logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientLogicsServerLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSSERVERLOGICS",
+        "value": "In this context, `'use client logics'` from the current module and `'use server logics'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientLogicsAgnosticLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICLOGICS",
+        "value": "In this context, `'use client logics'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientLogicsServerComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSSERVERCOMPONENTS",
+        "value": "In this context, `'use client logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientLogicsClientComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSCLIENTCOMPONENTS",
+        "value": "In this context, `'use client logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientLogicsAgnosticComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICCOMPONENTS",
+        "value": "In this context, `'use client logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientLogicsServerFunctions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSSERVERFUNCTIONS",
+        "value": "In this context, `'use client logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientLogicsClientContexts": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSCLIENTCONTEXTS",
+        "value": "In this context, `'use client logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientLogicsAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICCONDITIONS",
+        "value": "In this context, `'use client logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientLogicsAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICSTRATEGIES",
+        "value": "In this context, `'use client logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticLogicsServerLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSSERVERLOGICS",
+        "value": "In this context, `'use agnostic logics'` from the current module and `'use server logics'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticLogicsClientLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSCLIENTLOGICS",
+        "value": "In this context, `'use agnostic logics'` from the current module and `'use client logics'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticLogicsServerComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSSERVERCOMPONENTS",
+        "value": "In this context, `'use agnostic logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticLogicsClientComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSCLIENTCOMPONENTS",
+        "value": "In this context, `'use agnostic logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticLogicsAgnosticComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSAGNOSTICCOMPONENTS",
+        "value": "In this context, `'use agnostic logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticLogicsServerFunctions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSSERVERFUNCTIONS",
+        "value": "In this context, `'use agnostic logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticLogicsClientContexts": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSCLIENTCONTEXTS",
+        "value": "In this context, `'use agnostic logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticLogicsAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSAGNOSTICCONDITIONS",
+        "value": "In this context, `'use agnostic logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticLogicsAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSAGNOSTICSTRATEGIES",
+        "value": "In this context, `'use agnostic logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerComponentsServerLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSSERVERLOGICS",
+        "value": "In this context, `'use server components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerComponentsClientLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSCLIENTLOGICS",
+        "value": "In this context, `'use server components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerComponentsAgnosticLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICLOGICS",
+        "value": "In this context, `'use server components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerComponentsClientComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSCLIENTCOMPONENTS",
+        "value": "In this context, `'use server components'` from the current module and `'use client components'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerComponentsAgnosticComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICCOMPONENTS",
+        "value": "In this context, `'use server components'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerComponentsServerFunctions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSSERVERFUNCTIONS",
+        "value": "In this context, `'use server components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerComponentsClientContexts": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSCLIENTCONTEXTS",
+        "value": "In this context, `'use server components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerComponentsAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICCONDITIONS",
+        "value": "In this context, `'use server components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerComponentsAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICSTRATEGIES",
+        "value": "In this context, `'use server components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientComponentsServerLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSSERVERLOGICS",
+        "value": "In this context, `'use client components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientComponentsClientLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSCLIENTLOGICS",
+        "value": "In this context, `'use client components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientComponentsAgnosticLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICLOGICS",
+        "value": "In this context, `'use client components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientComponentsServerComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSSERVERCOMPONENTS",
+        "value": "In this context, `'use client components'` from the current module and `'use server components'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientComponentsAgnosticComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICCOMPONENTS",
+        "value": "In this context, `'use client components'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientComponentsServerFunctions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSSERVERFUNCTIONS",
+        "value": "In this context, `'use client components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientComponentsClientContexts": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSCLIENTCONTEXTS",
+        "value": "In this context, `'use client components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientComponentsAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICCONDITIONS",
+        "value": "In this context, `'use client components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientComponentsAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICSTRATEGIES",
+        "value": "In this context, `'use client components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticComponentsServerLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSSERVERLOGICS",
+        "value": "In this context, `'use agnostic components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticComponentsClientLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSCLIENTLOGICS",
+        "value": "In this context, `'use agnostic components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticComponentsAgnosticLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSAGNOSTICLOGICS",
+        "value": "In this context, `'use agnostic components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticComponentsServerComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSSERVERCOMPONENTS",
+        "value": "In this context, `'use agnostic components'` from the current module and `'use server components'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticComponentsClientComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSCLIENTCOMPONENTS",
+        "value": "In this context, `'use agnostic components'` from the current module and `'use client components'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticComponentsServerFunctions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSSERVERFUNCTIONS",
+        "value": "In this context, `'use agnostic components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticComponentsClientContexts": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSCLIENTCONTEXTS",
+        "value": "In this context, `'use agnostic components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticComponentsAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSAGNOSTICCONDITIONS",
+        "value": "In this context, `'use agnostic components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportAgnosticComponentsAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSAGNOSTICSTRATEGIES",
+        "value": "In this context, `'use agnostic components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerFunctionsServerLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSSERVERLOGICS",
+        "value": "In this context, `'use server functions'` from the current module and `'use server logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerFunctionsClientLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSCLIENTLOGICS",
+        "value": "In this context, `'use server functions'` from the current module and `'use client logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerFunctionsAgnosticLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICLOGICS",
+        "value": "In this context, `'use server functions'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerFunctionsServerComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSSERVERCOMPONENTS",
+        "value": "In this context, `'use server functions'` from the current module and `'use server components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerFunctionsClientComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSCLIENTCOMPONENTS",
+        "value": "In this context, `'use server functions'` from the current module and `'use client components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerFunctionsAgnosticComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICCOMPONENTS",
+        "value": "In this context, `'use server functions'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerFunctionsClientContexts": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSCLIENTCONTEXTS",
+        "value": "In this context, `'use server functions'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerFunctionsAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICCONDITIONS",
+        "value": "In this context, `'use server functions'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportServerFunctionsAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICSTRATEGIES",
+        "value": "In this context, `'use server functions'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientContextsServerLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSSERVERLOGICS",
+        "value": "In this context, `'use client contexts'` from the current module and `'use server logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientContextsClientLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSCLIENTLOGICS",
+        "value": "In this context, `'use client contexts'` from the current module and `'use client logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientContextsAgnosticLogics": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICLOGICS",
+        "value": "In this context, `'use client contexts'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientContextsServerComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSSERVERCOMPONENTS",
+        "value": "In this context, `'use client contexts'` from the current module and `'use server components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientContextsClientComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSCLIENTCOMPONENTS",
+        "value": "In this context, `'use client contexts'` from the current module and `'use client components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientContextsAgnosticComponents": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICCOMPONENTS",
+        "value": "In this context, `'use client contexts'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientContextsServerFunctions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSSERVERFUNCTIONS",
+        "value": "In this context, `'use client contexts'` from the current module and `'use server functions'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientContextsAgnosticConditions": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICCONDITIONS",
+        "value": "In this context, `'use client contexts'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind."
+      },
+      "dissimilarExportClientContextsAgnosticStrategies": {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICSTRATEGIES",
+        "value": "In this context, `'use client contexts'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind."
       }
     }
   },

@@ -4,6 +4,8 @@ import {
 } from "../../library/constants/commented-directives.js";
 
 import { dissimilarExportMessageId } from "../constants/ids/messages/index.js";
+import { dissimilarExportDataId } from "../constants/ids/data/index.js";
+import { commentedDirectives_dissimilarExportsMessages } from "../constants/commented-directives.js";
 
 import { importSubFlow } from "./imports.js";
 
@@ -56,10 +58,27 @@ export const exportNamedDeclarationFlow = (
     return;
 
   // Reports on dissimilar commented directives.
-  if (importingFileCommentedDirective !== importedFileCommentedDirective) {
-    report({ loc: node.loc, messageId: dissimilarExportMessageId });
-    return;
+  const dissimilarExportRationale = /** @type {string | undefined} */ (
+    commentedDirectives_dissimilarExportsMessages[
+      importingFileCommentedDirective
+    ][importedFileCommentedDirective]
+  );
+
+  if (dissimilarExportRationale) {
+    // if (importingFileCommentedDirective !== importedFileCommentedDirective) {
+    const data = {
+      [dissimilarExportDataId]: dissimilarExportRationale,
+    };
+
+    report({ loc, messageId: dissimilarExportMessageId, data });
+    return successFalse;
   }
+
+  // // Reports on dissimilar commented directives.
+  // if (importingFileCommentedDirective !== importedFileCommentedDirective) {
+  //   report({ loc: node.loc, messageId: dissimilarExportMessageId });
+  //   return;
+  // }
 };
 
 // exportAllDeclarationFlow

@@ -58,7 +58,7 @@ import { commentVariablesData as getSourceCodeCommentVariablesData } from "get-s
 
 const libraries = {
   [coreReadonlyCommentVariablesData.libraryKey]:
-    coreReadonlyCommentVariablesData.libraryVariations.FR,
+    coreReadonlyCommentVariablesData.libraryVariations.EN,
 
   [errorHandlingCommentVariablesData.libraryKey]:
     errorHandlingCommentVariablesData.libraryVariations.EN,

@@ -11,6 +11,7 @@ import {
 import {
   tsExtensionFailedDataId,
   reactDirectiveFailedDataId,
+  dissimilarExportDataId,
 } from "../constants/ids/data/index.js";
 
 import { highlightFirstLineOfCode } from "../utilities/index.js";
@@ -39,12 +40,14 @@ const rule = /** @type {ImportRulesRule} */ ({
     },
     schema: [],
     messages: {
+      // ...I'll need to make that space utility just in case. At the end. In fact, I'll make it in @lutherts/error-handling.
       [tsExtensionFailedMessageId]: `${messageIds.tsExtensionFailedMessageIdA.value}
 {{ ${tsExtensionFailedDataId} }} `,
       [reactDirectiveFailedMessageId]: `${messageIds.reactDirectiveFailedMessageIdA.value}
 {{ ${reactDirectiveFailedDataId} }} `,
       [blockedImportMessageId]: `blockedImportMessageId`,
-      [dissimilarExportMessageId]: `dissimilarExportMessageId`,
+      [dissimilarExportMessageId]: `${messageIds.dissimilarExportMessageIdA.value}
+{{ ${dissimilarExportDataId} }} `,
     },
   },
   create: (context) => {

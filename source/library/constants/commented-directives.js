@@ -89,30 +89,6 @@ export const commentedDirectives_tsExtensionsSets = Object.freeze({
   [USE_AGNOSTIC_STRATEGIES]: tsReactExtensionsSet,
 });
 
-/** @public */
-export const commentedDirectives_tsExtensionsMessages = Object.freeze({
-  [USE_SERVER_LOGICS]:
-    composedVariablesExclusives.fileExtensionServerLogics.value,
-  [USE_CLIENT_LOGICS]:
-    composedVariablesExclusives.fileExtensionClientLogics.value,
-  [USE_AGNOSTIC_LOGICS]:
-    composedVariablesExclusives.fileExtensionAgnosticLogics.value,
-  [USE_SERVER_COMPONENTS]:
-    composedVariablesExclusives.fileExtensionServerComponents.value,
-  [USE_CLIENT_COMPONENTS]:
-    composedVariablesExclusives.fileExtensionClientComponents.value,
-  [USE_AGNOSTIC_COMPONENTS]:
-    composedVariablesExclusives.fileExtensionAgnosticComponents.value,
-  [USE_SERVER_FUNCTIONS]:
-    composedVariablesExclusives.fileExtensionServerFunctions.value,
-  [USE_CLIENT_CONTEXTS]:
-    composedVariablesExclusives.fileExtensionClientContexts.value,
-  [USE_AGNOSTIC_CONDITIONS]:
-    composedVariablesExclusives.fileExtensionAgnosticConditions.value,
-  [USE_AGNOSTIC_STRATEGIES]:
-    composedVariablesExclusives.fileExtensionAgnosticStrategies.value,
-});
-
 /* React directives (including "use agnostic") */
 
 /** @public */
@@ -146,28 +122,4 @@ export const commentedDirectives_reactDirectives = Object.freeze({
   [USE_CLIENT_CONTEXTS]: USE_CLIENT,
   [USE_AGNOSTIC_CONDITIONS]: noDirective,
   [USE_AGNOSTIC_STRATEGIES]: noDirective,
-});
-
-/** @public */
-export const commentedDirectives_reactDirectivesMessages = Object.freeze({
-  [USE_SERVER_LOGICS]:
-    composedVariablesExclusives.reactDirectiveServerLogics.value,
-  [USE_CLIENT_LOGICS]:
-    composedVariablesExclusives.reactDirectiveClientLogics.value,
-  [USE_AGNOSTIC_LOGICS]:
-    composedVariablesExclusives.reactDirectiveAgnosticLogics.value,
-  [USE_SERVER_COMPONENTS]:
-    composedVariablesExclusives.reactDirectiveServerComponents.value,
-  [USE_CLIENT_COMPONENTS]:
-    composedVariablesExclusives.reactDirectiveClientComponents.value,
-  [USE_AGNOSTIC_COMPONENTS]:
-    composedVariablesExclusives.reactDirectiveAgnosticComponents.value,
-  [USE_SERVER_FUNCTIONS]:
-    composedVariablesExclusives.reactDirectiveServerFunctions.value,
-  [USE_CLIENT_CONTEXTS]:
-    composedVariablesExclusives.reactDirectiveClientContexts.value,
-  [USE_AGNOSTIC_CONDITIONS]:
-    composedVariablesExclusives.reactDirectiveAgnosticConditions.value,
-  [USE_AGNOSTIC_STRATEGIES]:
-    composedVariablesExclusives.reactDirectiveAgnosticStrategies.value,
 });
