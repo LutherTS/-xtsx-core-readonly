@@ -22,7 +22,7 @@ export const getCommentedDirectiveIntelReadonly = (
   // Gets the commented directive from the `sourceCode`.
   const commentedDirective = getCommentedDirectiveFromSourceCode(sourceCode);
   // Does nothing if the file doesn't have a commented directive.
-  if (!commentedDirective) return /** @type {const} */ ({ ...successFalse });
+  if (!commentedDirective) return successFalse;
 
   // Validates the commented directive to its TypeScript extension.
   const validateCommentedDirectiveWithTsExtensionResults =

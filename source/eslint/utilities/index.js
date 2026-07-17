@@ -35,32 +35,22 @@ export const getTsExtensionFromFilename = (/** @type {string} */ filename) => {
   if (tsExtensionsSet.has(extension)) {
     return /** @type {const} */ ({
       tsExtension: /** @type {TsExtension} */ (extension),
-      extension,
-      isTypeScriptExtension: true,
       ...successTrue,
     });
   }
 
   if (jsExtensionsSet.has(extension)) {
-    return /** @type {const} */ ({
-      jsExtension: /** @type {JsExtension} */ (extension),
-      isTypeScriptExtension: false,
-      ...successFalse,
-    });
+    return successFalse;
   }
 
-  return /** @type {const} */ ({
-    extension,
-    isTypeScriptExtension: null,
-    ...successFalse,
-  });
+  return successFalse;
 };
 
 /* getCommentedDirectiveFromSourceCode */
 
 const stripQuotes = (/** @type {string} */ string) => {
   // Immediately returns successFalse if the string at hand is shorter or equal to the two characters of its expected quotation marks.
-  if (string.length <= 2) return /** @type {const} */ ({ ...successFalse });
+  if (string.length <= 2) return successFalse;
 
   // With the guarantee therefore that the string cannot be an empty string and is of at least length 1.
   const stringQuotesStripped = string.slice(1, -1);
@@ -69,8 +59,7 @@ const stripQuotes = (/** @type {string} */ string) => {
 
 const stringIsSingleQuoted = (/** @type {string} */ string) => {
   const stripQuotesResults = stripQuotes(string);
-  if (!stripQuotesResults.success)
-    return /** @type {const} */ ({ ...successFalse });
+  if (!stripQuotesResults.success) return successFalse;
 
   const { stringQuotesStripped } = stripQuotesResults;
 
@@ -87,7 +76,7 @@ const stringIsSingleQuoted = (/** @type {string} */ string) => {
       ...successTrue,
     });
   } else {
-    return /** @type {const} */ ({ ...successFalse });
+    return successFalse;
   }
 };
 
@@ -176,14 +165,8 @@ export const validateCommentedDirectiveWithTsExtension = (
   const tsExtensionsSet =
     commentedDirectives_tsExtensionsSets[commentedDirective];
 
-  if (tsExtensionsSet.has(tsExtension))
-    return /** @type {const} */ ({
-      ...successTrue,
-    });
-  else
-    return /** @type {const} */ ({
-      ...successFalse,
-    });
+  if (tsExtensionsSet.has(tsExtension)) return successTrue;
+  else return successFalse;
 };
 
 /* validateCommentedDirectiveWithReactDirective */
@@ -196,14 +179,8 @@ export const validateCommentedDirectiveWithReactDirective = (
   const expectedReactDirective =
     commentedDirectives_reactDirectives[commentedDirective];
 
-  if (expectedReactDirective === reactDirective)
-    return /** @type {const} */ ({
-      ...successTrue,
-    });
-  else
-    return /** @type {const} */ ({
-      ...successFalse,
-    });
+  if (expectedReactDirective === reactDirective) return successTrue;
+  else return successFalse;
 };
 
 /* makeResolver */
