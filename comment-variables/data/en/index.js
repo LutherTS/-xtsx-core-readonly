@@ -26,12 +26,24 @@ export const enData = Object.freeze({
               }),
               _theRulesAre:
                 "The rules are" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE */,
-              rules: Object.freeze({}),
+              rules: Object.freeze({
+                importRules:
+                  "Enforces DFA (Directive-First Architecture) import rules based on the importing file's commented directive and on that of the files it imports and/or re-exports." /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES */,
+              }),
               _theMessagesAre:
                 "The messages are" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE */,
             }),
             ids: Object.freeze({
-              messages: Object.freeze({}),
+              messages: Object.freeze({
+                tsExtensionFailed:
+                  "tsExtensionFailedMessageId" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED */,
+                reactDirectiveFailed:
+                  "reactDirectiveFailedMessageId" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED */,
+                blockedImport:
+                  "blockedImportMessageId" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT */,
+                dissimilarExport:
+                  "dissimilarExportMessageId" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT */,
+              }),
               data: Object.freeze({}),
             }),
           }),

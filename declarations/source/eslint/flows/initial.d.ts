@@ -1,7 +1,7 @@
 export type SourceCode = import("../../types/index.js").SourceCode;
 export type ImportRulesReport = import("../../types/index.ts").ImportRulesReport;
 export type SourceLocation = import("../../types/index.ts").SourceLocation;
-export declare const importingFileFlow: (filename: string, sourceCode: SourceCode, report: ImportRulesReport, loc: SourceLocation) => Readonly<{
+export declare const initialFlow: (filename: string, sourceCode: SourceCode, report: ImportRulesReport, loc: SourceLocation) => Readonly<{
     success: false;
 }> | {
     readonly success: true;

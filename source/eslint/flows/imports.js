@@ -4,6 +4,8 @@ import { getSourceCodeFromPath } from "get-sourcecode";
 
 import { commentedDirectives_blockedImports } from "../../library/constants/rationales/index.js";
 
+import { blockedImportMessageId } from "../constants/ids/messages/index.js";
+
 import { getTsExtensionFromFilename } from "../utilities/index.js";
 import { getCommentedDirectiveIntelReadonly } from "../utilities/get-cd-intel-readonly.js";
 
@@ -72,11 +74,9 @@ export const importSubFlow = (
 
   // That's where the blocked import gets reported.
   if (blockedImportRationale) {
-    console.debug("Import blocked.");
+    report({ loc, messageId: blockedImportMessageId });
     return successFalse;
   }
-
-  console.debug("Import allowed.");
 
   return /** @type {const} */ ({
     importedFileCommentedDirective,

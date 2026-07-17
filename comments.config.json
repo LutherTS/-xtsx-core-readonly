@@ -33,14 +33,36 @@
                   "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE",
                   "value": "The rules are"
                 },
-                "rules": {},
+                "rules": {
+                  "importRules": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES",
+                    "value": "Enforces DFA (Directive-First Architecture) import rules based on the importing file's commented directive and on that of the files it imports and/or re-exports."
+                  }
+                },
                 "_theMessagesAre": {
                   "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE",
                   "value": "The messages are"
                 }
               },
               "ids": {
-                "messages": {},
+                "messages": {
+                  "tsExtensionFailed": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED",
+                    "value": "tsExtensionFailedMessageId"
+                  },
+                  "reactDirectiveFailed": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED",
+                    "value": "reactDirectiveFailedMessageId"
+                  },
+                  "blockedImport": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT",
+                    "value": "blockedImportMessageId"
+                  },
+                  "dissimilarExport": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT",
+                    "value": "dissimilarExportMessageId"
+                  }
+                },
                 "data": {}
               }
             }
@@ -904,14 +926,36 @@
                   "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE",
                   "value": "Les règles sont"
                 },
-                "rules": {},
+                "rules": {
+                  "importRules": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES",
+                    "value": "Applique les règles d'import de l'Architecture à priorité directive en se basant sur la directive commentée du fichier qui importe et sur les directives commentées des fichiers qu'il importe et/ou ré-exporte."
+                  }
+                },
                 "_theMessagesAre": {
                   "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE",
                   "value": "Les messages sont"
                 }
               },
               "ids": {
-                "messages": {},
+                "messages": {
+                  "tsExtensionFailed": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED",
+                    "value": "tsExtensionFailedMessageId"
+                  },
+                  "reactDirectiveFailed": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED",
+                    "value": "reactDirectiveFailedMessageId"
+                  },
+                  "blockedImport": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT",
+                    "value": "blockedImportMessageId"
+                  },
+                  "dissimilarExport": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT",
+                    "value": "dissimilarExportMessageId"
+                  }
+                },
                 "data": {}
               }
             }

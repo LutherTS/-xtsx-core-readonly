@@ -1,4 +1,11 @@
 import { importRulesName } from "../constants/names/rules/index.js";
+import { importRulesDescription } from "../constants/descriptions/rules/index.js";
+import {
+  tsExtensionFailedMessageId,
+  reactDirectiveFailedMessageId,
+  blockedImportMessageId,
+  dissimilarExportMessageId,
+} from "../constants/ids/messages/index.js";
 
 import { highlightFirstLineOfCode } from "../utilities/index.js";
 
@@ -21,11 +28,16 @@ import {
 const rule = /** @type {ImportRulesRule} */ ({
   meta: {
     type: "problem",
-    // The messages are:
-    // - commented directive but not the right extension
-    // - commented directive but not the right React directive
-    // - blocked imports
-    // - dissimilar exports
+    docs: {
+      description: importRulesDescription,
+    },
+    schema: [],
+    messages: {
+      [tsExtensionFailedMessageId]: `tsExtensionFailedMessageId`,
+      [reactDirectiveFailedMessageId]: `reactDirectiveFailedMessageId`,
+      [blockedImportMessageId]: `blockedImportMessageId`,
+      [dissimilarExportMessageId]: `dissimilarExportMessageId`,
+    },
   },
   create: (context) => {
     const { sourceCode, filename, report } = context;

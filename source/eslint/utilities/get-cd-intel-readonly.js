@@ -1,6 +1,11 @@
 import { successFalse, successTrue } from "@lutherts/error-handling";
 
 import {
+  tsExtensionFailedMessageId,
+  reactDirectiveFailedMessageId,
+} from "../constants/ids/messages/index.js";
+
+import {
   getCommentedDirectiveFromSourceCode,
   getReactDirectiveFromSourceCode,
   validateCommentedDirectiveWithTsExtension,
@@ -31,8 +36,11 @@ export const getCommentedDirectiveIntelReadonly = (
   // Validates the commented directive to its TypeScript extension.
   const validateCommentedDirectiveWithTsExtensionResults =
     validateCommentedDirectiveWithTsExtension(commentedDirective, tsExtension);
-  if (!validateCommentedDirectiveWithTsExtensionResults.success)
-    return validateCommentedDirectiveWithTsExtensionResults; // this will warrant a report
+  if (!validateCommentedDirectiveWithTsExtensionResults.success) {
+    report({ loc, messageId: tsExtensionFailedMessageId });
+    return validateCommentedDirectiveWithTsExtensionResults;
+  }
+  // this will warrant a report
 
   // Gets the React directive or lack thereof too.
   const reactDirective = getReactDirectiveFromSourceCode(sourceCode);
@@ -43,8 +51,11 @@ export const getCommentedDirectiveIntelReadonly = (
       commentedDirective,
       reactDirective,
     );
-  if (!validateCommentedDirectiveWithReactDirectiveResults.success)
-    return validateCommentedDirectiveWithReactDirectiveResults; // this will warrant a report
+  if (!validateCommentedDirectiveWithReactDirectiveResults.success) {
+    report({ loc, messageId: reactDirectiveFailedMessageId });
+    return validateCommentedDirectiveWithReactDirectiveResults;
+  }
+  // this will warrant a report
 
   return /** @type {const} */ ({
     commentedDirective,

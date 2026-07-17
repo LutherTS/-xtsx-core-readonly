@@ -7,6 +7,14 @@ import type {
   reactDirectives,
 } from "../library/constants/commented-directives.js";
 
+import {
+  tsExtensionFailedMessageId,
+  reactDirectiveFailedMessageId,
+  blockedImportMessageId,
+  dissimilarExportMessageId,
+} from "../eslint/constants/ids/messages/index.js";
+import { importRulesDescription } from "../eslint/constants/descriptions/rules/index.js";
+
 export type JsExtension = (typeof jsExtensions)[number];
 
 export type TsExtension = (typeof tsExtensions)[number];
@@ -28,12 +36,28 @@ export type RuleModule<
   V extends string = string,
 > = TSESLint.RuleModule<RuleMessageIds<T>, RuleOptions<U>, RuleDocs<V>>;
 
-export type ImportRulesRule = RuleModule;
+type ImportRulesMessageId =
+  | typeof tsExtensionFailedMessageId
+  | typeof reactDirectiveFailedMessageId
+  | typeof blockedImportMessageId
+  | typeof dissimilarExportMessageId;
+
+type ImportRulesOptions = [];
+
+type ImportRulesDescription = typeof importRulesDescription;
+
+export type ImportRulesRule = RuleModule<
+  ImportRulesMessageId,
+  ImportRulesOptions,
+  ImportRulesDescription
+>;
 
 export type ReportDescriptor<T extends string = string> =
   TSESLint.ReportDescriptor<RuleMessageIds<T>>;
 
-export type ImportRulesReport = (descriptor: ReportDescriptor) => void;
+export type ImportRulesReport = (
+  descriptor: ReportDescriptor<ImportRulesMessageId>,
+) => void;
 
 export type { SourceCode } from "eslint";
 

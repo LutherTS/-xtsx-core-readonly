@@ -3,6 +3,8 @@ import {
   USE_AGNOSTIC_STRATEGIES,
 } from "../../library/constants/commented-directives.js";
 
+import { dissimilarExportMessageId } from "../constants/ids/messages/index.js";
+
 import { importSubFlow } from "./imports.js";
 
 /**
@@ -55,6 +57,8 @@ export const exportNamedDeclarationFlow = (
 
   // Reports on dissimilar commented directives.
   if (importingFileCommentedDirective !== importedFileCommentedDirective) {
+    report({ loc: node.loc, messageId: dissimilarExportMessageId });
+    return;
   }
 };
 
