@@ -31,3 +31,13 @@ export declare const validateCommentedDirectiveWithReactDirective: (commentedDir
 }>;
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER */
 export declare const makeResolver: (tsconfigResults: TsconfigResults) => ResolverFactory;
+export declare const highlightFirstLineOfCode: (sourceCode: SourceCode) => {
+    readonly start: {
+        readonly line: 1;
+        readonly column: 0;
+    };
+    readonly end: {
+        readonly line: 1;
+        readonly column: number;
+    };
+};

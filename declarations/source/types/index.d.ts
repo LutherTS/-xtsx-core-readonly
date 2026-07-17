@@ -13,7 +13,7 @@ export type RuleDocs<T extends string = string> = {
 export type RuleModule<T extends string = string, U extends unknown[] = [], V extends string = string> = TSESLint.RuleModule<RuleMessageIds<T>, RuleOptions<U>, RuleDocs<V>>;
 export type ImportRulesRule = RuleModule;
 export type ReportDescriptor<T extends string = string> = TSESLint.ReportDescriptor<RuleMessageIds<T>>;
-export type ImportRulesReport = ReportDescriptor;
+export type ImportRulesReport = (descriptor: ReportDescriptor) => void;
 export type { SourceCode } from "eslint";
 export type ReactDirective = (typeof reactDirectives)[number];
 export type ReactDirectiveWithNull = ReactDirective | null;
@@ -21,3 +21,4 @@ export type TsconfigResults = NonNullable<ReturnType<typeof getTsconfig>>;
 export type ImportDeclaration = TSESTree.ImportDeclaration;
 export type ImportExpression = TSESTree.ImportExpression;
 export type { ResolverFactory } from "oxc-resolver";
+export type SourceLocation = TSESTree.SourceLocation;

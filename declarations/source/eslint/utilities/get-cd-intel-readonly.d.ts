@@ -1,6 +1,8 @@
 export type SourceCode = import("../../types/index.ts").SourceCode;
 export type TsExtension = import("../../types/index.ts").TsExtension;
-export declare const getCommentedDirectiveIntelReadonly: (sourceCode: SourceCode, tsExtension: TsExtension) => Readonly<{
+export type ImportRulesReport = import("../../types/index.ts").ImportRulesReport;
+export type SourceLocation = import("../../types/index.ts").SourceLocation;
+export declare const getCommentedDirectiveIntelReadonly: (sourceCode: SourceCode, tsExtension: TsExtension, report: ImportRulesReport, loc: SourceLocation) => Readonly<{
     success: false;
 }> | {
     readonly success: true;
