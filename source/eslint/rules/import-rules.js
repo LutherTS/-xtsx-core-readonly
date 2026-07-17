@@ -1,3 +1,5 @@
+import { messageIds } from "../../comment-variables/index.js";
+
 import { importRulesName } from "../constants/names/rules/index.js";
 import { importRulesDescription } from "../constants/descriptions/rules/index.js";
 import {
@@ -6,6 +8,10 @@ import {
   blockedImportMessageId,
   dissimilarExportMessageId,
 } from "../constants/ids/messages/index.js";
+import {
+  tsExtensionFailedDataId,
+  reactDirectiveFailedDataId,
+} from "../constants/ids/data/index.js";
 
 import { highlightFirstLineOfCode } from "../utilities/index.js";
 
@@ -33,8 +39,10 @@ const rule = /** @type {ImportRulesRule} */ ({
     },
     schema: [],
     messages: {
-      [tsExtensionFailedMessageId]: `tsExtensionFailedMessageId`,
-      [reactDirectiveFailedMessageId]: `reactDirectiveFailedMessageId`,
+      [tsExtensionFailedMessageId]: `${messageIds.tsExtensionFailedMessageIdA.value}
+{{ ${tsExtensionFailedDataId} }} `,
+      [reactDirectiveFailedMessageId]: `${messageIds.reactDirectiveFailedMessageIdA.value}
+{{ ${reactDirectiveFailedDataId} }} `,
       [blockedImportMessageId]: `blockedImportMessageId`,
       [dissimilarExportMessageId]: `dissimilarExportMessageId`,
     },

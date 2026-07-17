@@ -1,9 +1,18 @@
 import { successFalse, successTrue } from "@lutherts/error-handling";
 
 import {
+  commentedDirectives_tsExtensionsMessages,
+  commentedDirectives_reactDirectivesMessages,
+} from "../../library/constants/commented-directives.js";
+
+import {
   tsExtensionFailedMessageId,
   reactDirectiveFailedMessageId,
 } from "../constants/ids/messages/index.js";
+import {
+  tsExtensionFailedDataId,
+  reactDirectiveFailedDataId,
+} from "../constants/ids/data/index.js";
 
 import {
   getCommentedDirectiveFromSourceCode,
@@ -37,10 +46,14 @@ export const getCommentedDirectiveIntelReadonly = (
   const validateCommentedDirectiveWithTsExtensionResults =
     validateCommentedDirectiveWithTsExtension(commentedDirective, tsExtension);
   if (!validateCommentedDirectiveWithTsExtensionResults.success) {
-    report({ loc, messageId: tsExtensionFailedMessageId });
+    const data = {
+      [tsExtensionFailedDataId]:
+        commentedDirectives_tsExtensionsMessages[commentedDirective],
+    };
+
+    report({ loc, messageId: tsExtensionFailedMessageId, data });
     return validateCommentedDirectiveWithTsExtensionResults;
   }
-  // this will warrant a report
 
   // Gets the React directive or lack thereof too.
   const reactDirective = getReactDirectiveFromSourceCode(sourceCode);
@@ -52,10 +65,14 @@ export const getCommentedDirectiveIntelReadonly = (
       reactDirective,
     );
   if (!validateCommentedDirectiveWithReactDirectiveResults.success) {
-    report({ loc, messageId: reactDirectiveFailedMessageId });
+    const data = {
+      [reactDirectiveFailedDataId]:
+        commentedDirectives_reactDirectivesMessages[commentedDirective],
+    };
+
+    report({ loc, messageId: reactDirectiveFailedMessageId, data });
     return validateCommentedDirectiveWithReactDirectiveResults;
   }
-  // this will warrant a report
 
   return /** @type {const} */ ({
     commentedDirective,

@@ -10,8 +10,30 @@ export declare const ruleNames: {
         "value": "import-rules-rule";
     };
 };
-export declare const ruleDescriptions: {};
-export declare const messageIds: {};
+export declare const ruleDescriptions: {
+    importRules: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES";
+        "value": "Enforces DFA (Directive-First Architecture) import rules based on the importing file's commented directive and on that of the files it imports and/or re-exports.";
+    };
+};
+export declare const messageIds: {
+    tsExtensionFailed: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED";
+        "value": "tsExtensionFailedMessageId";
+    };
+    reactDirectiveFailed: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED";
+        "value": "reactDirectiveFailedMessageId";
+    };
+    blockedImport: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT";
+        "value": "blockedImportMessageId";
+    };
+    dissimilarExport: {
+        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT";
+        "value": "dissimilarExportMessageId";
+    };
+};
 export declare const dataIds: {};
 export declare const composedVariablesExclusives: {
     variables: {};

@@ -3,6 +3,8 @@ import { ResolverFactory } from 'oxc-resolver';
 import { SourceCode as SourceCode_2 } from 'eslint';
 import type { TSESLint } from '@typescript-eslint/utils';
 
+declare const blockedImportMessageId: "blockedImportMessageId";
+
 declare type CommentedDirective = CommentedDirective_2;
 
 declare type CommentedDirective_2 = (typeof commentedDirectives)[number];
@@ -411,6 +413,8 @@ export declare const dfaReadonlyPlugin: Readonly<{
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGINNAME */
 export declare const dfaReadonlyPluginName: "dfa-readonly-plugin";
 
+declare const dissimilarExportMessageId: "dissimilarExportMessageId";
+
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#GETCOMMENTEDDIRECTIVEFROMSOURCECODE */
 export declare const getCommentedDirectiveFromSourceCode: (sourceCode: SourceCode) => "use agnostic components" | "use agnostic conditions" | "use agnostic logics" | "use agnostic strategies" | "use client components" | "use client contexts" | "use client logics" | "use server components" | "use server functions" | "use server logics" | null;
 
@@ -425,7 +429,15 @@ export declare const getTsExtensionFromFilename: (filename: string) => Readonly<
     readonly tsExtension: TsExtension;
 };
 
-declare type ImportRulesRule = RuleModule;
+declare type ImportRulesDescription = typeof importRulesDescription;
+
+declare const importRulesDescription: "Enforces DFA (Directive-First Architecture) import rules based on the importing file's commented directive and on that of the files it imports and/or re-exports.";
+
+declare type ImportRulesMessageId = typeof tsExtensionFailedMessageId | typeof reactDirectiveFailedMessageId | typeof blockedImportMessageId | typeof dissimilarExportMessageId;
+
+declare type ImportRulesOptions = [];
+
+declare type ImportRulesRule = RuleModule<ImportRulesMessageId, ImportRulesOptions, ImportRulesDescription>;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME */
 export declare const importRulesRuleName: "import-rules-rule";
@@ -434,6 +446,8 @@ export declare const importRulesRuleName: "import-rules-rule";
 export declare const makeResolver: (tsconfigResults: TsconfigResults) => ResolverFactory;
 
 declare type ReactDirective = (typeof reactDirectives)[number];
+
+declare const reactDirectiveFailedMessageId: "reactDirectiveFailedMessageId";
 
 declare const reactDirectives: readonly ["use server", "use client", "use agnostic"];
 
@@ -460,6 +474,8 @@ declare type TsconfigResults_2 = NonNullable<ReturnType<typeof getTsconfig>>;
 declare type TsExtension = TsExtension_2;
 
 declare type TsExtension_2 = (typeof tsExtensions)[number];
+
+declare const tsExtensionFailedMessageId: "tsExtensionFailedMessageId";
 
 declare const tsExtensions: readonly [".ts", ".mts", ".cts", ".tsx", ".mtsx", ".ctsx"];
 
