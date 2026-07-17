@@ -1,0 +1,63 @@
+import {
+  USE_AGNOSTIC_CONDITIONS,
+  USE_AGNOSTIC_STRATEGIES,
+} from "../../library/constants/commented-directives.js";
+
+import { importSubFlow } from "./imports.js";
+
+/**
+ * @typedef {import("../../types/index.ts").ExportNamedDeclaration} ExportNamedDeclaration
+ * @typedef {import("../../types/index.ts").ExportAllDeclaration} ExportAllDeclaration
+ * @typedef {import("../../types/index.ts").ResolverFactory} ResolverFactory
+ * @typedef {import("../../types/index.ts").CommentedDirective} CommentedDirective
+ * @typedef {import("../../types/index.ts").ImportRulesReport} ImportRulesReport
+ */
+
+/* exportFlows */
+
+// exportNamedDeclarationFlow
+
+export const exportNamedDeclarationFlow = (
+  /** @type {ExportNamedDeclaration | ExportAllDeclaration} */ node,
+  /** @type {ResolverFactory} */ resolver,
+  /** @type {string} */ filename,
+  /** @type {CommentedDirective} */ importingFileCommentedDirective,
+  /** @type {ImportRulesReport} */ report,
+) => {
+  // Does not operate on `export type`.
+  if (node.exportKind === "type") return;
+
+  // Does not operate on regular exports, only on re-exports.
+  const nodeSource = node.source;
+  if (!nodeSource) return;
+
+  // Gets the import path as a specifier.
+  const importPath = nodeSource.value;
+
+  const importSubFlowResults = importSubFlow(
+    importPath,
+    resolver,
+    filename,
+    importingFileCommentedDirective,
+    report,
+    node.loc,
+  );
+  if (!importSubFlowResults.success) return;
+
+  const { importedFileCommentedDirective } = importSubFlowResults;
+
+  // Does nothing further here if the importing file's commented directive is "use agnostic strategies" or "use agnostic conditions", since they already can't import their own modules (and are the only ones who cannot do so).
+  if (
+    importingFileCommentedDirective === USE_AGNOSTIC_CONDITIONS ||
+    importingFileCommentedDirective === USE_AGNOSTIC_STRATEGIES
+  )
+    return;
+
+  // Reports on dissimilar commented directives.
+  if (importingFileCommentedDirective !== importedFileCommentedDirective) {
+  }
+};
+
+// exportAllDeclarationFlow
+
+export const exportAllDeclarationFlow = exportNamedDeclarationFlow; // until the time where they'll behave differently, which is expected not to be the case in readonly

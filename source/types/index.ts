@@ -50,3 +50,7 @@ export type ImportExpression = TSESTree.ImportExpression;
 export type { ResolverFactory } from "oxc-resolver";
 
 export type SourceLocation = TSESTree.SourceLocation;
+
+export type ExportNamedDeclaration = TSESTree.ExportNamedDeclaration;
+
+export type ExportAllDeclaration = TSESTree.ExportAllDeclaration;

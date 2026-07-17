@@ -16,7 +16,7 @@ import { getCommentedDirectiveIntelReadonly } from "../utilities/get-cd-intel-re
 
 /* importingFileFlow */
 
-export const importingFileFlow = (
+export const initialFlow = (
   /** @type {string} */ filename,
   /** @type {SourceCode} */ sourceCode,
   /** @type {ImportRulesReport} */ report,

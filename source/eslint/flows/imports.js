@@ -1,3 +1,5 @@
+import { successFalse, successTrue } from "@lutherts/error-handling";
+
 import { getSourceCodeFromPath } from "get-sourcecode";
 
 import { commentedDirectives_blockedImports } from "../../library/constants/rationales/index.js";
@@ -16,7 +18,9 @@ import { getCommentedDirectiveIntelReadonly } from "../utilities/get-cd-intel-re
 
 /* importFlows */
 
-const importSubFlow = (
+// importSubFlow
+
+export const importSubFlow = (
   /** @type {string} */ importPath,
   /** @type {ResolverFactory} */ resolver,
   /** @type {string} */ filename,
@@ -30,13 +34,13 @@ const importSubFlow = (
   console.debug("absoluteImportFilename is:", absoluteImportFilename);
 
   // Does not operate on paths it could not resolve.
-  if (!absoluteImportFilename) return;
+  if (!absoluteImportFilename) return successFalse;
 
   // Does not operate on paths that aren't TypeScript paths.
   const getTsExtensionFromFilenameResults = getTsExtensionFromFilename(
     absoluteImportFilename,
   );
-  if (!getTsExtensionFromFilenameResults.success) return;
+  if (!getTsExtensionFromFilenameResults.success) return successFalse;
 
   const { tsExtension } = getTsExtensionFromFilenameResults;
 
@@ -46,14 +50,14 @@ const importSubFlow = (
   const getSourceCodeFromPathResults = getSourceCodeFromPath(
     absoluteImportFilename,
   );
-  if (!getSourceCodeFromPathResults.success) return;
+  if (!getSourceCodeFromPathResults.success) return successFalse;
 
   const { sourceCode } = getSourceCodeFromPathResults;
 
   // Gets the validated commented directive of the imported file.
   const getCommentedDirectiveIntelReadonlyResults =
     getCommentedDirectiveIntelReadonly(sourceCode, tsExtension, report, loc);
-  if (!getCommentedDirectiveIntelReadonlyResults.success) return;
+  if (!getCommentedDirectiveIntelReadonlyResults.success) return successFalse;
 
   const { commentedDirective: importedFileCommentedDirective } =
     getCommentedDirectiveIntelReadonlyResults;
@@ -69,10 +73,15 @@ const importSubFlow = (
   // That's where the blocked import gets reported.
   if (blockedImportRationale) {
     console.debug("Import blocked.");
-    return;
+    return successFalse;
   }
 
   console.debug("Import allowed.");
+
+  return /** @type {const} */ ({
+    importedFileCommentedDirective,
+    ...successTrue,
+  });
 };
 
 // importDeclarationFlow
