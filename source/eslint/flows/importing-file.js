@@ -10,6 +10,8 @@ import { getCommentedDirectiveIntelReadonly } from "../utilities/get-cd-intel-re
 
 /**
  * @typedef {import("../../types/index.js").SourceCode} SourceCode
+ * @typedef {import("../../types/index.ts").ImportRulesReport} ImportRulesReport
+ * @typedef {import("../../types/index.ts").SourceLocation} SourceLocation
  */
 
 /* importingFileFlow */
@@ -17,6 +19,8 @@ import { getCommentedDirectiveIntelReadonly } from "../utilities/get-cd-intel-re
 export const importingFileFlow = (
   /** @type {string} */ filename,
   /** @type {SourceCode} */ sourceCode,
+  /** @type {ImportRulesReport} */ report,
+  /** @type {SourceLocation} */ loc,
 ) => {
   // Ensures to work only on TypeScript files.
   // Technically this can be configured in the ESLint config itself, but the rule need to verify it independently.
@@ -34,7 +38,7 @@ export const importingFileFlow = (
   // Gets the validated importing file's commented directive.
   // (None of this will be needed in DFA. DFA will simply look up the normalized version of `filename` on `directives.json` to find the validated commented directive.)
   const getCommentedDirectiveIntelReadonlyResults =
-    getCommentedDirectiveIntelReadonly(sourceCode, tsExtension);
+    getCommentedDirectiveIntelReadonly(sourceCode, tsExtension, report, loc);
   if (!getCommentedDirectiveIntelReadonlyResults.success)
     return getCommentedDirectiveIntelReadonlyResults;
 

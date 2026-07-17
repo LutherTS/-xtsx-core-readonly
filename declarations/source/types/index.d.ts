@@ -1,4 +1,4 @@
-import type { TSESLint } from "@typescript-eslint/utils";
+import type { TSESLint, TSESTree } from "@typescript-eslint/utils";
 import type { getTsconfig } from "get-tsconfig";
 import type { jsExtensions, tsExtensions } from "../library/constants/index.js";
 import type { commentedDirectives, reactDirectives } from "../library/constants/commented-directives.js";
@@ -12,7 +12,12 @@ export type RuleDocs<T extends string = string> = {
 };
 export type RuleModule<T extends string = string, U extends unknown[] = [], V extends string = string> = TSESLint.RuleModule<RuleMessageIds<T>, RuleOptions<U>, RuleDocs<V>>;
 export type ImportRulesRule = RuleModule;
+export type ReportDescriptor<T extends string = string> = TSESLint.ReportDescriptor<RuleMessageIds<T>>;
+export type ImportRulesReport = ReportDescriptor;
 export type { SourceCode } from "eslint";
 export type ReactDirective = (typeof reactDirectives)[number];
 export type ReactDirectiveWithNull = ReactDirective | null;
 export type TsconfigResults = NonNullable<ReturnType<typeof getTsconfig>>;
+export type ImportDeclaration = TSESTree.ImportDeclaration;
+export type ImportExpression = TSESTree.ImportExpression;
+export type { ResolverFactory } from "oxc-resolver";

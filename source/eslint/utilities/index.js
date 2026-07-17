@@ -97,10 +97,18 @@ export const getCommentedDirectiveFromSourceCode = (
   if (firstComment.type === "Shebang") return null;
 
   // Returns `null` early if the first comment is not on one of the first three lines.
-  if (firstComment.loc.start.line > 3) return null;
+  if (
+    firstComment.loc?.start?.line === undefined ||
+    firstComment.loc.start.line > 3
+  )
+    return null;
 
   // Returns `null` early if the first comment is not on the first column.
-  if (firstComment.loc.start.column !== 0) return null;
+  if (
+    firstComment.loc?.start?.column === undefined ||
+    firstComment.loc.start.column !== 0
+  )
+    return null;
 
   // Gets the trimmed raw value of the first comment to account say for the space between "//" and "'use server logics'".
   const firstCommentValueTrimmed = firstComment.value.trim();
@@ -210,3 +218,12 @@ export const makeResolver = (
 
   return resolver;
 };
+
+/* highlightFirstLineOfCode */
+
+export const highlightFirstLineOfCode = (
+  /** @type {SourceCode} */ sourceCode,
+) => /** @type {const} */ ({
+  start: { line: 1, column: 0 },
+  end: { line: 1, column: sourceCode.lines[0].length }, // There's no such thing as a valid file (and a valid `SourceCode`) that doesn't have at least its first line.
+});

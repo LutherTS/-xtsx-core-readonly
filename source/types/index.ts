@@ -33,7 +33,7 @@ export type ImportRulesRule = RuleModule;
 export type ReportDescriptor<T extends string = string> =
   TSESLint.ReportDescriptor<RuleMessageIds<T>>;
 
-export type ImportRulesReport = ReportDescriptor;
+export type ImportRulesReport = (descriptor: ReportDescriptor) => void;
 
 export type { SourceCode } from "eslint";
 
@@ -48,3 +48,5 @@ export type ImportDeclaration = TSESTree.ImportDeclaration;
 export type ImportExpression = TSESTree.ImportExpression;
 
 export type { ResolverFactory } from "oxc-resolver";
+
+export type SourceLocation = TSESTree.SourceLocation;

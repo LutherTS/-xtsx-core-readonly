@@ -10,14 +10,18 @@ import {
 /**
  * @typedef {import("../../types/index.ts").SourceCode} SourceCode
  * @typedef {import("../../types/index.ts").TsExtension} TsExtension
+ * @typedef {import("../../types/index.ts").ImportRulesReport} ImportRulesReport
+ * @typedef {import("../../types/index.ts").SourceLocation} SourceLocation
  */
 
 /* getCommentedDirectiveIntelReadonly */
-// (In DFA, `getCommentedDirectiveIntel` returns the messageIds that need to be triggered on errors.)
+// (In DFA, `getCommentedDirectiveIntel` returns the messageIds that needs to be triggered on errors.)
 
 export const getCommentedDirectiveIntelReadonly = (
   /** @type {SourceCode} */ sourceCode,
   /** @type {TsExtension} */ tsExtension,
+  /** @type {ImportRulesReport} */ report,
+  /** @type {SourceLocation} */ loc,
 ) => {
   // Gets the commented directive from the `sourceCode`.
   const commentedDirective = getCommentedDirectiveFromSourceCode(sourceCode);
@@ -28,7 +32,7 @@ export const getCommentedDirectiveIntelReadonly = (
   const validateCommentedDirectiveWithTsExtensionResults =
     validateCommentedDirectiveWithTsExtension(commentedDirective, tsExtension);
   if (!validateCommentedDirectiveWithTsExtensionResults.success)
-    return validateCommentedDirectiveWithTsExtensionResults;
+    return validateCommentedDirectiveWithTsExtensionResults; // this will warrant a report
 
   // Gets the React directive or lack thereof too.
   const reactDirective = getReactDirectiveFromSourceCode(sourceCode);
@@ -40,7 +44,7 @@ export const getCommentedDirectiveIntelReadonly = (
       reactDirective,
     );
   if (!validateCommentedDirectiveWithReactDirectiveResults.success)
-    return validateCommentedDirectiveWithReactDirectiveResults;
+    return validateCommentedDirectiveWithReactDirectiveResults; // this will warrant a report
 
   return /** @type {const} */ ({
     commentedDirective,

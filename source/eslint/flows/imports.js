@@ -11,17 +11,18 @@ import { getCommentedDirectiveIntelReadonly } from "../utilities/get-cd-intel-re
  * @typedef {import("../../types/index.ts").ResolverFactory} ResolverFactory
  * @typedef {import("../../types/index.ts").CommentedDirective} CommentedDirective
  * @typedef {import("../../types/index.ts").ImportRulesReport} ImportRulesReport
+ * @typedef {import("../../types/index.ts").SourceLocation} SourceLocation
  */
 
 /* importFlows */
 
 const importSubFlow = (
-  /** @type {ImportDeclaration | ImportExpression} */ node,
+  /** @type {string} */ importPath,
   /** @type {ResolverFactory} */ resolver,
   /** @type {string} */ filename,
   /** @type {CommentedDirective} */ importingFileCommentedDirective,
   /** @type {ImportRulesReport} */ report,
-  /** @type {string} */ importPath,
+  /** @type {SourceLocation} */ loc,
 ) => {
   // Resolves the import path.
   const absoluteImportFilename =
@@ -51,7 +52,7 @@ const importSubFlow = (
 
   // Gets the validated commented directive of the imported file.
   const getCommentedDirectiveIntelReadonlyResults =
-    getCommentedDirectiveIntelReadonly(sourceCode, tsExtension);
+    getCommentedDirectiveIntelReadonly(sourceCode, tsExtension, report, loc);
   if (!getCommentedDirectiveIntelReadonlyResults.success) return;
 
   const { commentedDirective: importedFileCommentedDirective } =
@@ -90,12 +91,12 @@ export const importDeclarationFlow = (
   const importPath = node.source.value;
 
   importSubFlow(
-    node,
+    importPath,
     resolver,
     filename,
     importingFileCommentedDirective,
     report,
-    importPath,
+    node.loc,
   );
 };
 
@@ -118,11 +119,11 @@ export const importExpressionFlow = (
   const importPath = nodeSourceValue;
 
   importSubFlow(
-    node,
+    importPath,
     resolver,
     filename,
     importingFileCommentedDirective,
     report,
-    importPath,
+    node.loc,
   );
 };
