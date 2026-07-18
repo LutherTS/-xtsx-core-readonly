@@ -1,3 +1,5 @@
+import { spaceOutESLintMessage } from "@lutherts/error-handling";
+
 import { messageIds } from "../../comment-variables/index.js";
 
 import { importRulesName } from "../constants/names/rules/index.js";
@@ -41,14 +43,19 @@ const rule = /** @type {ImportRulesRule} */ ({
     },
     schema: [],
     messages: {
-      // ...I'll need to make that space utility just in case. At the end. In fact, I'll make it in @lutherts/error-handling.
-      [tsExtensionFailedMessageId]: `${messageIds.tsExtensionFailedMessageIdA.value}
-{{ ${tsExtensionFailedDataId} }} `,
-      [reactDirectiveFailedMessageId]: `${messageIds.reactDirectiveFailedMessageIdA.value}
-{{ ${reactDirectiveFailedDataId} }} `,
-      [blockedImportMessageId]: `{{ ${blockedImportDataId} }} `,
-      [dissimilarExportMessageId]: `${messageIds.dissimilarExportMessageIdA.value}
-{{ ${dissimilarExportDataId} }} `,
+      // ...I'll need to make that space utility just in case. At the end. In fact, I'll make it in @lutherts/error-handling. (Tomorrow Saturday before I leave.)
+      [tsExtensionFailedMessageId]:
+        spaceOutESLintMessage(`${messageIds.tsExtensionFailedMessageIdA.value}
+{{ ${tsExtensionFailedDataId} }}`),
+      [reactDirectiveFailedMessageId]:
+        spaceOutESLintMessage(`${messageIds.reactDirectiveFailedMessageIdA.value}
+{{ ${reactDirectiveFailedDataId} }}`),
+      [blockedImportMessageId]: spaceOutESLintMessage(
+        `{{ ${blockedImportDataId} }}`,
+      ),
+      [dissimilarExportMessageId]:
+        spaceOutESLintMessage(`${messageIds.dissimilarExportMessageIdA.value}
+{{ ${dissimilarExportDataId} }}`),
     },
   },
   create: (context) => {

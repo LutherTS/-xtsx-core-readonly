@@ -26,7 +26,7 @@
     "add-locals": "npm i file:packages/get-sourcecode-0.1.24.tgz"
   },
   "dependencies": {
-    "@lutherts/error-handling": "^0.1.22",
+    "@lutherts/error-handling": "^0.1.23",
     "eslint": "^10.7.0",
     "get-sourcecode": "file:packages/get-sourcecode-0.1.24.tgz",
     "get-tsconfig": "^5.0.0-beta.5",
