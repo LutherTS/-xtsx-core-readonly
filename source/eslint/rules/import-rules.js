@@ -43,7 +43,6 @@ const rule = /** @type {ImportRulesRule} */ ({
     },
     schema: [],
     messages: {
-      // ...I'll need to make that space utility just in case. At the end. In fact, I'll make it in @lutherts/error-handling. (Tomorrow Saturday before I leave.)
       [tsExtensionFailedMessageId]:
         spaceOutESLintMessage(`${messageIds.tsExtensionFailedMessageIdA.value}
 {{ ${tsExtensionFailedDataId} }}`),
