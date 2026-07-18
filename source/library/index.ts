@@ -23,7 +23,8 @@ export {
   commentedDirectives,
   commentedDirectivesSet,
   commentedDirectives_commentedModules,
-  commentedDirectives_tsExtensionsSets as commentedDirectives_extensionRules,
+  commentedDirectives_tsExtensionsSets,
+  commentedDirectives_reactDirectives,
 } from "./constants/commented-directives.js";
 
 export {
@@ -40,5 +41,7 @@ export {
   validateCommentedDirectiveWithReactDirective,
   makeResolver,
 } from "../eslint/utilities/index.js";
+
+export type { CommentedDirective } from "../types/index.ts";
 
 export { commentVariablesData } from "../comment-variables/public.js";
