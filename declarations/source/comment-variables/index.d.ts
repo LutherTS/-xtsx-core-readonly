@@ -69,7 +69,12 @@ export declare const dataIds: {
     };
 };
 export declare const composedVariablesExclusives: {
-    variables: {};
+    variables: {
+        "importRulesRule": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#IMPORTRULESRULE";
+            "value": "importRulesRule";
+        };
+    };
     arguments: {};
     useServerLogics: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS";

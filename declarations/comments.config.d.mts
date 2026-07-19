@@ -104,7 +104,12 @@ export declare const resolvedConfigData: {
             };
         };
         "composedVariablesExclusives": {
-            "variables": {};
+            "variables": {
+                "importRulesRule": {
+                    "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#IMPORTRULESRULE";
+                    "value": "importRulesRule";
+                };
+            };
             "arguments": {};
             "useServerLogics": {
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS";
