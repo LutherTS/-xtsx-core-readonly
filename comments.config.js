@@ -39,10 +39,7 @@ const variations = Object.freeze({
   referenceData: enData, // Defines the reference variation that all other variations need to have (or aim to have) matching keys with. Requires a JavaScript variable as it needs to be the exact same object as the one referenced at `data[variations.referenceVariant]`.
   referenceVariant: EN, // Defines the variant of the reference variation.
   allowIncompleteVariations: true, // Defines the behavior of the error handling in case of variations that do not match one-to-one with the reference variation. If `true`, allows incomplete variations data to remain. If `false`, errors and guides the fixing of missing variations data (while ignoring composed variables exclusives).
-  public: [
-    EN,
-    // FR
-  ], // can be omitted, otherwise must include `variations.referenceVariant` as its first element // Defines which variants' `#PUBLIC#` Comment Variables should be publicly available through `comments.config.public.mjs` and `comments.config.public.json`.
+  public: [EN, FR], // can be omitted, otherwise must include `variations.referenceVariant` as its first element // Defines which variants' `#PUBLIC#` Comment Variables should be publicly available through `comments.config.public.mjs` and `comments.config.public.json`.
   docCommandData: Object.freeze({
     declarationDir: tsConfigJson.compilerOptions.declarationDir,
     rootDir: tsConfigJson.compilerOptions.rootDir,

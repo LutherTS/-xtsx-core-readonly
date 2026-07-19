@@ -25,18 +25,6 @@ export declare const messageIds: {
         "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDA";
         "value": "The commented directive could not pass validation due to an incompatible combination with its TypeScript extension.";
     };
-    tsExtensionFailedMessageIdB: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDB";
-        "value": "In this context,";
-    };
-    tsExtensionFailedMessageIdC1: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDC1";
-        "value": "must not have React JSX extensions (like `.tsx`).";
-    };
-    tsExtensionFailedMessageIdC2: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDC2";
-        "value": "must have React JSX extensions (such as `.tsx`).";
-    };
     reactDirectiveFailed: {
         "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED";
         "value": "reactDirectiveFailedMessageId";
@@ -44,26 +32,6 @@ export declare const messageIds: {
     reactDirectiveFailedMessageIdA: {
         "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDA";
         "value": "The commented directive could not pass validation due to an incompatible combination with its React directive.";
-    };
-    reactDirectiveFailedMessageIdB: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDB";
-        "value": "In this context,";
-    };
-    reactDirectiveFailedMessageIdC1: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDC1";
-        "value": "must have the `\"use server\"` React directive.";
-    };
-    reactDirectiveFailedMessageIdC2: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDC2";
-        "value": "must have the `\"use client\"` React directive.";
-    };
-    reactDirectiveFailedMessageIdC3: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDC3";
-        "value": "must have the `\"use agnostic\"` React directive.";
-    };
-    reactDirectiveFailedMessageIdC4: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDC4";
-        "value": "must have no React directive.";
     };
     blockedImport: {
         "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT";
@@ -73,10 +41,6 @@ export declare const messageIds: {
         "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDA";
         "value": "The kind of the current module is incompatible with that of the module of the import or re-export highlighted here.";
     };
-    blockedImportMessageIdB: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDB";
-        "value": "In this context,";
-    };
     dissimilarExport: {
         "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT";
         "value": "dissimilarExportMessageId";
@@ -84,22 +48,6 @@ export declare const messageIds: {
     dissimilarExportMessageIdA: {
         "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDA";
         "value": "The kind of the current module is dissimilar to that of the module of the re-export highlighted here.";
-    };
-    dissimilarExportMessageIdB: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDB";
-        "value": "In this context,";
-    };
-    dissimilarExportMessageIdC: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDC";
-        "value": "from the current module and";
-    };
-    dissimilarExportMessageIdD: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDD";
-        "value": "from the module of the re-export need to be same.";
-    };
-    dissimilarExportMessageIdE: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDE";
-        "value": "can only re-export from modules of the same kind.";
     };
 };
 export declare const dataIds: {
@@ -975,6 +923,18 @@ export declare const composedVariablesExclusives: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSION";
         "value": "TypeScript extension";
     };
+    tsExtensionFailedMessageIdB: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONFAILEDMESSAGEIDB";
+        "value": "In this context,";
+    };
+    tsExtensionFailedMessageIdC1: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONFAILEDMESSAGEIDC1";
+        "value": "must not have React JSX extensions (like `.tsx`).";
+    };
+    tsExtensionFailedMessageIdC2: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONFAILEDMESSAGEIDC2";
+        "value": "must have React JSX extensions (such as `.tsx`).";
+    };
     tsExtensionServerLogics: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONSERVERLOGICS";
         "value": "In this context, Prime Server Logics Modules must not have React JSX extensions (like `.tsx`).";
@@ -1019,6 +979,26 @@ export declare const composedVariablesExclusives: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVE";
         "value": "React directive";
     };
+    reactDirectiveFailedMessageIdB: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDB";
+        "value": "In this context,";
+    };
+    reactDirectiveFailedMessageIdC1: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC1";
+        "value": "must have the `\"use server\"` React directive.";
+    };
+    reactDirectiveFailedMessageIdC2: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC2";
+        "value": "must have the `\"use client\"` React directive.";
+    };
+    reactDirectiveFailedMessageIdC3: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC3";
+        "value": "must have the `\"use agnostic\"` React directive.";
+    };
+    reactDirectiveFailedMessageIdC4: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC4";
+        "value": "must have no React directive.";
+    };
     reactDirectiveServerLogics: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVESERVERLOGICS";
         "value": "In this context, Prime Server Logics Modules must have no React directive.";
@@ -1058,6 +1038,26 @@ export declare const composedVariablesExclusives: {
     reactDirectiveAgnosticStrategies: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICSTRATEGIES";
         "value": "In this context, Special Agnostic Strategies Modules must have no React directive.";
+    };
+    blockedImportMessageIdB: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#BLOCKEDIMPORTMESSAGEIDB";
+        "value": "In this context,";
+    };
+    dissimilarExportMessageIdB: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDB";
+        "value": "In this context,";
+    };
+    dissimilarExportMessageIdC: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDC";
+        "value": "from the current module and";
+    };
+    dissimilarExportMessageIdD: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDD";
+        "value": "from the module of the re-export need to be same.";
+    };
+    dissimilarExportMessageIdE: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDE";
+        "value": "can only re-export from modules of the same kind.";
     };
     dissimilarExportServerLogicsClientLogics: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSCLIENTLOGICS";

@@ -1432,20 +1432,53 @@
                     "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED",
                     "value": "tsExtensionFailedMessageId"
                   },
+                  "tsExtensionFailedMessageIdA": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDA",
+                    "value": "La directive commentée n'a pu être validée à cause d'une incompatibilité avec son extension TypeScript."
+                  },
                   "reactDirectiveFailed": {
                     "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED",
                     "value": "reactDirectiveFailedMessageId"
+                  },
+                  "reactDirectiveFailedMessageIdA": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDA",
+                    "value": "La directive commentée n'a pu être validée à cause d'une incompatibilité avec sa directive React."
                   },
                   "blockedImport": {
                     "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT",
                     "value": "blockedImportMessageId"
                   },
+                  "blockedImportMessageIdA": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDA",
+                    "value": "Le genre du module courant est incompatible avec celui du module importé ou re-exporté ici présent."
+                  },
                   "dissimilarExport": {
                     "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT",
                     "value": "dissimilarExportMessageId"
+                  },
+                  "dissimilarExportMessageIdA": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDA",
+                    "value": "Le genre du module courant est différent de celui du module re-exporté ici présent."
                   }
                 },
-                "data": {}
+                "data": {
+                  "tsExtensionFailed": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#TSEXTENSIONFAILED",
+                    "value": "tsExtensionFailedDataId"
+                  },
+                  "reactDirectiveFailed": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#REACTDIRECTIVEFAILED",
+                    "value": "reactDirectiveFailedDataId"
+                  },
+                  "blockedImport": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#BLOCKEDIMPORT",
+                    "value": "blockedImportDataId"
+                  },
+                  "dissimilarExport": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#DISSIMILAREXPORT",
+                    "value": "dissimilarExportDataId"
+                  }
+                }
               }
             }
           }

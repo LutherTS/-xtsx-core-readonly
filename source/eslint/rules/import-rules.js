@@ -59,7 +59,8 @@ const rule = /** @type {ImportRulesRule} */ ({
         spaceOutESLintMessage(`${messageIds.reactDirectiveFailedMessageIdA.value}
 {{ ${reactDirectiveFailedDataId} }}`),
       [blockedImportMessageId]: spaceOutESLintMessage(
-        `{{ ${blockedImportDataId} }}`,
+        `${messageIds.blockedImportMessageIdA.value}
+{{ ${blockedImportDataId} }}`,
       ),
       [dissimilarExportMessageId]:
         spaceOutESLintMessage(`${messageIds.dissimilarExportMessageIdA.value}
