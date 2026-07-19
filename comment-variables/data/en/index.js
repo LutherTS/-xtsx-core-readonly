@@ -69,7 +69,9 @@ export const enData = Object.freeze({
     }),
   }),
   composedVariablesExclusives: Object.freeze({
-    variables: Object.freeze({}),
+    variables: Object.freeze({
+      importRulesRule: "importRulesRule",
+    }),
     arguments: Object.freeze({}),
     // tsDoc.src.lib.consts
     useServerLogics:

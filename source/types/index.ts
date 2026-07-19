@@ -15,6 +15,8 @@ import {
 } from "../eslint/constants/ids/messages/index.js";
 import { importRulesDescription } from "../eslint/constants/descriptions/rules/index.js";
 
+import { importRulesRuleName } from "../eslint/rules/import-rules.js";
+
 export type JsExtension = (typeof jsExtensions)[number];
 
 export type TsExtension = (typeof tsExtensions)[number];
@@ -51,6 +53,8 @@ export type ImportRulesRule = RuleModule<
   ImportRulesOptions,
   ImportRulesDescription
 >;
+
+export type ImportRulesRuleName = typeof importRulesRuleName;
 
 export type ReportDescriptor<T extends string = string> =
   TSESLint.ReportDescriptor<RuleMessageIds<T>>;
