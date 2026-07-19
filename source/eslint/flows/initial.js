@@ -14,7 +14,7 @@ import { getCommentedDirectiveIntelReadonly } from "../utilities/get-cd-intel-re
  * @typedef {import("../../types/index.ts").SourceLocation} SourceLocation
  */
 
-/* importingFileFlow */
+/* initialFlow */
 
 export const initialFlow = (
   /** @type {string} */ filename,
@@ -44,12 +44,6 @@ export const initialFlow = (
 
   const { commentedDirective: importingFileCommentedDirective } =
     getCommentedDirectiveIntelReadonlyResults;
-  console.debug(
-    "importingFileCommentedDirective is:",
-    importingFileCommentedDirective,
-  );
-
-  console.debug("Importing file commented directive validated.");
 
   // Makes the resolver to resolve import paths.
   const resolver = makeResolver(tsconfigResults);

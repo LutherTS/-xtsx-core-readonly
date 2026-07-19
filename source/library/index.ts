@@ -33,6 +33,8 @@ export {
   commentedDirectives_rationales,
 } from "./constants/rationales/index.js";
 
+export { makeSpecificViolationMessage } from "./utilities/index.js";
+
 export {
   getTsExtensionFromFilename,
   getCommentedDirectiveFromSourceCode,

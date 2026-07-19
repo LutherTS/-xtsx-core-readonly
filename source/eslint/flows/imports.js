@@ -34,7 +34,6 @@ export const importSubFlow = (
   // Resolves the import path.
   const absoluteImportFilename =
     resolver.resolveFileSync(filename, importPath).path ?? null;
-  console.debug("absoluteImportFilename is:", absoluteImportFilename);
 
   // Does not operate on paths it could not resolve.
   if (!absoluteImportFilename) return successFalse;
@@ -46,8 +45,6 @@ export const importSubFlow = (
   if (!getTsExtensionFromFilenameResults.success) return successFalse;
 
   const { tsExtension } = getTsExtensionFromFilenameResults;
-
-  console.debug("Resolved import path obtained.");
 
   // Now gets the source code of the imported path. (Specific to readonly. In DFA, will simply read `directives.json` instead.)
   const getSourceCodeFromPathResults = getSourceCodeFromPath(
@@ -64,8 +61,6 @@ export const importSubFlow = (
 
   const { commentedDirective: importedFileCommentedDirective } =
     getCommentedDirectiveIntelReadonlyResults;
-
-  console.debug("Imported file commented directive validated.");
 
   const blockedImportRationale = /** @type {string | undefined} */ (
     commentedDirectives_blockedImports[importingFileCommentedDirective][
