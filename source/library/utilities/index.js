@@ -23,6 +23,7 @@ const makeIntroForSpecificViolationMessage =
     );
   };
 
+/** @public */
 export const makeSpecificViolationMessage =
   /** @template {CommentedDirective} T, @template {CommentedDirective} U, @template {string} V */ (
     /** @type {T} */ importingFileCommentedDirective,

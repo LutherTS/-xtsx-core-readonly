@@ -18,9 +18,9 @@ export declare const clientContextsCannotServerLogics: "Prime Server Logics shou
 export declare const clientContextsCannotServerComponents: "Lineal Server Components may only pass through Special Client Contexts Components via the `children` prop within Lineal Server Components Modules.";
 export declare const clientContextsCannotAgnosticStrategies: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
 export declare const clientContextsInvalidImports_invalidRationales: Readonly<{
-    "use server logics": "Special Client Contexts Modules are not allowed to import Prime Server Logics Modules. Prime Server Logics should never leak to the client.";
-    "use server components": "Special Client Contexts Modules are not allowed to import Lineal Server Components Modules. Lineal Server Components may only pass through Special Client Contexts Components via the `children` prop within Lineal Server Components Modules.";
-    "use agnostic strategies": "Special Client Contexts Modules are not allowed to import Special Agnostic Strategies Modules. Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    "use server logics": "In this context, Special Client Contexts Modules are not allowed to import Prime Server Logics Modules. Prime Server Logics should never leak to the client.";
+    "use server components": "In this context, Special Client Contexts Modules are not allowed to import Lineal Server Components Modules. Lineal Server Components may only pass through Special Client Contexts Components via the `children` prop within Lineal Server Components Modules.";
+    "use agnostic strategies": "In this context, Special Client Contexts Modules are not allowed to import Special Agnostic Strategies Modules. Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
 }>;
 export declare const clientContextsImports_rationales: Readonly<{
     "use client logics": "Prime Client Logics, being from the client, can safely support Special Client Contexts Components.";
@@ -30,7 +30,7 @@ export declare const clientContextsImports_rationales: Readonly<{
     "use server functions": "Special Server Functions can be specifically triggered by Special Client Contexts Components.";
     "use client contexts": "Special Client Contexts Components can compose with one another.";
     "use agnostic conditions": "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the client just like they can on the server.";
-    "use server logics": "Special Client Contexts Modules are not allowed to import Prime Server Logics Modules. Prime Server Logics should never leak to the client.";
-    "use server components": "Special Client Contexts Modules are not allowed to import Lineal Server Components Modules. Lineal Server Components may only pass through Special Client Contexts Components via the `children` prop within Lineal Server Components Modules.";
-    "use agnostic strategies": "Special Client Contexts Modules are not allowed to import Special Agnostic Strategies Modules. Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    "use server logics": "In this context, Special Client Contexts Modules are not allowed to import Prime Server Logics Modules. Prime Server Logics should never leak to the client.";
+    "use server components": "In this context, Special Client Contexts Modules are not allowed to import Lineal Server Components Modules. Lineal Server Components may only pass through Special Client Contexts Components via the `children` prop within Lineal Server Components Modules.";
+    "use agnostic strategies": "In this context, Special Client Contexts Modules are not allowed to import Special Agnostic Strategies Modules. Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
 }>;

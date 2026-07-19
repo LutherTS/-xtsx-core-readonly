@@ -719,15 +719,15 @@ export declare const composedVariablesExclusives: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESMODULE";
         "value": "Special Agnostic Strategies Module";
     };
-    _prime: {
+    _Prime: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_PRIME";
         "value": "Prime";
     };
-    _lineal: {
+    _Lineal: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_LINEAL";
         "value": "Lineal";
     };
-    _special: {
+    _Special: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_SPECIAL";
         "value": "Special";
     };
@@ -966,6 +966,10 @@ export declare const composedVariablesExclusives: {
     highlightedHere: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#HIGHLIGHTEDHERE";
         "value": "highlighted here";
+    };
+    _inThisContext: {
+        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_INTHISCONTEXT";
+        "value": "In this context";
     };
     tsExtension: {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSION";

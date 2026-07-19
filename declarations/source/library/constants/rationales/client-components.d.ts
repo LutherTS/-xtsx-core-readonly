@@ -18,9 +18,9 @@ export declare const clientComponentsCannotServerLogics: "Prime Server Logics sh
 export declare const clientComponentsCannotServerComponents: "Lineal Server Components cannot be the children of Lineal Client Components.";
 export declare const clientComponentsCannotAgnosticStrategies: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
 export declare const clientComponentsInvalidImports_invalidRationales: Readonly<{
-    "use server logics": "Lineal Client Components Modules are not allowed to import Prime Server Logics Modules. Prime Server Logics should never leak to the client.";
-    "use server components": "Lineal Client Components Modules are not allowed to import Lineal Server Components Modules. Lineal Server Components cannot be the children of Lineal Client Components.";
-    "use agnostic strategies": "Lineal Client Components Modules are not allowed to import Special Agnostic Strategies Modules. Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    "use server logics": "In this context, Lineal Client Components Modules are not allowed to import Prime Server Logics Modules. Prime Server Logics should never leak to the client.";
+    "use server components": "In this context, Lineal Client Components Modules are not allowed to import Lineal Server Components Modules. Lineal Server Components cannot be the children of Lineal Client Components.";
+    "use agnostic strategies": "In this context, Lineal Client Components Modules are not allowed to import Special Agnostic Strategies Modules. Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
 }>;
 export declare const clientComponentsImports_rationales: Readonly<{
     "use client logics": "Prime Client Logics, being from the client, can safely support Lineal Client Components.";
@@ -30,7 +30,7 @@ export declare const clientComponentsImports_rationales: Readonly<{
     "use server functions": "Special Server Functions can be specifically triggered by Lineal Client Components.";
     "use client contexts": "Special Client Contexts Components can effectively become Lineal and render their children only on the client by being the children of Lineal Client Components.";
     "use agnostic conditions": "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the client just like they can on the server.";
-    "use server logics": "Lineal Client Components Modules are not allowed to import Prime Server Logics Modules. Prime Server Logics should never leak to the client.";
-    "use server components": "Lineal Client Components Modules are not allowed to import Lineal Server Components Modules. Lineal Server Components cannot be the children of Lineal Client Components.";
-    "use agnostic strategies": "Lineal Client Components Modules are not allowed to import Special Agnostic Strategies Modules. Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    "use server logics": "In this context, Lineal Client Components Modules are not allowed to import Prime Server Logics Modules. Prime Server Logics should never leak to the client.";
+    "use server components": "In this context, Lineal Client Components Modules are not allowed to import Lineal Server Components Modules. Lineal Server Components cannot be the children of Lineal Client Components.";
+    "use agnostic strategies": "In this context, Lineal Client Components Modules are not allowed to import Special Agnostic Strategies Modules. Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
 }>;
