@@ -174,20 +174,6 @@ export declare const commentedDirectives_commentedModules: Readonly<{
     "use agnostic strategies": "Special Agnostic Strategies Module";
 }>;
 
-/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_TSEXTENSIONSSETS */
-export declare const commentedDirectives_extensionRules: Readonly<{
-    "use server logics": Set<".cts" | ".mts" | ".ts">;
-    "use client logics": Set<".cts" | ".mts" | ".ts">;
-    "use agnostic logics": Set<".cts" | ".mts" | ".ts">;
-    "use server components": Set<".ctsx" | ".mtsx" | ".tsx">;
-    "use client components": Set<".ctsx" | ".mtsx" | ".tsx">;
-    "use agnostic components": Set<".ctsx" | ".mtsx" | ".tsx">;
-    "use server functions": Set<".cts" | ".mts" | ".ts">;
-    "use client contexts": Set<".ctsx" | ".mtsx" | ".tsx">;
-    "use agnostic conditions": Set<".ctsx" | ".mtsx" | ".tsx">;
-    "use agnostic strategies": Set<".ctsx" | ".mtsx" | ".tsx">;
-}>;
-
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_RATIONALES */
 export declare const commentedDirectives_rationales: {
     readonly "use server logics": Readonly<{
@@ -311,6 +297,34 @@ export declare const commentedDirectives_rationales: {
         "use agnostic strategies": "Special Agnostic Strategies Modules are not allowed to import Special Agnostic Strategies Modules. Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
     }>;
 };
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_REACTDIRECTIVES */
+export declare const commentedDirectives_reactDirectives: Readonly<{
+    "use server logics": null;
+    "use client logics": "use client";
+    "use agnostic logics": "use agnostic";
+    "use server components": null;
+    "use client components": "use client";
+    "use agnostic components": "use agnostic";
+    "use server functions": "use server";
+    "use client contexts": "use client";
+    "use agnostic conditions": null;
+    "use agnostic strategies": null;
+}>;
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_TSEXTENSIONSSETS */
+export declare const commentedDirectives_tsExtensionsSets: Readonly<{
+    "use server logics": Set<".cts" | ".mts" | ".ts">;
+    "use client logics": Set<".cts" | ".mts" | ".ts">;
+    "use agnostic logics": Set<".cts" | ".mts" | ".ts">;
+    "use server components": Set<".ctsx" | ".mtsx" | ".tsx">;
+    "use client components": Set<".ctsx" | ".mtsx" | ".tsx">;
+    "use agnostic components": Set<".ctsx" | ".mtsx" | ".tsx">;
+    "use server functions": Set<".cts" | ".mts" | ".ts">;
+    "use client contexts": Set<".ctsx" | ".mtsx" | ".tsx">;
+    "use agnostic conditions": Set<".ctsx" | ".mtsx" | ".tsx">;
+    "use agnostic strategies": Set<".ctsx" | ".mtsx" | ".tsx">;
+}>;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVESSET */
 export declare const commentedDirectivesSet: Set<"use agnostic components" | "use agnostic conditions" | "use agnostic logics" | "use agnostic strategies" | "use client components" | "use client contexts" | "use client logics" | "use server components" | "use server functions" | "use server logics">;

@@ -42,6 +42,4 @@ export {
   makeResolver,
 } from "../eslint/utilities/index.js";
 
-export type { CommentedDirective } from "../types/index.ts";
-
 export { commentVariablesData } from "../comment-variables/public.js";

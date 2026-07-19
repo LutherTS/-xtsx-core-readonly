@@ -20,7 +20,7 @@ export type JsExtension = (typeof jsExtensions)[number];
 export type TsExtension = (typeof tsExtensions)[number];
 
 /** @public */
-export type CommentedDirective = (typeof commentedDirectives)[number]; // (I still need to update `comvar doc` for this.)
+export type CommentedDirective = (typeof commentedDirectives)[number]; // (Not in public use yet. I'll still need to update `comvar doc` for this. For types and for interfaces. But that will be in the far, far, future...)
 
 export type RuleMessageIds<T extends string = string> = T;
 
