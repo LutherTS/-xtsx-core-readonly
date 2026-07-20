@@ -14,5 +14,11 @@ export default defineConfig({
         "typescript/no-useless-empty-export": "off",
       },
     },
+    {
+      files: ["source/tests/suites/**/*"],
+      rules: {
+        "unicorn/no-empty-file": "off",
+      },
+    },
   ],
 });

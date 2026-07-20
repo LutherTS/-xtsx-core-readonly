@@ -2,6 +2,6 @@ import importRulesRule, {
   importRulesRuleName,
 } from "../eslint/rules/import-rules.js";
 
-import { importRulesRuleSuite } from "./suites/import-rules-rule/index.js";
+import { tsExtensionFailedSuite } from "./suites/import-rules-rule/tsExtensionFailed/index.js";
 
-importRulesRuleSuite(importRulesRule, importRulesRuleName);
+tsExtensionFailedSuite(importRulesRule, importRulesRuleName);

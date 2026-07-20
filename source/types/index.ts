@@ -1,5 +1,6 @@
 import type { TSESLint, TSESTree } from "@typescript-eslint/utils";
 import type { getTsconfig } from "get-tsconfig";
+import type { RuleTester } from "eslint";
 
 import type { jsExtensions, tsExtensions } from "../library/constants/index.js";
 import type {
@@ -82,3 +83,7 @@ export type SourceLocation = TSESTree.SourceLocation;
 export type ExportNamedDeclaration = TSESTree.ExportNamedDeclaration;
 
 export type ExportAllDeclaration = TSESTree.ExportAllDeclaration;
+
+export type ValidTestCase = RuleTester.ValidTestCase;
+
+export type InvalidTestCase = RuleTester.InvalidTestCase;

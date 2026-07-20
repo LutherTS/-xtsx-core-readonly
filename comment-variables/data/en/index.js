@@ -72,7 +72,9 @@ export const enData = Object.freeze({
     variables: Object.freeze({
       importRulesRule: "importRulesRule",
     }),
-    arguments: Object.freeze({}),
+    arguments: Object.freeze({
+      tsExtensionFailed: "tsExtensionFailed",
+    }),
     // tsDoc.src.lib.consts
     useServerLogics:
       "$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#USE $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#SERVER $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#LOGICS" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS */,

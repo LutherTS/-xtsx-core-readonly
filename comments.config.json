@@ -110,7 +110,12 @@
           "value": "importRulesRule"
         }
       },
-      "arguments": {},
+      "arguments": {
+        "tsExtensionFailed": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#TSEXTENSIONFAILED",
+          "value": "tsExtensionFailed"
+        }
+      },
       "useServerLogics": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS",
         "value": "use server logics"
