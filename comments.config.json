@@ -114,6 +114,10 @@
         "tsExtensionFailed": {
           "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#TSEXTENSIONFAILED",
           "value": "tsExtensionFailed"
+        },
+        "reactDirectiveFailed": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#REACTDIRECTIVEFAILED",
+          "value": "reactDirectiveFailed"
         }
       },
       "useServerLogics": {

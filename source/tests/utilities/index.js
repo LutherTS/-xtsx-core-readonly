@@ -1,10 +1,19 @@
 import fs from "fs";
 import path from "path";
 
-import { tsExtensionFailedMessageId } from "../../eslint/constants/ids/messages/index.js";
-import { tsExtensionFailedDataId } from "../../eslint/constants/ids/data/index.js";
+import {
+  tsExtensionFailedMessageId,
+  reactDirectiveFailedMessageId,
+} from "../../eslint/constants/ids/messages/index.js";
+import {
+  tsExtensionFailedDataId,
+  reactDirectiveFailedDataId,
+} from "../../eslint/constants/ids/data/index.js";
 
-import { invalidTsExtensionFailedPaths_dataIdValues } from "../constants/index.js";
+import {
+  invalidTsExtensionFailedPaths_dataIdValues,
+  invalidReactDirectiveFailedPaths_dataIdValues,
+} from "../constants/index.js";
 
 /**
  * @typedef {import("../../types/index.ts").ValidTestCase} ValidTestCase
@@ -68,6 +77,29 @@ export const readFilesRecursivelyInvalidTsExtensionFailed = (
       filename,
       code: fs.readFileSync(name, "utf8"),
       errors: [{ messageId: tsExtensionFailedMessageId, data }],
+    });
+  });
+};
+
+/* readFilesRecursivelyInvalidTsExtensionFailed */
+
+export const readFilesRecursivelyInvalidReactDirectiveFailed = (
+  /** @type {string} */ folderPath,
+) => {
+  const cwd = process.cwd();
+
+  return readFilesRecursively(folderPath).map((name) => {
+    const filename = path.join(cwd, name);
+    const data = {
+      [reactDirectiveFailedDataId]:
+        invalidReactDirectiveFailedPaths_dataIdValues[name],
+    };
+
+    return /** @satisfies {InvalidTestCase} */ ({
+      name,
+      filename,
+      code: fs.readFileSync(name, "utf8"),
+      errors: [{ messageId: reactDirectiveFailedMessageId, data }],
     });
   });
 };
