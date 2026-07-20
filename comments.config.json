@@ -118,6 +118,14 @@
         "reactDirectiveFailed": {
           "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#REACTDIRECTIVEFAILED",
           "value": "reactDirectiveFailed"
+        },
+        "blockedImport": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#BLOCKEDIMPORT",
+          "value": "blockedImport"
+        },
+        "dissimilarExport": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#DISSIMILAREXPORT",
+          "value": "dissimilarExport"
         }
       },
       "useServerLogics": {

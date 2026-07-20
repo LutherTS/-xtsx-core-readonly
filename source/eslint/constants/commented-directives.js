@@ -65,8 +65,6 @@ export const commentedDirectives_reactDirectivesMessages = Object.freeze({
     composedVariablesExclusives.reactDirectiveAgnosticStrategies.value,
 });
 
-/* commentedDirectives_blockedImportsMessages */
-
 /* commentedDirectives_dissimilarExportsMessages */
 
 /** @public */

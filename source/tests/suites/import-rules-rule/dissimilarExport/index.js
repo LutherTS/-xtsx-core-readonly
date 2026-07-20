@@ -1,0 +1,54 @@
+import { describe, it } from "node:test";
+
+import { typeScriptAndJSXCompatible as languageOptions } from "get-sourcecode";
+
+import { RuleTester } from "eslint";
+
+import { dissimilarExportMessageId } from "../../../../eslint/constants/ids/messages/index.js";
+import { dissimilarExportDataId } from "../../../../eslint/constants/ids/data/index.js";
+
+import {
+  IMPORT_RULES_RULE,
+  DISSIMILAR_EXPORT,
+  invalidDissimilarExportPaths_dataIdValues,
+} from "../../../constants/index.js";
+
+import {
+  readFilesRecursivelyValid,
+  readFilesRecursivelyInvalid,
+} from "../../../utilities/index.js";
+
+/**
+ * @typedef {import("../../../../types/index.js").ImportRulesRule} ImportRulesRule
+ * @typedef {import("../../../../types/index.js").ImportRulesRuleName} ImportRulesRuleName
+ */
+
+/* dissimilarExportSuite */
+
+const ruleTester = new RuleTester({ languageOptions });
+
+const folderPathValid =
+  "./source/tests/suites/import-rules-rule/dissimilarExport/valid";
+const folderPathInvalid =
+  "./source/tests/suites/import-rules-rule/dissimilarExport/invalid";
+
+export const dissimilarExportSuite = (
+  /** @type {ImportRulesRule} */ importRulesRule,
+  /** @type {ImportRulesRuleName} */ importRulesRuleName,
+) => {
+  describe(`${IMPORT_RULES_RULE} - ${DISSIMILAR_EXPORT}`, () => {
+    it("should pass its `RuleTester` run", () => {
+      ruleTester.run(importRulesRuleName, importRulesRule, {
+        // valid test cases
+        valid: readFilesRecursivelyValid(folderPathValid),
+        // invalid test cases
+        invalid: readFilesRecursivelyInvalid(
+          folderPathInvalid,
+          dissimilarExportMessageId,
+          dissimilarExportDataId,
+          invalidDissimilarExportPaths_dataIdValues,
+        ),
+      });
+    });
+  });
+};

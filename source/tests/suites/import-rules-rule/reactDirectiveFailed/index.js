@@ -4,14 +4,18 @@ import { typeScriptAndJSXCompatible as languageOptions } from "get-sourcecode";
 
 import { RuleTester } from "eslint";
 
+import { reactDirectiveFailedMessageId } from "../../../../eslint/constants/ids/messages/index.js";
+import { reactDirectiveFailedDataId } from "../../../../eslint/constants/ids/data/index.js";
+
 import {
   IMPORT_RULES_RULE,
   REACT_DIRECTIVE_FAILED,
+  invalidReactDirectiveFailedPaths_dataIdValues,
 } from "../../../constants/index.js";
 
 import {
   readFilesRecursivelyValid,
-  readFilesRecursivelyInvalidReactDirectiveFailed,
+  readFilesRecursivelyInvalid,
 } from "../../../utilities/index.js";
 
 /**
@@ -34,17 +38,16 @@ export const reactDirectiveFailedSuite = (
 ) => {
   describe(`${IMPORT_RULES_RULE} - ${REACT_DIRECTIVE_FAILED}`, () => {
     it("should pass its `RuleTester` run", () => {
-      const readFilesRecursivelyValidResults =
-        readFilesRecursivelyValid(folderPathValid);
-      const readFilesRecursivelyInvalidReactDirectiveFailedResults =
-        readFilesRecursivelyInvalidReactDirectiveFailed(folderPathInvalid);
-
       ruleTester.run(importRulesRuleName, importRulesRule, {
         // valid test cases
-        valid: readFilesRecursivelyValidResults,
+        valid: readFilesRecursivelyValid(folderPathValid),
         // invalid test cases
-        // invalid: [],
-        invalid: readFilesRecursivelyInvalidReactDirectiveFailedResults,
+        invalid: readFilesRecursivelyInvalid(
+          folderPathInvalid,
+          reactDirectiveFailedMessageId,
+          reactDirectiveFailedDataId,
+          invalidReactDirectiveFailedPaths_dataIdValues,
+        ),
       });
     });
   });

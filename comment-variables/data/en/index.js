@@ -75,6 +75,8 @@ export const enData = Object.freeze({
     arguments: Object.freeze({
       tsExtensionFailed: "tsExtensionFailed",
       reactDirectiveFailed: "reactDirectiveFailed",
+      blockedImport: "blockedImport",
+      dissimilarExport: "dissimilarExport",
     }),
     // tsDoc.src.lib.consts
     useServerLogics:

@@ -1,20 +1,6 @@
 import fs from "fs";
 import path from "path";
 
-import {
-  tsExtensionFailedMessageId,
-  reactDirectiveFailedMessageId,
-} from "../../eslint/constants/ids/messages/index.js";
-import {
-  tsExtensionFailedDataId,
-  reactDirectiveFailedDataId,
-} from "../../eslint/constants/ids/data/index.js";
-
-import {
-  invalidTsExtensionFailedPaths_dataIdValues,
-  invalidReactDirectiveFailedPaths_dataIdValues,
-} from "../constants/index.js";
-
 /**
  * @typedef {import("../../types/index.ts").ValidTestCase} ValidTestCase
  * @typedef {import("../../types/index.ts").InvalidTestCase} InvalidTestCase
@@ -58,48 +44,25 @@ export const readFilesRecursivelyValid = (/** @type {string} */ folderPath) => {
   });
 };
 
-/* readFilesRecursivelyInvalidTsExtensionFailed */
+/* readFilesRecursivelyInvalid */
 
-export const readFilesRecursivelyInvalidTsExtensionFailed = (
+export const readFilesRecursivelyInvalid = (
   /** @type {string} */ folderPath,
+  /** @type {string} */ messageId,
+  /** @type {string} */ dataId,
+  /** @type {Record<string, string>} */ invalidPaths_dataIdValues,
 ) => {
   const cwd = process.cwd();
 
   return readFilesRecursively(folderPath).map((name) => {
     const filename = path.join(cwd, name);
-    const data = {
-      [tsExtensionFailedDataId]:
-        invalidTsExtensionFailedPaths_dataIdValues[name],
-    };
+    const data = { [dataId]: invalidPaths_dataIdValues[name] };
 
     return /** @satisfies {InvalidTestCase} */ ({
       name,
       filename,
       code: fs.readFileSync(name, "utf8"),
-      errors: [{ messageId: tsExtensionFailedMessageId, data }],
-    });
-  });
-};
-
-/* readFilesRecursivelyInvalidTsExtensionFailed */
-
-export const readFilesRecursivelyInvalidReactDirectiveFailed = (
-  /** @type {string} */ folderPath,
-) => {
-  const cwd = process.cwd();
-
-  return readFilesRecursively(folderPath).map((name) => {
-    const filename = path.join(cwd, name);
-    const data = {
-      [reactDirectiveFailedDataId]:
-        invalidReactDirectiveFailedPaths_dataIdValues[name],
-    };
-
-    return /** @satisfies {InvalidTestCase} */ ({
-      name,
-      filename,
-      code: fs.readFileSync(name, "utf8"),
-      errors: [{ messageId: reactDirectiveFailedMessageId, data }],
+      errors: [{ messageId, data }],
     });
   });
 };

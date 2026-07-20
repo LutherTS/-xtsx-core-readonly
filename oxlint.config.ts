@@ -18,6 +18,7 @@ export default defineConfig({
       files: ["source/tests/suites/**/*"],
       rules: {
         "unicorn/no-empty-file": "off",
+        "eslint/no-unused-vars": "off",
       },
     },
   ],

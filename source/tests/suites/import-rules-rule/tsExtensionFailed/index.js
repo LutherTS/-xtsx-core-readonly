@@ -4,14 +4,18 @@ import { typeScriptAndJSXCompatible as languageOptions } from "get-sourcecode";
 
 import { RuleTester } from "eslint";
 
+import { tsExtensionFailedMessageId } from "../../../../eslint/constants/ids/messages/index.js";
+import { tsExtensionFailedDataId } from "../../../../eslint/constants/ids/data/index.js";
+
 import {
   IMPORT_RULES_RULE,
   TS_EXTENSION_FAILED,
+  invalidTsExtensionFailedPaths_dataIdValues,
 } from "../../../constants/index.js";
 
 import {
   readFilesRecursivelyValid,
-  readFilesRecursivelyInvalidTsExtensionFailed,
+  readFilesRecursivelyInvalid,
 } from "../../../utilities/index.js";
 
 /**
@@ -34,16 +38,16 @@ export const tsExtensionFailedSuite = (
 ) => {
   describe(`${IMPORT_RULES_RULE} - ${TS_EXTENSION_FAILED}`, () => {
     it("should pass its `RuleTester` run", () => {
-      const readFilesRecursivelyValidResults =
-        readFilesRecursivelyValid(folderPathValid);
-      const readFilesRecursivelyInvalidTsExtensionFailedResults =
-        readFilesRecursivelyInvalidTsExtensionFailed(folderPathInvalid);
-
       ruleTester.run(importRulesRuleName, importRulesRule, {
         // valid test cases
-        valid: readFilesRecursivelyValidResults,
+        valid: readFilesRecursivelyValid(folderPathValid),
         // invalid test cases
-        invalid: readFilesRecursivelyInvalidTsExtensionFailedResults,
+        invalid: readFilesRecursivelyInvalid(
+          folderPathInvalid,
+          tsExtensionFailedMessageId,
+          tsExtensionFailedDataId,
+          invalidTsExtensionFailedPaths_dataIdValues,
+        ),
       });
     });
   });
