@@ -1,5 +1,6 @@
 import type { TSESLint, TSESTree } from "@typescript-eslint/utils";
 import type { getTsconfig } from "get-tsconfig";
+import type { RuleTester } from "eslint";
 import type { jsExtensions, tsExtensions } from "../library/constants/index.js";
 import type { commentedDirectives, reactDirectives } from "../library/constants/commented-directives.js";
 import { tsExtensionFailedMessageId, reactDirectiveFailedMessageId, blockedImportMessageId, dissimilarExportMessageId } from "../eslint/constants/ids/messages/index.js";
@@ -31,3 +32,5 @@ export type { ResolverFactory } from "oxc-resolver";
 export type SourceLocation = TSESTree.SourceLocation;
 export type ExportNamedDeclaration = TSESTree.ExportNamedDeclaration;
 export type ExportAllDeclaration = TSESTree.ExportAllDeclaration;
+export type ValidTestCase = RuleTester.ValidTestCase;
+export type InvalidTestCase = RuleTester.InvalidTestCase;

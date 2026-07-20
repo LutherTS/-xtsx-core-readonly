@@ -110,7 +110,24 @@ export declare const resolvedConfigData: {
                     "value": "importRulesRule";
                 };
             };
-            "arguments": {};
+            "arguments": {
+                "tsExtensionFailed": {
+                    "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#TSEXTENSIONFAILED";
+                    "value": "tsExtensionFailed";
+                };
+                "reactDirectiveFailed": {
+                    "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#REACTDIRECTIVEFAILED";
+                    "value": "reactDirectiveFailed";
+                };
+                "blockedImport": {
+                    "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#BLOCKEDIMPORT";
+                    "value": "blockedImport";
+                };
+                "dissimilarExport": {
+                    "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#DISSIMILAREXPORT";
+                    "value": "dissimilarExport";
+                };
+            };
             "useServerLogics": {
                 "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS";
                 "value": "use server logics";
