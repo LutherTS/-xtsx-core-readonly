@@ -14,6 +14,7 @@
   "author": "Luther Tchofo Safo <luther@tchofo-safo-portfolio.me>",
   "type": "module",
   "main": "tsdown/library/index.mjs",
+  "types": "core-readonly.public.d.ts",
   "scripts": {
     "types": "tsc",
     "doc": "comvar doc",
