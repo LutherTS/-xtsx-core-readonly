@@ -16,6 +16,11 @@
     "type": "git",
     "url": "git+https://github.com/LutherTS/-xtsx-core-readonly.git"
   },
+  "files": [
+    "tsdown/library/index.mjs",
+    "core-readonly.public.d.ts",
+    "comments.config.public.json"
+  ],
   "type": "module",
   "main": "tsdown/library/index.mjs",
   "types": "core-readonly.public.d.ts",
