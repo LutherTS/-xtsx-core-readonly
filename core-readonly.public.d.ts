@@ -339,6 +339,7 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#PLUGINS#DFAREADONLY": "dfa-readonly-plugin";
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES": "import-rules-rule";
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY": "DFA Readonly's core ESLint plugin, powering the DFA Readonly config through its unique `import-rules-rule` validating cross-environment imports in the Fullstack React Architecture.";
+            "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY": "The ESLint config that applies Directive-First Architecture (DFA) import rules across your project. Add it to your ESLint flat config's array of configs as an added element through object destructuration `{ ...dfaReadonlyConfig }`, then adapt the destructured object's keys as you see fit. (Exported members `dfaReadonlyPluginName` and `importRulesRuleName` are your friends.)";
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE": "The rules are";
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES": "Enforces DFA (Directive-First Architecture) import rules based on the importing file's commented directive and on that of the files it imports and/or re-exports.";
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE": "The messages are";
@@ -394,6 +395,7 @@ export declare const commentVariablesData: {
         };
         "FR": {
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY": "Le plugin ESLint au cœur de DFA Readonly, alimentant la config DFA Readonly à travers son unique `import-rules-rule` validant les imports inter-environnements sous l'architecture full-stack React.";
+            "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY": "La config ESLint qui applique les règles d'import de l'Architecture à priorité directive (DFA) à travers votre projet. Ajoutez-la au tableau de configs de votre flat config ESLint en tant qu'élément additionnel en destructurant son object `{ ...dfaReadonlyConfig }`, puis adaptez les clés de l'objet destructuré comme bon vous semble. (Les exports `dfaReadonlyPluginName` et `importRulesRuleName` sont là pour vous aider.)";
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE": "Les règles sont";
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES": "Applique les règles d'import de l'Architecture à priorité directive en se basant sur la directive commentée du fichier qui importe et sur les directives commentées des fichiers qu'il importe et/ou ré-exporte.";
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE": "Les messages sont";
@@ -452,7 +454,20 @@ export declare const commentVariablesData: {
     };
 };
 
-/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYCONFIG */
+/**
+ * $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY
+ *
+ * $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE:
+ * - `$COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#PLUGINS#DFAREADONLY/$COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES`: $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES
+ *
+ * $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE:
+ * - `$COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES/$COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED`: $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDA
+ * - `$COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES/$COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED`: $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDA
+ * - `$COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES/$COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT`: $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDA
+ * - `$COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES/$COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT`: $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDA
+ *
+ * @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYCONFIG
+ */
 export declare const dfaReadonlyConfig: {
     plugins: {
         "dfa-readonly-plugin": {
