@@ -1,6 +1,6 @@
 import type { TSESLint, TSESTree } from "@typescript-eslint/utils";
 import type { getTsconfig } from "get-tsconfig";
-import type { RuleTester } from "eslint";
+import type { RuleTester, Linter } from "eslint";
 import type { jsExtensions, tsExtensions } from "../library/constants/index.js";
 import type { commentedDirectives, reactDirectives } from "../library/constants/commented-directives.js";
 import { tsExtensionFailedMessageId, reactDirectiveFailedMessageId, blockedImportMessageId, dissimilarExportMessageId } from "../eslint/constants/ids/messages/index.js";
@@ -34,3 +34,4 @@ export type ExportNamedDeclaration = TSESTree.ExportNamedDeclaration;
 export type ExportAllDeclaration = TSESTree.ExportAllDeclaration;
 export type ValidTestCase = RuleTester.ValidTestCase;
 export type InvalidTestCase = RuleTester.InvalidTestCase;
+export type Config = Linter.Config;

@@ -5,6 +5,8 @@ export {
   dfaReadonlyPluginName,
 } from "../eslint/plugins/dfa-readonly.js";
 
+export { dfaReadonlyConfig } from "../eslint/configs/dfa-readonly.js";
+
 export { importRulesRuleName } from "../eslint/rules/import-rules.js";
 
 /* secondary exports */

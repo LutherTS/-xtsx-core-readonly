@@ -57,6 +57,7 @@ export declare const resolvedPublicData: {
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_TSEXTENSIONSMESSAGES": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_REACTDIRECTIVESMESSAGES": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_DISSIMILAREXPORTSMESSAGES": "";
+            "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYCONFIG": "";
         };
         "FR": {
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY": "Le plugin ESLint au cœur de DFA Readonly, alimentant la config DFA Readonly à travers son unique `import-rules-rule` validant les imports inter-environnements sous l'architecture full-stack React.";
@@ -113,6 +114,7 @@ export declare const resolvedPublicData: {
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_TSEXTENSIONSMESSAGES": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_REACTDIRECTIVESMESSAGES": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_DISSIMILAREXPORTSMESSAGES": "";
+            "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYCONFIG": "";
         };
     };
 };

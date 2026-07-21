@@ -390,6 +390,7 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_TSEXTENSIONSMESSAGES": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_REACTDIRECTIVESMESSAGES": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_DISSIMILAREXPORTSMESSAGES": "";
+            "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYCONFIG": "";
         };
         "FR": {
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY": "Le plugin ESLint au cœur de DFA Readonly, alimentant la config DFA Readonly à travers son unique `import-rules-rule` validant les imports inter-environnements sous l'architecture full-stack React.";
@@ -446,7 +447,22 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_TSEXTENSIONSMESSAGES": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_REACTDIRECTIVESMESSAGES": "";
             "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_DISSIMILAREXPORTSMESSAGES": "";
+            "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYCONFIG": "";
         };
+    };
+};
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYCONFIG */
+export declare const dfaReadonlyConfig: {
+    plugins: {
+        "dfa-readonly-plugin": {
+            readonly rules: {
+                readonly "import-rules-rule": ImportRulesRule;
+            };
+        };
+    };
+    rules: {
+        [x: string]: "warn";
     };
 };
 
@@ -458,11 +474,11 @@ export declare const commentVariablesData: {
  *
  * @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN
  */
-export declare const dfaReadonlyPlugin: Readonly<{
-    rules: {
-        "import-rules-rule": ImportRulesRule;
+export declare const dfaReadonlyPlugin: {
+    readonly rules: {
+        readonly "import-rules-rule": ImportRulesRule;
     };
-}>;
+};
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGINNAME */
 export declare const dfaReadonlyPluginName: "dfa-readonly-plugin";

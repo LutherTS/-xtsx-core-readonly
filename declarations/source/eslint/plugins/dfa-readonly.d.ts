@@ -6,11 +6,11 @@
  *
  * @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN
  */
-export declare const dfaReadonlyPlugin: Readonly<{
-    rules: {
-        "import-rules-rule": import("../../types/index.js").ImportRulesRule;
+export declare const dfaReadonlyPlugin: {
+    readonly rules: {
+        readonly "import-rules-rule": import("../../types/index.js").ImportRulesRule;
     };
-}>;
+};
 export default dfaReadonlyPlugin;
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGINNAME */
 export declare const dfaReadonlyPluginName: "dfa-readonly-plugin";
