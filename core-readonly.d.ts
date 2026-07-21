@@ -456,13 +456,24 @@ export declare const commentVariablesData: {
 export declare const dfaReadonlyConfig: {
     plugins: {
         "dfa-readonly-plugin": {
-            readonly rules: {
-                readonly "import-rules-rule": ImportRulesRule;
+            rules: {
+                "import-rules-rule": ImportRulesRule;
             };
         };
     };
     rules: {
         [x: string]: "warn";
+    };
+    languageOptions: {
+        readonly parser: unknown;
+        readonly parserOptions: {
+            readonly ecmaFeatures: {
+                readonly jsx: true;
+            };
+        };
+    };
+    linterOptions: {
+        readonly noInlineConfig: true;
     };
 };
 
@@ -475,8 +486,8 @@ export declare const dfaReadonlyConfig: {
  * @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN
  */
 export declare const dfaReadonlyPlugin: {
-    readonly rules: {
-        readonly "import-rules-rule": ImportRulesRule;
+    rules: {
+        "import-rules-rule": ImportRulesRule;
     };
 };
 

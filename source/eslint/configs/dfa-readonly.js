@@ -1,4 +1,9 @@
 import {
+  typeScriptAndJSXCompatible as languageOptions,
+  noInlineConfig as linterOptions,
+} from "@lutherts/get-sourcecode";
+
+import {
   dfaReadonlyPlugin,
   dfaReadonlyPluginName,
 } from "../plugins/dfa-readonly.js";
@@ -19,4 +24,6 @@ export const dfaReadonlyConfig = /** @satisfies {Config} */ ({
   rules: {
     [`${dfaReadonlyPluginName}/${importRulesRuleName}`]: "warn",
   },
+  languageOptions,
+  linterOptions,
 });

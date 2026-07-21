@@ -1,3 +1,4 @@
+export type Plugin = import("../../types/index.js").Plugin;
 /**
  * $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY
  *
@@ -7,8 +8,8 @@
  * @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN
  */
 export declare const dfaReadonlyPlugin: {
-    readonly rules: {
-        readonly "import-rules-rule": import("../../types/index.js").ImportRulesRule;
+    rules: {
+        "import-rules-rule": import("../../types/index.js").ImportRulesRule;
     };
 };
 export default dfaReadonlyPlugin;

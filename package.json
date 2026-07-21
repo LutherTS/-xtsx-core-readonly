@@ -25,7 +25,7 @@
   },
   "dependencies": {
     "@lutherts/error-handling": "^0.1.23",
-    "@lutherts/get-sourcecode": "^0.1.24",
+    "@lutherts/get-sourcecode": "^0.1.25",
     "eslint": "^10.7.0",
     "get-tsconfig": "^5.0.0-beta.5",
     "oxc-resolver": "^11.24.2"
