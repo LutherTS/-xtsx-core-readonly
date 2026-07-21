@@ -22,7 +22,7 @@ export declare const dfaReadonlyConfig: {
         };
     };
     rules: {
-        [x: string]: "warn";
+        "dfa-readonly-plugin/import-rules-rule": "warn";
     };
     languageOptions: {
         readonly parser: unknown;

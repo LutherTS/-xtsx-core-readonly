@@ -35,7 +35,8 @@ export const dfaReadonlyConfig = /** @satisfies {Config} */ ({
     [dfaReadonlyPluginName]: dfaReadonlyPlugin,
   },
   rules: {
-    [`${dfaReadonlyPluginName}/${importRulesRuleName}`]: "warn",
+    [/** @type {const} */ (`${dfaReadonlyPluginName}/${importRulesRuleName}`)]:
+      "warn",
   },
   languageOptions,
   linterOptions,
