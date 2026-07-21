@@ -24,6 +24,10 @@ export const enData = Object.freeze({
                 dfaReadonly:
                   "DFA Readonly's core ESLint plugin, powering the DFA Readonly config through its unique `$COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES` validating cross-environment imports in the Fullstack React Architecture." /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY */,
               }),
+              configs: Object.freeze({
+                dfaReadonly:
+                  "The ESLint config that applies Directive-First Architecture (DFA) import rules across your project. Add it to your ESLint flat config's array of configs as an added element through object destructuration `{ ...dfaReadonlyConfig }`, then adapt the destructured object's keys as you see fit. (Exported members `dfaReadonlyPluginName` and `importRulesRuleName` are your friends.)" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY */,
+              }),
               _theRulesAre:
                 "The rules are" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE */,
               rules: Object.freeze({
@@ -70,13 +74,13 @@ export const enData = Object.freeze({
   }),
   composedVariablesExclusives: Object.freeze({
     variables: Object.freeze({
-      importRulesRule: "importRulesRule",
+      importRulesRule: "importRulesRule" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#IMPORTRULESRULE / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#IMPORTRULESRULE */,
     }),
     arguments: Object.freeze({
-      tsExtensionFailed: "tsExtensionFailed",
-      reactDirectiveFailed: "reactDirectiveFailed",
-      blockedImport: "blockedImport",
-      dissimilarExport: "dissimilarExport",
+      tsExtensionFailed: "tsExtensionFailed" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#TSEXTENSIONFAILED / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#TSEXTENSIONFAILED */,
+      reactDirectiveFailed: "reactDirectiveFailed" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#REACTDIRECTIVEFAILED / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#REACTDIRECTIVEFAILED */,
+      blockedImport: "blockedImport" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#BLOCKEDIMPORT / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#BLOCKEDIMPORT */,
+      dissimilarExport: "dissimilarExport" /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#DISSIMILAREXPORT / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#DISSIMILAREXPORT */,
     }),
     // tsDoc.src.lib.consts
     useServerLogics:
