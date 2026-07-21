@@ -12,6 +12,10 @@
   ],
   "license": "UNLICENSED",
   "author": "Luther Tchofo Safo <luther@tchofo-safo-portfolio.me>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LutherTS/-xtsx-core-readonly.git"
+  },
   "type": "module",
   "main": "tsdown/library/index.mjs",
   "types": "core-readonly.public.d.ts",
