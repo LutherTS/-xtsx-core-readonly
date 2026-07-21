@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 
-import { typeScriptAndJSXCompatible as languageOptions } from "get-sourcecode";
+import { typeScriptAndJSXCompatible as languageOptions } from "@lutherts/get-sourcecode";
 
 import { RuleTester } from "eslint";
 

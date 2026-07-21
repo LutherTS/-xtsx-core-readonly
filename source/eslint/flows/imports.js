@@ -1,6 +1,6 @@
 import { successFalse, successTrue } from "@lutherts/error-handling";
 
-import { getSourceCodeFromPath } from "get-sourcecode";
+import { getSourceCodeFromPath } from "@lutherts/get-sourcecode";
 
 import { commentedDirectives_blockedImports } from "../../library/constants/rationales/index.js";
 
