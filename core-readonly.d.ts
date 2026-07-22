@@ -471,6 +471,7 @@ export declare const commentVariablesData: {
  * @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYCONFIG
  */
 export declare const dfaReadonlyConfig: {
+    files: ("**/*.cts" | "**/*.ctsx" | "**/*.mts" | "**/*.mtsx" | "**/*.ts" | "**/*.tsx")[];
     plugins: {
         "dfa-readonly-plugin": {
             rules: {

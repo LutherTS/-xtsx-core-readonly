@@ -3,6 +3,8 @@ import {
   noInlineConfig as linterOptions,
 } from "@lutherts/get-sourcecode";
 
+import { tsExtensions } from "../../library/constants/index.js";
+
 import {
   dfaReadonlyPlugin,
   dfaReadonlyPluginName,
@@ -15,6 +17,10 @@ import { importRulesRuleName } from "../rules/import-rules.js";
  */
 
 /* dfaReadonlyConfig */
+
+const tsExtensionsGlobs = tsExtensions.map(
+  (e) => /** @type {const} */ (`**/*${e}`),
+); // might end up needing to be exported from the entry file in the future
 
 /**
  * $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY
@@ -31,6 +37,7 @@ import { importRulesRuleName } from "../rules/import-rules.js";
  * @public
  */
 export const dfaReadonlyConfig = /** @satisfies {Config} */ ({
+  files: tsExtensionsGlobs,
   plugins: {
     [dfaReadonlyPluginName]: dfaReadonlyPlugin,
   },
