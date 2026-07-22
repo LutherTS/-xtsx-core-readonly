@@ -7,7 +7,10 @@ export {
 
 export { dfaReadonlyConfig } from "../eslint/configs/dfa-readonly.js";
 
-export { importRulesRuleName } from "../eslint/rules/import-rules.js";
+export {
+  importRulesRule,
+  importRulesRuleName,
+} from "../eslint/rules/import-rules.js";
 
 /* secondary exports */
 

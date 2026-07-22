@@ -44,7 +44,7 @@ import {
  * - `$COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT`: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDA
  * - `$COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT`: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDA
  */
-const rule = /** @type {ImportRulesRule} */ ({
+export const importRulesRule = /** @type {ImportRulesRule} */ ({
   meta: {
     type: "problem",
     docs: {
@@ -118,7 +118,7 @@ const rule = /** @type {ImportRulesRule} */ ({
   },
 });
 
-export default rule;
+export default importRulesRule;
 
 /** @public */
 export const importRulesRuleName = importRulesName;
