@@ -1,7 +1,8 @@
-import importRulesRule, {
+import {
+  importRulesRule,
   importRulesRuleName,
-} from "../eslint/rules/import-rules.js"; // dev
-// } from "../../tsdown/library/index.mjs"; // prod
+  // } from "../eslint/rules/import-rules.js"; // dev
+} from "../../tsdown/library/index.mjs"; // prod
 
 import { tsExtensionFailedSuite } from "./suites/import-rules-rule/tsExtensionFailed/index.js";
 import { reactDirectiveFailedSuite } from "./suites/import-rules-rule/reactDirectiveFailed/index.js";
