@@ -15,6 +15,17 @@ export {
 /* secondary exports */
 
 export {
+  jsExtensions,
+  jsExtensionsSet,
+  tsOriginalExtensions,
+  tsOriginalExtensionsSet,
+  tsReactExtensions,
+  tsReactExtensionsSet,
+  tsExtensions,
+  tsExtensionsSet,
+} from "./constants/index.js";
+
+export {
   USE_SERVER_LOGICS,
   USE_CLIENT_LOGICS,
   USE_AGNOSTIC_LOGICS,
