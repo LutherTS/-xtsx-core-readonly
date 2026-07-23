@@ -357,6 +357,14 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#DISSIMILAREXPORT": "dissimilarExportDataId";
             "_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
             "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
+            "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
+            "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSORIGINALEXTENSIONS": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSORIGINALEXTENSIONSSET": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSREACTEXTENSIONS": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSREACTEXTENSIONSSET": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSEXTENSIONS": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSEXTENSIONSSET": "";
             "_XTSX_CORE_READONLY#PUBLIC#USE_SERVER_LOGICS": "";
             "_XTSX_CORE_READONLY#PUBLIC#USE_CLIENT_LOGICS": "";
             "_XTSX_CORE_READONLY#PUBLIC#USE_AGNOSTIC_LOGICS": "";
@@ -416,6 +424,14 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#DISSIMILAREXPORT": "dissimilarExportDataId";
             "_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
             "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
+            "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
+            "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSORIGINALEXTENSIONS": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSORIGINALEXTENSIONSSET": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSREACTEXTENSIONS": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSREACTEXTENSIONSSET": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSEXTENSIONS": "";
+            "_XTSX_CORE_READONLY#PUBLIC#TSEXTENSIONSSET": "";
             "_XTSX_CORE_READONLY#PUBLIC#USE_SERVER_LOGICS": "";
             "_XTSX_CORE_READONLY#PUBLIC#USE_CLIENT_LOGICS": "";
             "_XTSX_CORE_READONLY#PUBLIC#USE_AGNOSTIC_LOGICS": "";
@@ -556,6 +572,12 @@ declare type ImportRulesRule_2 = ImportRulesRule;
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME */
 export declare const importRulesRuleName: "import-rules-rule";
 
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS */
+export declare const jsExtensions: readonly [".js", ".mjs", ".cjs", ".jsx", ".mjsx", ".cjsx"];
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET */
+export declare const jsExtensionsSet: Set<".cjs" | ".cjsx" | ".js" | ".jsx" | ".mjs" | ".mjsx">;
+
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER */
 export declare const makeResolver: (tsconfigResults: TsconfigResults) => ResolverFactory;
 
@@ -616,7 +638,23 @@ declare type TsExtension_2 = (typeof tsExtensions)[number];
 
 declare const tsExtensionFailedMessageId: "tsExtensionFailedMessageId";
 
-declare const tsExtensions: readonly [".ts", ".mts", ".cts", ".tsx", ".mtsx", ".ctsx"];
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#TSEXTENSIONS */
+export declare const tsExtensions: readonly [".ts", ".mts", ".cts", ".tsx", ".mtsx", ".ctsx"];
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#TSEXTENSIONSSET */
+export declare const tsExtensionsSet: Set<".cts" | ".ctsx" | ".mts" | ".mtsx" | ".ts" | ".tsx">;
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#TSORIGINALEXTENSIONS */
+export declare const tsOriginalExtensions: readonly [".ts", ".mts", ".cts"];
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#TSORIGINALEXTENSIONSSET */
+export declare const tsOriginalExtensionsSet: Set<".cts" | ".mts" | ".ts">;
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#TSREACTEXTENSIONS */
+export declare const tsReactExtensions: readonly [".tsx", ".mtsx", ".ctsx"];
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#TSREACTEXTENSIONSSET */
+export declare const tsReactExtensionsSet: Set<".ctsx" | ".mtsx" | ".tsx">;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#USE_AGNOSTIC_COMPONENTS */
 export declare const USE_AGNOSTIC_COMPONENTS: "use agnostic components";
