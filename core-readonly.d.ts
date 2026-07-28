@@ -393,6 +393,7 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVEWITHTSEXTENSION": "";
             "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVEWITHREACTDIRECTIVE": "";
             "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER": "";
+            "_XTSX_CORE_READONLY#PUBLIC#HIGHLIGHTFIRSTLINEOFCODE": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULE": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN": "";
@@ -460,6 +461,7 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVEWITHTSEXTENSION": "";
             "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVEWITHREACTDIRECTIVE": "";
             "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER": "";
+            "_XTSX_CORE_READONLY#PUBLIC#HIGHLIGHTFIRSTLINEOFCODE": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULE": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN": "";
@@ -542,6 +544,18 @@ export declare const getTsExtensionFromFilename: (filename: string) => Readonly<
 }> | {
     readonly success: true;
     readonly tsExtension: TsExtension;
+};
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#HIGHLIGHTFIRSTLINEOFCODE */
+export declare const highlightFirstLineOfCode: (sourceCode: SourceCode) => {
+    readonly start: {
+        readonly line: 1;
+        readonly column: 0;
+    };
+    readonly end: {
+        readonly line: 1;
+        readonly column: number;
+    };
 };
 
 declare type ImportRulesDescription = typeof importRulesDescription;
