@@ -221,6 +221,7 @@ export const makeResolver = (
 
 /* highlightFirstLineOfCode */
 
+/** @public */
 export const highlightFirstLineOfCode = (
   /** @type {SourceCode} */ sourceCode,
 ) => /** @type {const} */ ({

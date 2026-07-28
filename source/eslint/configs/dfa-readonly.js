@@ -13,7 +13,7 @@ import {
 import { importRulesRuleName } from "../rules/import-rules.js";
 
 /**
- * @typedef {import("../../types/index.js").Config} Config
+ * @typedef {import("../../types/index.ts").Config} Config
  */
 
 /* dfaReadonlyConfig */

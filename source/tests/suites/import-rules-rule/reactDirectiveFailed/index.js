@@ -19,8 +19,8 @@ import {
 } from "../../../utilities/index.js";
 
 /**
- * @typedef {import("../../../../types/index.js").ImportRulesRule} ImportRulesRule
- * @typedef {import("../../../../types/index.js").ImportRulesRuleName} ImportRulesRuleName
+ * @typedef {import("../../../../types/index.ts").ImportRulesRule} ImportRulesRule
+ * @typedef {import("../../../../types/index.ts").ImportRulesRuleName} ImportRulesRuleName
  */
 
 /* reactDirectiveFailedSuite */

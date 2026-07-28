@@ -1,4 +1,4 @@
-export type Plugin = import("../../types/index.js").Plugin;
+export type Plugin = import("../../types/index.ts").Plugin;
 /**
  * $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY
  *
@@ -8,9 +8,9 @@ export type Plugin = import("../../types/index.js").Plugin;
  * @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN
  */
 export declare const dfaReadonlyPlugin: {
-    rules: {
-        "import-rules-rule": import("../../types/index.js").ImportRulesRule;
-    };
+  rules: {
+    "import-rules-rule": import("../../types/index.ts").ImportRulesRule;
+  };
 };
 export default dfaReadonlyPlugin;
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGINNAME */

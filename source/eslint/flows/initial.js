@@ -9,7 +9,7 @@ import {
 import { getCommentedDirectiveIntelReadonly } from "../utilities/get-cd-intel-readonly.js";
 
 /**
- * @typedef {import("../../types/index.js").SourceCode} SourceCode
+ * @typedef {import("../../types/index.ts").SourceCode} SourceCode
  * @typedef {import("../../types/index.ts").ImportRulesReport} ImportRulesReport
  * @typedef {import("../../types/index.ts").SourceLocation} SourceLocation
  */

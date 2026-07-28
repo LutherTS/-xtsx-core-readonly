@@ -3,7 +3,7 @@ import { composedVariablesExclusives } from "../../comment-variables/index.js";
 import { commentedDirectives_commentedModules } from "../constants/commented-directives.js";
 
 /**
- * @typedef {import("../../types/index.js").CommentedDirective} CommentedDirective
+ * @typedef {import("../../types/index.ts").CommentedDirective} CommentedDirective
  */
 
 /* makeSpecificViolationMessage */

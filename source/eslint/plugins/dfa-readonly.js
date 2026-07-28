@@ -3,7 +3,7 @@ import { dfaReadonlyName } from "../constants/names/plugins/index.js";
 import importRulesRule, { importRulesRuleName } from "../rules/import-rules.js";
 
 /**
- * @typedef {import("../../types/index.js").Plugin} Plugin
+ * @typedef {import("../../types/index.ts").Plugin} Plugin
  */
 
 /* dfaReadonlyPlugin */

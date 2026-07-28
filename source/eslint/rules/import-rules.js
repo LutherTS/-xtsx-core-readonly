@@ -17,7 +17,7 @@ import {
   dissimilarExportDataId,
 } from "../constants/ids/data/index.js";
 
-import { highlightFirstLineOfCode } from "../utilities/index.js";
+import { highlightFirstLineOfCode } from "../utilities/index.js"; // to be publicly exported
 
 import { initialFlow } from "../flows/initial.js";
 import {
@@ -30,7 +30,7 @@ import {
 } from "../flows/exports.js";
 
 /**
- * @typedef {import("../../types/index.js").ImportRulesRule} ImportRulesRule
+ * @typedef {import("../../types/index.ts").ImportRulesRule} ImportRulesRule
  */
 
 /* importRulesRule */

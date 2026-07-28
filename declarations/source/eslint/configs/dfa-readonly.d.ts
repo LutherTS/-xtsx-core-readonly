@@ -1,4 +1,4 @@
-export type Config = import("../../types/index.js").Config;
+export type Config = import("../../types/index.ts").Config;
 /**
  * $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY
  *
@@ -14,26 +14,33 @@ export type Config = import("../../types/index.js").Config;
  * @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYCONFIG
  */
 export declare const dfaReadonlyConfig: {
-    files: ("**/*.cts" | "**/*.ctsx" | "**/*.mts" | "**/*.mtsx" | "**/*.ts" | "**/*.tsx")[];
-    plugins: {
-        "dfa-readonly-plugin": {
-            rules: {
-                "import-rules-rule": import("../../types/index.js").ImportRulesRule;
-            };
-        };
+  files: (
+    | "**/*.cts"
+    | "**/*.ctsx"
+    | "**/*.mts"
+    | "**/*.mtsx"
+    | "**/*.ts"
+    | "**/*.tsx"
+  )[];
+  plugins: {
+    "dfa-readonly-plugin": {
+      rules: {
+        "import-rules-rule": import("../../types/index.ts").ImportRulesRule;
+      };
     };
-    rules: {
-        "dfa-readonly-plugin/import-rules-rule": "warn";
+  };
+  rules: {
+    "dfa-readonly-plugin/import-rules-rule": "warn";
+  };
+  languageOptions: {
+    readonly parser: unknown;
+    readonly parserOptions: {
+      readonly ecmaFeatures: {
+        readonly jsx: true;
+      };
     };
-    languageOptions: {
-        readonly parser: unknown;
-        readonly parserOptions: {
-            readonly ecmaFeatures: {
-                readonly jsx: true;
-            };
-        };
-    };
-    linterOptions: {
-        readonly noInlineConfig: true;
-    };
+  };
+  linterOptions: {
+    readonly noInlineConfig: true;
+  };
 };

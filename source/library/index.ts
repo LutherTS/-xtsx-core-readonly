@@ -58,6 +58,7 @@ export {
   validateCommentedDirectiveWithTsExtension,
   validateCommentedDirectiveWithReactDirective,
   makeResolver,
+  highlightFirstLineOfCode,
 } from "../eslint/utilities/index.js";
 
 export { commentVariablesData } from "../comment-variables/public.js";

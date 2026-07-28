@@ -8,15 +8,15 @@ import type {
   reactDirectives,
 } from "../library/constants/commented-directives.js";
 
-import {
+import type {
   tsExtensionFailedMessageId,
   reactDirectiveFailedMessageId,
   blockedImportMessageId,
   dissimilarExportMessageId,
 } from "../eslint/constants/ids/messages/index.js";
-import { importRulesDescription } from "../eslint/constants/descriptions/rules/index.js";
+import type { importRulesDescription } from "../eslint/constants/descriptions/rules/index.js";
 
-import { importRulesRuleName } from "../eslint/rules/import-rules.js";
+import type { importRulesRuleName } from "../eslint/rules/import-rules.js";
 
 export type JsExtension = (typeof jsExtensions)[number];
 
