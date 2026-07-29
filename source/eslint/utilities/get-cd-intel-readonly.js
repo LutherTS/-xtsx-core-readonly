@@ -14,51 +14,6 @@ import {
 
 /* getCommentedDirectiveIntelReadonly */
 
-// export const validateCommentedDirective = (
-//   /** @type {CommentedDirective} */ commentedDirective,
-//   /** @type {TsExtension} */ tsExtension,
-//   /** @type {ImportRulesReport} */ report,
-//   /** @type {SourceLocation} */ loc,
-// ) => {
-//   // Validates the commented directive to its TypeScript extension.
-//   const validateCommentedDirectiveWithTsExtensionResults =
-//     validateCommentedDirectiveWithTsExtension(commentedDirective, tsExtension);
-//   if (!validateCommentedDirectiveWithTsExtensionResults.success) {
-//     const data = {
-//       [tsExtensionFailedDataId]:
-//         commentedDirectives_tsExtensionsMessages[commentedDirective],
-//     };
-
-//     report({ loc, messageId: tsExtensionFailedMessageId, data });
-//     return validateCommentedDirectiveWithTsExtensionResults;
-//   }
-
-//   // Gets the React directive or lack thereof too.
-//   const reactDirective = getReactDirectiveFromSourceCode(sourceCode);
-
-//   // Validates the commented directive to its React directive.
-//   const validateCommentedDirectiveWithReactDirectiveResults =
-//     validateCommentedDirectiveWithReactDirective(
-//       commentedDirective,
-//       reactDirective,
-//     );
-//   if (!validateCommentedDirectiveWithReactDirectiveResults.success) {
-//     const data = {
-//       [reactDirectiveFailedDataId]:
-//         commentedDirectives_reactDirectivesMessages[commentedDirective],
-//     };
-
-//     report({ loc, messageId: reactDirectiveFailedMessageId, data });
-//     return validateCommentedDirectiveWithReactDirectiveResults;
-//   }
-
-//   return /** @type {const} */ ({
-//     commentedDirective,
-//     reactDirective,
-//     ...successTrue,
-//   });
-// };
-
 export const getCommentedDirectiveIntelReadonly = (
   /** @type {SourceCode} */ sourceCode,
   /** @type {TsExtension} */ tsExtension,
@@ -72,46 +27,9 @@ export const getCommentedDirectiveIntelReadonly = (
 
   return validateCommentedDirective(
     commentedDirective,
+    sourceCode,
     tsExtension,
     report,
     loc,
   );
-
-  // // Validates the commented directive to its TypeScript extension.
-  // const validateCommentedDirectiveWithTsExtensionResults =
-  //   validateCommentedDirectiveWithTsExtension(commentedDirective, tsExtension);
-  // if (!validateCommentedDirectiveWithTsExtensionResults.success) {
-  //   const data = {
-  //     [tsExtensionFailedDataId]:
-  //       commentedDirectives_tsExtensionsMessages[commentedDirective],
-  //   };
-
-  //   report({ loc, messageId: tsExtensionFailedMessageId, data });
-  //   return validateCommentedDirectiveWithTsExtensionResults;
-  // }
-
-  // // Gets the React directive or lack thereof too.
-  // const reactDirective = getReactDirectiveFromSourceCode(sourceCode);
-
-  // // Validates the commented directive to its React directive.
-  // const validateCommentedDirectiveWithReactDirectiveResults =
-  //   validateCommentedDirectiveWithReactDirective(
-  //     commentedDirective,
-  //     reactDirective,
-  //   );
-  // if (!validateCommentedDirectiveWithReactDirectiveResults.success) {
-  //   const data = {
-  //     [reactDirectiveFailedDataId]:
-  //       commentedDirectives_reactDirectivesMessages[commentedDirective],
-  //   };
-
-  //   report({ loc, messageId: reactDirectiveFailedMessageId, data });
-  //   return validateCommentedDirectiveWithReactDirectiveResults;
-  // }
-
-  // return /** @type {const} */ ({
-  //   commentedDirective,
-  //   reactDirective,
-  //   ...successTrue,
-  // });
 };

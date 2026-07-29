@@ -20,6 +20,14 @@ import {
   commentedDirectives_tsExtensionsMessages,
   commentedDirectives_reactDirectivesMessages,
 } from "../constants/commented-directives.js";
+import {
+  tsExtensionFailedMessageId,
+  reactDirectiveFailedMessageId,
+} from "../constants/ids/messages/index.js";
+import {
+  tsExtensionFailedDataId,
+  reactDirectiveFailedDataId,
+} from "../constants/ids/data/index.js";
 
 /**
  * @typedef {import("../../types/index.ts").SourceCode} SourceCode
@@ -28,6 +36,8 @@ import {
  * @typedef {import("../../types/index.ts").ReactDirective} ReactDirective
  * @typedef {import("../../types/index.ts").ReactDirectiveWithNull} ReactDirectiveWithNull
  * @typedef {import("../../types/index.ts").TsconfigResults} TsconfigResults
+ * @typedef {import("../../types/index.ts").ImportRulesReport} ImportRulesReport
+ * @typedef {import("../../types/index.ts").SourceLocation} SourceLocation
  */
 
 /* getTsExtensionFromFilename */
@@ -194,6 +204,7 @@ const validateCommentedDirectiveWithReactDirective = (
 /** @public */
 export const validateCommentedDirective = (
   /** @type {CommentedDirective} */ commentedDirective,
+  /** @type {SourceCode} */ sourceCode,
   /** @type {TsExtension} */ tsExtension,
   /** @type {ImportRulesReport} */ report,
   /** @type {SourceLocation} */ loc,
