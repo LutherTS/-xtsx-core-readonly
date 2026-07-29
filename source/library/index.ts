@@ -55,8 +55,7 @@ export {
   getTsExtensionFromFilename,
   getCommentedDirectiveFromSourceCode,
   getReactDirectiveFromSourceCode,
-  validateCommentedDirectiveWithTsExtension,
-  validateCommentedDirectiveWithReactDirective,
+  validateCommentedDirective,
   makeResolver,
   highlightFirstLineOfCode,
 } from "../eslint/utilities/index.js";

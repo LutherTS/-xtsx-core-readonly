@@ -23,7 +23,7 @@ export const initialFlow = (
   /** @type {SourceLocation} */ loc,
 ) => {
   // Ensures to work only on TypeScript files.
-  // Technically this can be configured in the ESLint config itself, but the rule need to verify it independently.
+  // Technically this can be configured in the ESLint config itself, but the rule needs to verify it independently.
   const getTsExtensionFromFilenameResults =
     getTsExtensionFromFilename(filename);
   if (!getTsExtensionFromFilenameResults.success)
@@ -36,7 +36,7 @@ export const initialFlow = (
   if (!tsconfigResults) return successFalse;
 
   // Gets the validated importing file's commented directive.
-  // (None of this will be needed in DFA. DFA will simply look up the normalized version of `filename` on `directives.json` to find the validated commented directive.)
+  // (None of this will be needed in DFA. DFA will simply look up the normalized version of `filename` on `directives.json` to find the validated commented directive. ...Actually no, this is needed here in DFA because the importing file is an evolving document.)
   const getCommentedDirectiveIntelReadonlyResults =
     getCommentedDirectiveIntelReadonly(sourceCode, tsExtension, report, loc);
   if (!getCommentedDirectiveIntelReadonlyResults.success)
