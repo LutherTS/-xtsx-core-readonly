@@ -393,7 +393,6 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#GETREACTDIRECTIVEFROMSOURCECODE": "";
             "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVE": "";
             "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER": "";
-            "_XTSX_CORE_READONLY#PUBLIC#HIGHLIGHTFIRSTLINEOFCODE": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULE": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN": "";
@@ -460,7 +459,6 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#GETREACTDIRECTIVEFROMSOURCECODE": "";
             "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVE": "";
             "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER": "";
-            "_XTSX_CORE_READONLY#PUBLIC#HIGHLIGHTFIRSTLINEOFCODE": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULE": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN": "";
@@ -544,18 +542,6 @@ export declare const getTsExtensionFromFilename: (filename: string) => Readonly<
 }> | {
     readonly success: true;
     readonly tsExtension: TsExtension;
-};
-
-/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#HIGHLIGHTFIRSTLINEOFCODE */
-export declare const highlightFirstLineOfCode: (sourceCode: SourceCode) => {
-    start: {
-        line: number;
-        column: number;
-    };
-    end: {
-        line: number;
-        column: number;
-    };
 };
 
 declare type ImportRulesDescription = typeof importRulesDescription;

@@ -28,14 +28,3 @@ export declare const validateCommentedDirective: (commentedDirective: CommentedD
 };
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER */
 export declare const makeResolver: (tsconfigResults: TsconfigResults) => ResolverFactory;
-/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#HIGHLIGHTFIRSTLINEOFCODE */
-export declare const highlightFirstLineOfCode: (sourceCode: SourceCode) => {
-    start: {
-        line: number;
-        column: number;
-    };
-    end: {
-        line: number;
-        column: number;
-    };
-};
