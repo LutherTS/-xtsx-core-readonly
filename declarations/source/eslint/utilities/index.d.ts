@@ -30,12 +30,12 @@ export declare const validateCommentedDirective: (commentedDirective: CommentedD
 export declare const makeResolver: (tsconfigResults: TsconfigResults) => ResolverFactory;
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#HIGHLIGHTFIRSTLINEOFCODE */
 export declare const highlightFirstLineOfCode: (sourceCode: SourceCode) => {
-    readonly start: {
-        readonly line: 1;
-        readonly column: 0;
+    start: {
+        line: number;
+        column: number;
     };
-    readonly end: {
-        readonly line: 1;
-        readonly column: number;
+    end: {
+        line: number;
+        column: number;
     };
 };

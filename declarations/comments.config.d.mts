@@ -1413,7 +1413,7 @@ export declare const resolvedConfigData: {
         };
     };
     "fr": {
-        "tsdoc": {
+        "tsDoc": {
             "src": {
                 "eslint": {
                     "public": {

@@ -489,6 +489,7 @@ export declare const commentVariablesData: {
  */
 export declare const dfaReadonlyConfig: {
     files: ("**/*.cts" | "**/*.ctsx" | "**/*.mts" | "**/*.mtsx" | "**/*.ts" | "**/*.tsx")[];
+    ignores: ("**/*.x.cts" | "**/*.x.ctsx" | "**/*.x.mts" | "**/*.x.mtsx" | "**/*.x.ts" | "**/*.x.tsx")[];
     plugins: {
         "dfa-readonly-plugin": {
             rules: {
@@ -547,13 +548,13 @@ export declare const getTsExtensionFromFilename: (filename: string) => Readonly<
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#HIGHLIGHTFIRSTLINEOFCODE */
 export declare const highlightFirstLineOfCode: (sourceCode: SourceCode) => {
-    readonly start: {
-        readonly line: 1;
-        readonly column: 0;
+    start: {
+        line: number;
+        column: number;
     };
-    readonly end: {
-        readonly line: 1;
-        readonly column: number;
+    end: {
+        line: number;
+        column: number;
     };
 };
 

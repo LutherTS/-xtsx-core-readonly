@@ -15,6 +15,7 @@ export type Config = import("../../types/index.ts").Config;
  */
 export declare const dfaReadonlyConfig: {
     files: ("**/*.cts" | "**/*.ctsx" | "**/*.mts" | "**/*.mtsx" | "**/*.ts" | "**/*.tsx")[];
+    ignores: ("**/*.x.cts" | "**/*.x.ctsx" | "**/*.x.mts" | "**/*.x.mtsx" | "**/*.x.ts" | "**/*.x.tsx")[];
     plugins: {
         "dfa-readonly-plugin": {
             rules: {
