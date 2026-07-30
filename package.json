@@ -34,8 +34,8 @@
     "prepare": "npm run types && npm run doc && npm run api && npm run build && npm run test && npm run lint"
   },
   "dependencies": {
-    "@lutherts/error-handling": "^0.1.23",
-    "@lutherts/get-sourcecode": "^0.1.25",
+    "@lutherts/error-handling": "^0.1.25",
+    "@lutherts/get-sourcecode": "^0.1.26",
     "eslint": "^10.7.0",
     "get-tsconfig": "^5.0.0-beta.5",
     "oxc-resolver": "^11.24.2"

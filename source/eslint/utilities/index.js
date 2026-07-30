@@ -281,7 +281,7 @@ export const makeResolver = (
 /** @public */
 export const highlightFirstLineOfCode = (
   /** @type {SourceCode} */ sourceCode,
-) => /** @type {const} */ ({
+) => /** @satisfies {SourceLocation} */ ({
   start: { line: 1, column: 0 },
   end: { line: 1, column: sourceCode.lines[0].length }, // There's no such thing as a valid file (and a valid `SourceCode`) that doesn't have at least its first line.
 });

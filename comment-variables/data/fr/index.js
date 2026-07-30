@@ -1,7 +1,7 @@
 /* data */
 
 export const frData = Object.freeze({
-  tsdoc: Object.freeze({
+  tsDoc: Object.freeze({
     src: Object.freeze({
       eslint: Object.freeze({
         public: Object.freeze({
