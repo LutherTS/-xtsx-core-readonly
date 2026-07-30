@@ -21,6 +21,9 @@ import { importRulesRuleName } from "../rules/import-rules.js";
 const tsExtensionsGlobs = tsExtensions.map(
   (e) => /** @type {const} */ (`**/*${e}`),
 ); // might end up needing to be exported from the entry file in the future
+const xTsExtensionsGlobs = tsExtensions.map(
+  (e) => /** @type {const} */ (`**/*.x${e}`),
+); // ...and perhaps to do so as a readonly
 
 /**
  * $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY
@@ -38,6 +41,7 @@ const tsExtensionsGlobs = tsExtensions.map(
  */
 export const dfaReadonlyConfig = /** @satisfies {Config} */ ({
   files: tsExtensionsGlobs,
+  ignores: xTsExtensionsGlobs,
   plugins: {
     [dfaReadonlyPluginName]: dfaReadonlyPlugin,
   },
