@@ -1,4 +1,7 @@
-import { spaceOutESLintMessage } from "@lutherts/error-handling";
+import {
+  spaceOutESLintMessage,
+  highlightFirstLineOfCode,
+} from "@lutherts/error-handling";
 
 import { messageIds } from "../../comment-variables/index.js";
 
@@ -16,8 +19,6 @@ import {
   blockedImportDataId,
   dissimilarExportDataId,
 } from "../constants/ids/data/index.js";
-
-import { highlightFirstLineOfCode } from "../utilities/index.js"; // to be publicly exported
 
 import { initialFlow } from "../flows/initial.js";
 import {
