@@ -57,6 +57,7 @@ export {
   getReactDirectiveFromSourceCode,
   validateCommentedDirective,
   makeResolver,
+  handleDissimilarExport,
 } from "../eslint/utilities/index.js";
 
 export { commentVariablesData } from "../comment-variables/public.js";

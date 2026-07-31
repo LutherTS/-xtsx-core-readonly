@@ -46,7 +46,7 @@ export const importSubFlow = (
 
   const { tsExtension } = getTsExtensionFromFilenameResults;
 
-  // Now gets the source code of the imported path. (Specific to readonly. In DFA, will simply read `directives.json` instead.)
+  // Now gets the source code of the imported path. (Specific to readonly. In DFA, will simply read `directives.json` instead. Actually, reading `directives.json` is now a VS Code extension exclusive.)
   const getSourceCodeFromPathResults = getSourceCodeFromPath(
     absoluteImportFilename,
   );

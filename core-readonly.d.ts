@@ -393,6 +393,7 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#GETREACTDIRECTIVEFROMSOURCECODE": "";
             "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVE": "";
             "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER": "";
+            "_XTSX_CORE_READONLY#PUBLIC#HANDLEDISSIMILAREXPORT": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULE": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN": "";
@@ -459,6 +460,7 @@ export declare const commentVariablesData: {
             "_XTSX_CORE_READONLY#PUBLIC#GETREACTDIRECTIVEFROMSOURCECODE": "";
             "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVE": "";
             "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER": "";
+            "_XTSX_CORE_READONLY#PUBLIC#HANDLEDISSIMILAREXPORT": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULE": "";
             "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
             "_XTSX_CORE_READONLY#PUBLIC#DFAREADONLYPLUGIN": "";
@@ -543,6 +545,13 @@ export declare const getTsExtensionFromFilename: (filename: string) => Readonly<
     readonly success: true;
     readonly tsExtension: TsExtension;
 };
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#HANDLEDISSIMILAREXPORT */
+export declare const handleDissimilarExport: (importingFileCommentedDirective: CommentedDirective_3, importedFileCommentedDirective: CommentedDirective_3, report: ImportRulesReport, loc: SourceLocation) => Readonly<{
+    success: false;
+}> | Readonly<{
+    success: true;
+}>;
 
 declare type ImportRulesDescription = typeof importRulesDescription;
 

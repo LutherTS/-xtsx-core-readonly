@@ -28,3 +28,9 @@ export declare const validateCommentedDirective: (commentedDirective: CommentedD
 };
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER */
 export declare const makeResolver: (tsconfigResults: TsconfigResults) => ResolverFactory;
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#HANDLEDISSIMILAREXPORT */
+export declare const handleDissimilarExport: (importingFileCommentedDirective: CommentedDirective, importedFileCommentedDirective: CommentedDirective, report: ImportRulesReport, loc: SourceLocation) => Readonly<{
+    success: false;
+}> | Readonly<{
+    success: true;
+}>;
