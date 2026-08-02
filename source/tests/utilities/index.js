@@ -8,38 +8,24 @@ import path from "path";
 
 /* readFilesRecursively */
 
-export const readFilesRecursively = (
-  /** @type {string} */ folderPath,
-  /** @type {string[]} */ allFiles = [],
-) => {
-  const relativeChildPaths = fs.readdirSync(folderPath);
-
-  for (const relativeChildPath of relativeChildPaths) {
-    const absoluteChildPath = path.join(folderPath, relativeChildPath);
-    const stats = fs.statSync(absoluteChildPath);
-
-    if (stats.isDirectory()) {
-      readFilesRecursively(absoluteChildPath, allFiles);
-    } else if (stats.isFile()) {
-      allFiles.push(absoluteChildPath);
-    }
-  }
-
-  return allFiles;
-};
+export const readFilesRecursively = (/** @type {string} */ folderPath) =>
+  fs
+    .readdirSync(folderPath, { withFileTypes: true, recursive: true })
+    .filter((e) => e.isFile())
+    .map((e) => path.join(e.parentPath, e.name));
 
 /* readFilesRecursivelyValid */
 
 export const readFilesRecursivelyValid = (/** @type {string} */ folderPath) => {
   const cwd = process.cwd();
 
-  return readFilesRecursively(folderPath).map((e) => {
-    const filename = path.join(cwd, e);
+  return readFilesRecursively(folderPath).map((name) => {
+    const filename = path.join(cwd, name);
 
     return /** @satisfies {ValidTestCase} */ ({
-      name: e,
+      name,
       filename,
-      code: fs.readFileSync(e, "utf8"),
+      code: fs.readFileSync(name, "utf8"),
     });
   });
 };
