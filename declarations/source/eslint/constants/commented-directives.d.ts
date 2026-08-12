@@ -101,7 +101,7 @@ export declare const commentedDirectives_dissimilarExportsMessages: {
         readonly "use agnostic components": "In this context, `'use server functions'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
         readonly "use client contexts": "In this context, `'use server functions'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
         readonly "use agnostic conditions": "In this context, `'use server functions'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
-        readonly "use agnostic strategies": "In this context, `'use server functions'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+        readonly "use agnostic strategies": "In this context, `'use client contexts'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
     };
     readonly "use client contexts": {
         readonly "use server logics": "In this context, `'use client contexts'` from the current module and `'use server logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";

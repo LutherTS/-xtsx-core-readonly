@@ -1,1372 +1,1662 @@
 export declare const pluginNames: {
-    dfaReadonly: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#PLUGINS#DFAREADONLY";
-        "value": "dfa-readonly-plugin";
+    readonly dfaReadonly: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#PLUGINS#DFAREADONLY";
+        readonly value: "dfa-readonly-plugin";
     };
 };
 export declare const ruleNames: {
-    importRules: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES";
-        "value": "import-rules-rule";
+    readonly importRules: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES";
+        readonly value: "import-rules-rule";
     };
 };
 export declare const ruleDescriptions: {
-    importRules: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES";
-        "value": "Enforces DFA (Directive-First Architecture) import rules based on the importing file's commented directive and on that of the files it imports and/or re-exports.";
+    readonly importRules: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES";
+        readonly value: "Enforces DFA (Directive-First Architecture) import rules based on the importing file's commented directive and on that of the files it imports and/or re-exports.";
     };
 };
 export declare const messageIds: {
-    tsExtensionFailed: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED";
-        "value": "tsExtensionFailedMessageId";
+    readonly tsExtensionFailed: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED";
+        readonly value: "tsExtensionFailedMessageId";
     };
-    tsExtensionFailedMessageIdA: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDA";
-        "value": "The commented directive could not pass validation due to an incompatible combination with its TypeScript extension.";
+    readonly tsExtensionFailedMessageIdA: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDA";
+        readonly value: "The commented directive could not pass validation due to an incompatible combination with its TypeScript extension.";
     };
-    reactDirectiveFailed: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED";
-        "value": "reactDirectiveFailedMessageId";
+    readonly reactDirectiveFailed: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED";
+        readonly value: "reactDirectiveFailedMessageId";
     };
-    reactDirectiveFailedMessageIdA: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDA";
-        "value": "The commented directive could not pass validation due to an incompatible combination with its React directive.";
+    readonly reactDirectiveFailedMessageIdA: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDA";
+        readonly value: "The commented directive could not pass validation due to an incompatible combination with its React directive.";
     };
-    blockedImport: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT";
-        "value": "blockedImportMessageId";
+    readonly blockedImport: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT";
+        readonly value: "blockedImportMessageId";
     };
-    blockedImportMessageIdA: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDA";
-        "value": "The kind of the current module is incompatible with that of the module of the import or re-export highlighted here.";
+    readonly blockedImportMessageIdA: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDA";
+        readonly value: "The kind of the current module is incompatible with that of the module of the import or re-export highlighted here.";
     };
-    dissimilarExport: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT";
-        "value": "dissimilarExportMessageId";
+    readonly dissimilarExport: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT";
+        readonly value: "dissimilarExportMessageId";
     };
-    dissimilarExportMessageIdA: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDA";
-        "value": "The kind of the current module is dissimilar to that of the module of the re-export highlighted here.";
+    readonly dissimilarExportMessageIdA: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDA";
+        readonly value: "The kind of the current module is dissimilar to that of the module of the re-export highlighted here.";
     };
 };
 export declare const dataIds: {
-    tsExtensionFailed: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#TSEXTENSIONFAILED";
-        "value": "tsExtensionFailedDataId";
+    readonly tsExtensionFailed: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#TSEXTENSIONFAILED";
+        readonly value: "tsExtensionFailedDataId";
     };
-    reactDirectiveFailed: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#REACTDIRECTIVEFAILED";
-        "value": "reactDirectiveFailedDataId";
+    readonly reactDirectiveFailed: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#REACTDIRECTIVEFAILED";
+        readonly value: "reactDirectiveFailedDataId";
     };
-    blockedImport: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#BLOCKEDIMPORT";
-        "value": "blockedImportDataId";
+    readonly blockedImport: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#BLOCKEDIMPORT";
+        readonly value: "blockedImportDataId";
     };
-    dissimilarExport: {
-        "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#DISSIMILAREXPORT";
-        "value": "dissimilarExportDataId";
+    readonly dissimilarExport: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#DISSIMILAREXPORT";
+        readonly value: "dissimilarExportDataId";
     };
 };
 export declare const composedVariablesExclusives: {
-    variables: {
-        "importRulesRule": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#IMPORTRULESRULE";
-            "value": "importRulesRule";
+    readonly variables: {
+        readonly importRulesRule: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#IMPORTRULESRULE";
+            readonly value: "importRulesRule";
         };
     };
-    arguments: {
-        "tsExtensionFailed": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#TSEXTENSIONFAILED";
-            "value": "tsExtensionFailed";
+    readonly arguments: {
+        readonly tsExtensionFailed: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#TSEXTENSIONFAILED";
+            readonly value: "tsExtensionFailed";
         };
-        "reactDirectiveFailed": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#REACTDIRECTIVEFAILED";
-            "value": "reactDirectiveFailed";
+        readonly reactDirectiveFailed: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#REACTDIRECTIVEFAILED";
+            readonly value: "reactDirectiveFailed";
         };
-        "blockedImport": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#BLOCKEDIMPORT";
-            "value": "blockedImport";
+        readonly blockedImport: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#BLOCKEDIMPORT";
+            readonly value: "blockedImport";
         };
-        "dissimilarExport": {
-            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#DISSIMILAREXPORT";
-            "value": "dissimilarExport";
+        readonly dissimilarExport: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#DISSIMILAREXPORT";
+            readonly value: "dissimilarExport";
         };
     };
-    useServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS";
-        "value": "use server logics";
-    };
-    useClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTLOGICS";
-        "value": "use client logics";
-    };
-    useAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICLOGICS";
-        "value": "use agnostic logics";
-    };
-    useServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERCOMPONENTS";
-        "value": "use server components";
-    };
-    useClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCOMPONENTS";
-        "value": "use client components";
-    };
-    useAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCOMPONENTS";
-        "value": "use agnostic components";
-    };
-    useServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERFUNCTIONS";
-        "value": "use server functions";
-    };
-    useClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCONTEXTS";
-        "value": "use client contexts";
-    };
-    useAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCONDITIONS";
-        "value": "use agnostic conditions";
-    };
-    useAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICSTRATEGIES";
-        "value": "use agnostic strategies";
-    };
-    useServer: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVER";
-        "value": "use server";
-    };
-    useClient: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENT";
-        "value": "use client";
-    };
-    useAgnostic: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTIC";
-        "value": "use agnostic";
-    };
-    use: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USE";
-        "value": "use";
-    };
-    server: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVER";
-        "value": "server";
-    };
-    client: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENT";
-        "value": "client";
-    };
-    agnostic: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTIC";
-        "value": "agnostic";
-    };
-    logics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#LOGICS";
-        "value": "logics";
-    };
-    components: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#COMPONENTS";
-        "value": "components";
-    };
-    serverLogicsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSERVERLOGICS";
-        "value": "Prime Server Logics can compose with one another.";
-    };
-    serverLogicsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSCLIENTLOGICS";
-        "value": "Prime Client Logics should never leak to the server.";
-    };
-    serverLogicsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSAGNOSTICLOGICS";
-        "value": "Prime Agnostic Logics can run safely on the server just like they can on the client.";
-    };
-    serverLogicsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSERVERCOMPONENTS";
-        "value": "Lineal Server Components are OK to be composed with Prime Server Logics as long as the importing Prime Server Logics Module, by convention, does not export React components.";
-    };
-    serverLogicsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSCLIENTCOMPONENTS";
-        "value": "Lineal Client Components cannot be tinkered with on the server.";
-    };
-    serverLogicsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSAGNOSTICCOMPONENTS";
-        "value": "Lineal Agnostic Components are OK to be composed with Prime Environment Logics of any environment agnostically, as long as the importing Prime Environment Logics Module, by convention, does not export React components.";
-    };
-    serverLogicsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSERVERFUNCTIONS";
-        "value": "Special Server Functions, being able to import one another, can do so via Prime Server Logics, despite how superfluous this method may seem at first glance.";
-    };
-    serverLogicsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSCLIENTCONTEXTS";
-        "value": "Special Client Contexts Components cannot be tinkered with on the server.";
-    };
-    serverLogicsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSAGNOSTICCONDITIONS";
-        "value": "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the server just like they can on the client.";
-    };
-    serverLogicsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSAGNOSTICSTRATEGIES";
-        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
-    };
-    clientLogicsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSERVERLOGICS";
-        "value": "Prime Server Logics should never leak to the client.";
-    };
-    clientLogicsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSCLIENTLOGICS";
-        "value": "Prime Client Logics can compose with one another.";
-    };
-    clientLogicsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICLOGICS";
-        "value": "Prime Agnostic Logics can run safely on the client just like they can on the server.";
-    };
-    clientLogicsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSERVERCOMPONENTS";
-        "value": "Lineal Server Components cannot be tinkered with on the client.";
-    };
-    clientLogicsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSCLIENTCOMPONENTS";
-        "value": "Lineal Client Components are OK to be composed with Prime Client Logics as long as the importing Prime Client Logics Module, by convention, does not export React components.";
-    };
-    clientLogicsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICCOMPONENTS";
-        "value": "Lineal Agnostic Components are OK to be composed with Prime Environment Logics of any environment agnostically, as long as the importing Prime Environment Logics Module, by convention, does not export React components.";
-    };
-    clientLogicsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSERVERFUNCTIONS";
-        "value": "Special Server Functions can technically be assigned to Lineal Client Components being tinkered with within Prime Client Logics Modules.";
-    };
-    clientLogicsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSCLIENTCONTEXTS";
-        "value": "Special Client Contexts Components are OK to be composed with Prime Client Logics as long as the importing Prime Client Logics Module, by convention, does not export React components.";
-    };
-    clientLogicsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICCONDITIONS";
-        "value": "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the client just like they can on the server.";
-    };
-    clientLogicsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICSTRATEGIES";
-        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
-    };
-    agnosticLogicsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSERVERLOGICS";
-        "value": "Prime Server Logics cannot run on both the server and the client.";
-    };
-    agnosticLogicsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSCLIENTLOGICS";
-        "value": "Prime Client Logics cannot run on both the client and the server.";
-    };
-    agnosticLogicsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICLOGICS";
-        "value": "Prime Agnostic Logics can compose with one another.";
-    };
-    agnosticLogicsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSERVERCOMPONENTS";
-        "value": "Lineal Server Components cannot be tinkered with on both the server and the client.";
-    };
-    agnosticLogicsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSCLIENTCOMPONENTS";
-        "value": "Lineal Client Components cannot be tinkered with on both the client and the server.";
-    };
-    agnosticLogicsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICCOMPONENTS";
-        "value": "Lineal Agnostic Components are OK to be composed with Prime Environment Logics of any environment agnostically, as long as the importing Prime Environment Logics Module, by convention, does not export React components.";
-    };
-    agnosticLogicsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSERVERFUNCTIONS";
-        "value": "Special Server Functions can be modified on the server and on the client, but their use cases on both environments are not one-to-one compatible, since they're being addressed as functions on the server and as references on the client.";
-    };
-    agnosticLogicsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSCLIENTCONTEXTS";
-        "value": "Special Client Contexts Components cannot be tinkered with on both the client and the server.";
-    };
-    agnosticLogicsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICCONDITIONS";
-        "value": "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only and strictly on the Concrete Environments that are the server and the client.";
-    };
-    agnosticLogicsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICSTRATEGIES";
-        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
-    };
-    serverComponentsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSSERVERLOGICS";
-        "value": "Prime Server Logics, being from the server, can safely support Lineal Server Components.";
-    };
-    serverComponentsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSCLIENTLOGICS";
-        "value": "Prime Client Logics should never leak to the server.";
-    };
-    serverComponentsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSAGNOSTICLOGICS";
-        "value": "Prime Agnostic Logics can run safely on the server just like they can on the client.";
-    };
-    serverComponentsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSSERVERCOMPONENTS";
-        "value": "Lineal Server Components can compose with one another.";
-    };
-    serverComponentsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSCLIENTCOMPONENTS";
-        "value": "Lineal Client Components can be nested inside Lineal Server Components to create client boundaries.";
-    };
-    serverComponentsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSAGNOSTICCOMPONENTS";
-        "value": "Lineal Agnostic Components can run safely on the server just like they can on the client.";
-    };
-    serverComponentsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSSERVERFUNCTIONS";
-        "value": "Special Server Functions can be passed to imported Lineal Client Components and imported Special Client Contexts Components within Lineal Server Components Modules, even though Lineal Server Components Modules and Lineal Server Components can make their own Special Server Functions through inline `'use server'` directives.";
-    };
-    serverComponentsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSCLIENTCONTEXTS";
-        "value": "Special Client Contexts Components can be nested inside Lineal Server Components to pass through child Lineal Server Components and to wrap some of the tree with client state accessible through child Lineal Client Components and child Special Client Contexts Components.";
-    };
-    serverComponentsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSAGNOSTICCONDITIONS";
-        "value": "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the server just like they can on the client.";
-    };
-    serverComponentsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSAGNOSTICSTRATEGIES";
-        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
-    };
-    clientComponentsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSSERVERLOGICS";
-        "value": "Prime Server Logics should never leak to the client.";
-    };
-    clientComponentsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSCLIENTLOGICS";
-        "value": "Prime Client Logics, being from the client, can safely support Lineal Client Components.";
-    };
-    clientComponentsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSAGNOSTICLOGICS";
-        "value": "Prime Agnostic Logics can run safely on the client just like they can on the server.";
-    };
-    clientComponentsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSSERVERCOMPONENTS";
-        "value": "Lineal Server Components cannot be the children of Lineal Client Components.";
-    };
-    clientComponentsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSCLIENTCOMPONENTS";
-        "value": "Lineal Client Components can compose with one another.";
-    };
-    clientComponentsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSAGNOSTICCOMPONENTS";
-        "value": "Lineal Agnostic Components can run safely on the client just like they can on the server.";
-    };
-    clientComponentsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSSERVERFUNCTIONS";
-        "value": "Special Server Functions can be specifically triggered by Lineal Client Components.";
-    };
-    clientComponentsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSCLIENTCONTEXTS";
-        "value": "Special Client Contexts Components can effectively become Lineal and render their children only on the client by being the children of Lineal Client Components.";
-    };
-    clientComponentsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSAGNOSTICCONDITIONS";
-        "value": "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the client just like they can on the server.";
-    };
-    clientComponentsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSAGNOSTICSTRATEGIES";
-        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
-    };
-    agnosticComponentsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSSERVERLOGICS";
-        "value": "Prime Server Logics cannot run on both the server and the client.";
-    };
-    agnosticComponentsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSCLIENTLOGICS";
-        "value": "Prime Client Logics cannot run on both the client and the server.";
-    };
-    agnosticComponentsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSAGNOSTICLOGICS";
-        "value": "Prime Agnostic Logics, being agnostic-environment logic, can safely support Lineal Agnostic Components.";
-    };
-    agnosticComponentsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSSERVERCOMPONENTS";
-        "value": "Lineal Server Components, unlike Lineal Client Components, cannot make silos of their own on the opposing environment (the client in this case), and therefore cannot be executed agnostically from both the server and the client.";
-    };
-    agnosticComponentsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSCLIENTCOMPONENTS";
-        "value": "Lineal Client Components can be nested inside Lineal Agnostic Components to create client boundaries.";
-    };
-    agnosticComponentsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSAGNOSTICCOMPONENTS";
-        "value": "Lineal Agnostic Components can compose with one another.";
-    };
-    agnosticComponentsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSSERVERFUNCTIONS";
-        "value": "Special Server Functions can be passed to Lineal Client Components and to Special Client Contexts Components as props when such components are also legally imported in Lineal Agnostic Components Modules.";
-    };
-    agnosticComponentsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSCLIENTCONTEXTS";
-        "value": "Special Client Contexts Components can be nested inside Lineal Agnostic Components to pass through child Lineal Server Components when still on the Server Tree, and to wrap some of the tree with client state accessible through child Lineal Client Components and child Special Client Contexts Components.";
-    };
-    agnosticComponentsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSAGNOSTICCONDITIONS";
-        "value": "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only and strictly on the Concrete Environments that are the server and the client.";
-    };
-    agnosticComponentsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSAGNOSTICSTRATEGIES";
-        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
-    };
-    serverFunctionsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSSERVERLOGICS";
-        "value": "Prime Server Logics, being from the server, can safely support Special Server Functions.";
-    };
-    serverFunctionsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSCLIENTLOGICS";
-        "value": "Prime Client Logics should never leak to the server.";
-    };
-    serverFunctionsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSAGNOSTICLOGICS";
-        "value": "Prime Agnostic Logics can run safely on the server just like they can on the client.";
-    };
-    serverFunctionsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSSERVERCOMPONENTS";
-        "value": "Lineal Server Components aren't allowed because Special Server Functions have no business working with React Components.";
-    };
-    serverFunctionsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSCLIENTCOMPONENTS";
-        "value": "Lineal Client Components aren't allowed because Special Server Functions have no business working with React Components.";
-    };
-    serverFunctionsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSAGNOSTICCOMPONENTS";
-        "value": "Lineal Agnostic Components aren't allowed because Special Server Functions have no business working with React Components.";
-    };
-    serverFunctionsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSSERVERFUNCTIONS";
-        "value": "Special Server Functions can compose with one another.";
-    };
-    serverFunctionsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSCLIENTCONTEXTS";
-        "value": "Special Client Contexts Components aren't allowed because Special Server Functions have no business working with React Components.";
-    };
-    serverFunctionsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSAGNOSTICCONDITIONS";
-        "value": "Special Agnostic Conditions Components and/or Logics aren't allowed because Special Server Functions have no business working with React Components.";
-    };
-    serverFunctionsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSAGNOSTICSTRATEGIES";
-        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
-    };
-    clientContextsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSSERVERLOGICS";
-        "value": "Prime Server Logics should never leak to the client.";
-    };
-    clientContextsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSCLIENTLOGICS";
-        "value": "Prime Client Logics, being from the client, can safely support Special Client Contexts Components.";
-    };
-    clientContextsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSAGNOSTICLOGICS";
-        "value": "Prime Agnostic Logics can run safely on the client just like they can on the server.";
-    };
-    clientContextsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSSERVERCOMPONENTS";
-        "value": "Lineal Server Components may only pass through Special Client Contexts Components via the `children` prop within Lineal Server Components Modules.";
-    };
-    clientContextsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSCLIENTCOMPONENTS";
-        "value": "Lineal Client Components can create client boundaries within Special Client Contexts Components.";
-    };
-    clientContextsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSAGNOSTICCOMPONENTS";
-        "value": "Lineal Agnostic Components can run safely on the client just like they can on the server.";
-    };
-    clientContextsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSSERVERFUNCTIONS";
-        "value": "Special Server Functions can be specifically triggered by Special Client Contexts Components.";
-    };
-    clientContextsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSCLIENTCONTEXTS";
-        "value": "Special Client Contexts Components can compose with one another.";
-    };
-    clientContextsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSAGNOSTICCONDITIONS";
-        "value": "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the client just like they can on the server.";
-    };
-    clientContextsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSAGNOSTICSTRATEGIES";
-        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
-    };
-    agnosticConditionsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSSERVERLOGICS";
-        "value": "Prime Server Logics are to be paired as server-side logics with client-side logics to form Special Agnostic Conditions Logics. The server-side logic is always the first assigned. The exported logic's name should be prefixed by `utilize-`, like `utilizeUtility`.";
-    };
-    agnosticConditionsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSCLIENTLOGICS";
-        "value": "Prime Client Logics are to be paired as client-side logics with server-side logics to form Special Agnostic Conditions Logics. The client-side logic is always the last assigned. The exported logic's name should be prefixed by `utilize-`, like `utilizeUtility`.";
-    };
-    agnosticConditionsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSAGNOSTICLOGICS";
-        "value": "Prime Agnostic Logics can take the place of server-side logics and/or client-side logics to form Special Agnostic Conditions Logics. The exported logic's name should be prefixed by `utilize-`, like `utilizeUtility`.";
-    };
-    agnosticConditionsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSSERVERCOMPONENTS";
-        "value": "Lineal Server Components are to be paired as server-side components with client-side components to form Special Agnostic Conditions Components. The server-side component is always the first assigned. The exported component's name should be in PascalCase, like `ReactComponent`.";
-    };
-    agnosticConditionsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSCLIENTCOMPONENTS";
-        "value": "Lineal Client Components are to be paired as client-side components with server-side components to form Special Agnostic Conditions Components. The client-side component is always the last assigned. The exported component's name should be in PascalCase, like `ReactComponent`.";
-    };
-    agnosticConditionsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSAGNOSTICCOMPONENTS";
-        "value": "Lineal Agnostic Components can take the place of server-side components and/or client-side components to form Special Agnostic Conditions Components. The exported component's name should be in PascalCase, like `ReactComponent`.";
-    };
-    agnosticConditionsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSSERVERFUNCTIONS";
-        "value": "Special Server Functions do not have one-to-one behavioral equivalents for the client that would satisfy Special Agnostic Conditions Modules.";
-    };
-    agnosticConditionsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSCLIENTCONTEXTS";
-        "value": "Special Client Contexts Components can be used as client-side arguments for Special Agnostic Conditions Components notably as counterparts to similar pass-through components selected as server-side arguments.";
-    };
-    agnosticConditionsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSAGNOSTICCONDITIONS";
-        "value": "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only and strictly on the Concrete Environments that are the server and the client.";
-    };
-    agnosticConditionsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSAGNOSTICSTRATEGIES";
-        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
-    };
-    agnosticStrategiesServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESSERVERLOGICS";
-        "value": "Prime Server Logics Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
-    };
-    agnosticStrategiesClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESCLIENTLOGICS";
-        "value": "Prime Client Logics Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
-    };
-    agnosticStrategiesAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESAGNOSTICLOGICS";
-        "value": "Prime Agnostic Logics Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
-    };
-    agnosticStrategiesServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESSERVERCOMPONENTS";
-        "value": "Lineal Server Components Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
-    };
-    agnosticStrategiesClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESCLIENTCOMPONENTS";
-        "value": "Lineal Client Components Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
-    };
-    agnosticStrategiesAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESAGNOSTICCOMPONENTS";
-        "value": "Lineal Agnostic Components Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
-    };
-    agnosticStrategiesServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESSERVERFUNCTIONS";
-        "value": "Special Server Functions Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
-    };
-    agnosticStrategiesClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESCLIENTCONTEXTS";
-        "value": "Special Client Contexts Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
-    };
-    agnosticStrategiesAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESAGNOSTICCONDITIONS";
-        "value": "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only and strictly on the Concrete Environments that are the server and the client.";
-    };
-    agnosticStrategiesAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESAGNOSTICSTRATEGIES";
-        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
-    };
-    serverLogicsShortName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSHORTNAME";
-        "value": "Server Logics";
-    };
-    serverLogicsLongName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSLONGNAME";
-        "value": "Prime Server Logics";
-    };
-    serverLogicsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSMODULE";
-        "value": "Prime Server Logics Module";
-    };
-    clientLogicsShortName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSHORTNAME";
-        "value": "Client Logics";
-    };
-    clientLogicsLongName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSLONGNAME";
-        "value": "Prime Client Logics";
-    };
-    clientLogicsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSMODULE";
-        "value": "Prime Client Logics Module";
-    };
-    agnosticLogicsShortName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSHORTNAME";
-        "value": "Agnostic Logics";
-    };
-    agnosticLogicsLongName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSLONGNAME";
-        "value": "Prime Agnostic Logics";
-    };
-    agnosticLogicsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSMODULE";
-        "value": "Prime Agnostic Logics Module";
-    };
-    serverComponentsShortName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSSHORTNAME";
-        "value": "Server Components";
-    };
-    serverComponentsLongName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSLONGNAME";
-        "value": "Lineal Server Components";
-    };
-    serverComponentsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSMODULE";
-        "value": "Lineal Server Components Module";
-    };
-    clientComponentsShortName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSSHORTNAME";
-        "value": "Client Components";
-    };
-    clientComponentsLongName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSLONGNAME";
-        "value": "Lineal Client Components";
-    };
-    clientComponentsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSMODULE";
-        "value": "Lineal Client Components Module";
-    };
-    agnosticComponentsShortName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSSHORTNAME";
-        "value": "Agnostic Components";
-    };
-    agnosticComponentsLongName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSLONGNAME";
-        "value": "Lineal Agnostic Components";
-    };
-    agnosticComponentsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSMODULE";
-        "value": "Lineal Agnostic Components Module";
-    };
-    serverFunctionsShortName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSSHORTNAME";
-        "value": "Server Functions";
-    };
-    serverFunctionsLongName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSLONGNAME";
-        "value": "Special Server Functions";
-    };
-    serverFunctionsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSMODULE";
-        "value": "Special Server Functions Module";
-    };
-    clientContextsShortName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSSHORTNAME";
-        "value": "Client Contexts";
-    };
-    clientContextsLongName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSLONGNAME";
-        "value": "Special Client Contexts";
-    };
-    clientContextsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSMODULE";
-        "value": "Special Client Contexts Module";
-    };
-    agnosticConditionsShortName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSSHORTNAME";
-        "value": "Agnostic Conditions";
-    };
-    agnosticConditionsLongName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSLONGNAME";
-        "value": "Special Agnostic Conditions";
-    };
-    agnosticConditionsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSMODULE";
-        "value": "Special Agnostic Conditions Module";
-    };
-    agnosticStrategiesShortName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESSHORTNAME";
-        "value": "Agnostic Strategies";
-    };
-    agnosticStrategiesLongName: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESLONGNAME";
-        "value": "Special Agnostic Strategies";
-    };
-    agnosticStrategiesModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESMODULE";
-        "value": "Special Agnostic Strategies Module";
-    };
-    _Prime: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_PRIME";
-        "value": "Prime";
-    };
-    _Lineal: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_LINEAL";
-        "value": "Lineal";
-    };
-    _Special: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_SPECIAL";
-        "value": "Special";
-    };
-    _Module: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_MODULE";
-        "value": "Module";
-    };
-    _Server: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_SERVER";
-        "value": "Server";
-    };
-    _Client: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_CLIENT";
-        "value": "Client";
-    };
-    _Agnostic: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_AGNOSTIC";
-        "value": "Agnostic";
-    };
-    _PrimeEnvironmentLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_PRIMEENVIRONMENTLOGICS";
-        "value": "Prime Environment Logics";
-    };
-    _PrimeEnvironmentLogicsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_PRIMEENVIRONMENTLOGICSMODULE";
-        "value": "Prime Environment Logics Module";
-    };
-    _LinealEnvironmentComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_LINEALENVIRONMENTCOMPONENTS";
-        "value": "Lineal Environment Components";
-    };
-    _LinealEnvironmentComponentsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_LINEALENVIRONMENTCOMPONENTSMODULE";
-        "value": "Lineal Environment Components Module";
-    };
-    _SpecialEnvironmentDynamics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_SPECIALENVIRONMENTDYNAMICS";
-        "value": "Special Environment Dynamics";
-    };
-    _SpecialEnvironmentDynamicsModule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_SPECIALENVIRONMENTDYNAMICSMODULE";
-        "value": "Special Environment Dynamics Module";
-    };
-    _Environment: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_ENVIRONMENT";
-        "value": "Environment";
-    };
-    _Concrete: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_CONCRETE";
-        "value": "Concrete";
-    };
-    _Abstract: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_ABSTRACT";
-        "value": "Abstract";
-    };
-    _Logics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_LOGICS";
-        "value": "Logics";
-    };
-    _Components: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_COMPONENTS";
-        "value": "Components";
-    };
-    _Dynamics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_DYNAMICS";
-        "value": "Dynamics";
-    };
-    canComposeOneAnother: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANCOMPOSEONEANOTHER";
-        "value": "can compose with one another";
-    };
-    shouldNeverServer: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SHOULDNEVERSERVER";
-        "value": "should never leak to the server";
-    };
-    shouldNeverClient: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SHOULDNEVERCLIENT";
-        "value": "should never leak to the client";
-    };
-    shouldNever: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SHOULDNEVER";
-        "value": "should never leak to the";
-    };
-    runServerLikeClient: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNSERVERLIKECLIENT";
-        "value": "can run safely on the server just like they can on the client";
-    };
-    runClientLikeServer: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNCLIENTLIKESERVER";
-        "value": "can run safely on the client just like they can on the server";
-    };
-    areOKWith: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AREOKWITH";
-        "value": "are OK to be composed with";
-    };
-    asLongAsThe: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ASLONGASTHE";
-        "value": "as long as the importing";
-    };
-    notExportComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#NOTEXPORTCOMPONENTS";
-        "value": "by convention, does not export React components";
-    };
-    cannotOnServer: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTONSERVER";
-        "value": "cannot be tinkered with on the server";
-    };
-    cannotOnClient: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTONCLIENT";
-        "value": "cannot be tinkered with on the client";
-    };
-    cannotOn: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTON";
-        "value": "cannot be tinkered with on";
-    };
-    asIfLinealThemselves: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ASIFLINEALTHEMSELVES";
-        "value": "as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves";
-    };
-    cannotServerAndClient: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTSERVERANDCLIENT";
-        "value": "cannot run on both the server and the client";
-    };
-    cannotClientAndServer: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTCLIENTANDSERVER";
-        "value": "cannot run on both the client and the server";
-    };
-    cannotOnServerAndClient: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTONSERVERANDCLIENT";
-        "value": "cannot be tinkered with on both the server and the client";
-    };
-    cannotOnClientAndServer: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTONCLIENTANDSERVER";
-        "value": "cannot be tinkered with on both the client and the server";
-    };
-    bothServerAndClient: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#BOTHSERVERANDCLIENT";
-        "value": "both the server and the client";
-    };
-    bothClientAndServer: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#BOTHCLIENTANDSERVER";
-        "value": "both the client and the server";
-    };
-    beingFromServer: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#BEINGFROMSERVER";
-        "value": "being from the server";
-    };
-    beingFromClient: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#BEINGFROMCLIENT";
-        "value": "being from the client";
-    };
-    beingAgnostic: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#BEINGAGNOSTIC";
-        "value": "being agnostic-environment logic";
-    };
-    canSupport: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANSUPPORT";
-        "value": "can safely support";
-    };
-    canBeNestedInside: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANBENESTEDINSIDE";
-        "value": "can be nested inside";
-    };
-    toClientBoundaries: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TOCLIENTBOUNDARIES";
-        "value": "to create client boundaries";
-    };
-    arentAllowed: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARENTALLOWED";
-        "value": "aren't allowed because";
-    };
-    noReactComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#NOREACTCOMPONENTS";
-        "value": "have no business working with React Components";
-    };
-    exportedUtilize: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#EXPORTEDUTILIZE";
-        "value": "The exported logic's name should be prefixed by `utilize-`, like `utilizeUtility`.";
-    };
-    exportedPascalCase: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#EXPORTEDPASCALCASE";
-        "value": "The exported component's name should be in PascalCase, like `ReactComponent`.";
-    };
-    areAllowed: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AREALLOWED";
-        "value": "are allowed because";
-    };
-    agnosticComponentsCanAnyLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSCANANYLOGICS";
-        "value": "Lineal Agnostic Components are OK to be composed with Prime Environment Logics of any environment agnostically, as long as the importing Prime Environment Logics Module, by convention, does not export React components.";
-    };
-    serverFunctionsNoComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSNOCOMPONENTS";
-        "value": "aren't allowed because Special Server Functions have no business working with React Components";
-    };
-    agnosticConditionsInvalid: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSINVALID";
-        "value": "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only and strictly on the Concrete Environments that are the server and the client.";
-    };
-    agnosticStrategiesInvalid: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESINVALID";
-        "value": "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
-    };
-    validForAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VALIDFORAGNOSTICSTRATEGIES";
-        "value": "are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly";
-    };
-    plugin: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PLUGIN";
-        "value": "plugin";
-    };
-    rule: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RULE";
-        "value": "rule";
-    };
-    mustHave: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#MUSTHAVE";
-        "value": "must have";
-    };
-    mustNotHave: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#MUSTNOTHAVE";
-        "value": "must not have";
-    };
-    incompatibleCombination: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#INCOMPATIBLECOMBINATION";
-        "value": "The commented directive could not pass validation due to an incompatible combination with its";
-    };
-    _theKindIs: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_THEKINDIS";
-        "value": "The kind of the current module is";
-    };
-    thatOfTheModuleOfThe: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#THATOFTHEMODULEOFTHE";
-        "value": "that of the module of the";
-    };
-    highlightedHere: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#HIGHLIGHTEDHERE";
-        "value": "highlighted here";
-    };
-    _inThisContext: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_INTHISCONTEXT";
-        "value": "In this context";
-    };
-    tsExtension: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSION";
-        "value": "TypeScript extension";
-    };
-    tsExtensionFailedMessageIdB: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONFAILEDMESSAGEIDB";
-        "value": "In this context,";
-    };
-    tsExtensionFailedMessageIdC1: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONFAILEDMESSAGEIDC1";
-        "value": "must not have React JSX extensions (like `.tsx`).";
-    };
-    tsExtensionFailedMessageIdC2: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONFAILEDMESSAGEIDC2";
-        "value": "must have React JSX extensions (such as `.tsx`).";
-    };
-    tsExtensionServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONSERVERLOGICS";
-        "value": "In this context, Prime Server Logics Modules must not have React JSX extensions (like `.tsx`).";
-    };
-    tsExtensionClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONCLIENTLOGICS";
-        "value": "In this context, Prime Client Logics Modules must not have React JSX extensions (like `.tsx`).";
-    };
-    tsExtensionAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICLOGICS";
-        "value": "In this context, Prime Agnostic Logics Modules must not have React JSX extensions (like `.tsx`).";
-    };
-    tsExtensionServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONSERVERCOMPONENTS";
-        "value": "In this context, Lineal Server Components Modules must have React JSX extensions (such as `.tsx`).";
-    };
-    tsExtensionClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONCLIENTCOMPONENTS";
-        "value": "In this context, Lineal Client Components Modules must have React JSX extensions (such as `.tsx`).";
-    };
-    tsExtensionAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICCOMPONENTS";
-        "value": "In this context, Lineal Agnostic Components Modules must have React JSX extensions (such as `.tsx`).";
-    };
-    tsExtensionServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONSERVERFUNCTIONS";
-        "value": "In this context, Special Server Functions Modules must not have React JSX extensions (like `.tsx`).";
-    };
-    tsExtensionClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONCLIENTCONTEXTS";
-        "value": "In this context, Special Client Contexts Modules must have React JSX extensions (such as `.tsx`).";
-    };
-    tsExtensionAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICCONDITIONS";
-        "value": "In this context, Special Agnostic Conditions Modules must have React JSX extensions (such as `.tsx`).";
-    };
-    tsExtensionAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICSTRATEGIES";
-        "value": "In this context, Special Agnostic Strategies Modules must have React JSX extensions (such as `.tsx`).";
-    };
-    reactDirective: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVE";
-        "value": "React directive";
-    };
-    reactDirectiveFailedMessageIdB: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDB";
-        "value": "In this context,";
-    };
-    reactDirectiveFailedMessageIdC1: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC1";
-        "value": "must have the `\"use server\"` React directive.";
-    };
-    reactDirectiveFailedMessageIdC2: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC2";
-        "value": "must have the `\"use client\"` React directive.";
-    };
-    reactDirectiveFailedMessageIdC3: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC3";
-        "value": "must have the `\"use agnostic\"` React directive.";
-    };
-    reactDirectiveFailedMessageIdC4: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC4";
-        "value": "must have no React directive.";
-    };
-    reactDirectiveServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVESERVERLOGICS";
-        "value": "In this context, Prime Server Logics Modules must have no React directive.";
-    };
-    reactDirectiveClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVECLIENTLOGICS";
-        "value": "In this context, Prime Client Logics Modules must have the `\"use client\"` React directive.";
-    };
-    reactDirectiveAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICLOGICS";
-        "value": "In this context, Prime Agnostic Logics Modules must have the `\"use agnostic\"` React directive.";
-    };
-    reactDirectiveServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVESERVERCOMPONENTS";
-        "value": "In this context, Lineal Server Components Modules must have no React directive.";
-    };
-    reactDirectiveClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVECLIENTCOMPONENTS";
-        "value": "In this context, Lineal Client Components Modules must have the `\"use client\"` React directive.";
-    };
-    reactDirectiveAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICCOMPONENTS";
-        "value": "In this context, Lineal Agnostic Components Modules must have the `\"use agnostic\"` React directive.";
-    };
-    reactDirectiveServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVESERVERFUNCTIONS";
-        "value": "In this context, Special Server Functions Modules must have the `\"use server\"` React directive.";
-    };
-    reactDirectiveClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVECLIENTCONTEXTS";
-        "value": "In this context, Special Client Contexts Modules must have the `\"use client\"` React directive.";
-    };
-    reactDirectiveAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICCONDITIONS";
-        "value": "In this context, Special Agnostic Conditions Modules must have no React directive.";
-    };
-    reactDirectiveAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICSTRATEGIES";
-        "value": "In this context, Special Agnostic Strategies Modules must have no React directive.";
-    };
-    blockedImportMessageIdB: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#BLOCKEDIMPORTMESSAGEIDB";
-        "value": "In this context,";
-    };
-    dissimilarExportMessageIdB: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDB";
-        "value": "In this context,";
-    };
-    dissimilarExportMessageIdC: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDC";
-        "value": "from the current module and";
-    };
-    dissimilarExportMessageIdD: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDD";
-        "value": "from the module of the re-export need to be same.";
-    };
-    dissimilarExportMessageIdE: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDE";
-        "value": "can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerLogicsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSCLIENTLOGICS";
-        "value": "In this context, `'use server logics'` from the current module and `'use client logics'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerLogicsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICLOGICS";
-        "value": "In this context, `'use server logics'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerLogicsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSSERVERCOMPONENTS";
-        "value": "In this context, `'use server logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerLogicsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSCLIENTCOMPONENTS";
-        "value": "In this context, `'use server logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerLogicsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICCOMPONENTS";
-        "value": "In this context, `'use server logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerLogicsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSSERVERFUNCTIONS";
-        "value": "In this context, `'use server logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerLogicsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSCLIENTCONTEXTS";
-        "value": "In this context, `'use server logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerLogicsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICCONDITIONS";
-        "value": "In this context, `'use server logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerLogicsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICSTRATEGIES";
-        "value": "In this context, `'use server logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientLogicsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSSERVERLOGICS";
-        "value": "In this context, `'use client logics'` from the current module and `'use server logics'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientLogicsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICLOGICS";
-        "value": "In this context, `'use client logics'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientLogicsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSSERVERCOMPONENTS";
-        "value": "In this context, `'use client logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientLogicsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSCLIENTCOMPONENTS";
-        "value": "In this context, `'use client logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientLogicsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICCOMPONENTS";
-        "value": "In this context, `'use client logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientLogicsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSSERVERFUNCTIONS";
-        "value": "In this context, `'use client logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientLogicsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSCLIENTCONTEXTS";
-        "value": "In this context, `'use client logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientLogicsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICCONDITIONS";
-        "value": "In this context, `'use client logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientLogicsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICSTRATEGIES";
-        "value": "In this context, `'use client logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticLogicsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSSERVERLOGICS";
-        "value": "In this context, `'use agnostic logics'` from the current module and `'use server logics'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticLogicsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSCLIENTLOGICS";
-        "value": "In this context, `'use agnostic logics'` from the current module and `'use client logics'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticLogicsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSSERVERCOMPONENTS";
-        "value": "In this context, `'use agnostic logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticLogicsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSCLIENTCOMPONENTS";
-        "value": "In this context, `'use agnostic logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticLogicsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSAGNOSTICCOMPONENTS";
-        "value": "In this context, `'use agnostic logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticLogicsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSSERVERFUNCTIONS";
-        "value": "In this context, `'use agnostic logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticLogicsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSCLIENTCONTEXTS";
-        "value": "In this context, `'use agnostic logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticLogicsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSAGNOSTICCONDITIONS";
-        "value": "In this context, `'use agnostic logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticLogicsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSAGNOSTICSTRATEGIES";
-        "value": "In this context, `'use agnostic logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerComponentsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSSERVERLOGICS";
-        "value": "In this context, `'use server components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerComponentsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSCLIENTLOGICS";
-        "value": "In this context, `'use server components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerComponentsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICLOGICS";
-        "value": "In this context, `'use server components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerComponentsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSCLIENTCOMPONENTS";
-        "value": "In this context, `'use server components'` from the current module and `'use client components'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerComponentsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICCOMPONENTS";
-        "value": "In this context, `'use server components'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerComponentsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSSERVERFUNCTIONS";
-        "value": "In this context, `'use server components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerComponentsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSCLIENTCONTEXTS";
-        "value": "In this context, `'use server components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerComponentsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICCONDITIONS";
-        "value": "In this context, `'use server components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerComponentsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICSTRATEGIES";
-        "value": "In this context, `'use server components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientComponentsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSSERVERLOGICS";
-        "value": "In this context, `'use client components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientComponentsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSCLIENTLOGICS";
-        "value": "In this context, `'use client components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientComponentsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICLOGICS";
-        "value": "In this context, `'use client components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientComponentsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSSERVERCOMPONENTS";
-        "value": "In this context, `'use client components'` from the current module and `'use server components'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientComponentsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICCOMPONENTS";
-        "value": "In this context, `'use client components'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientComponentsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSSERVERFUNCTIONS";
-        "value": "In this context, `'use client components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientComponentsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSCLIENTCONTEXTS";
-        "value": "In this context, `'use client components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientComponentsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICCONDITIONS";
-        "value": "In this context, `'use client components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientComponentsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICSTRATEGIES";
-        "value": "In this context, `'use client components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticComponentsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSSERVERLOGICS";
-        "value": "In this context, `'use agnostic components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticComponentsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSCLIENTLOGICS";
-        "value": "In this context, `'use agnostic components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticComponentsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSAGNOSTICLOGICS";
-        "value": "In this context, `'use agnostic components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticComponentsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSSERVERCOMPONENTS";
-        "value": "In this context, `'use agnostic components'` from the current module and `'use server components'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticComponentsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSCLIENTCOMPONENTS";
-        "value": "In this context, `'use agnostic components'` from the current module and `'use client components'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticComponentsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSSERVERFUNCTIONS";
-        "value": "In this context, `'use agnostic components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticComponentsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSCLIENTCONTEXTS";
-        "value": "In this context, `'use agnostic components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticComponentsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSAGNOSTICCONDITIONS";
-        "value": "In this context, `'use agnostic components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportAgnosticComponentsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSAGNOSTICSTRATEGIES";
-        "value": "In this context, `'use agnostic components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerFunctionsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSSERVERLOGICS";
-        "value": "In this context, `'use server functions'` from the current module and `'use server logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerFunctionsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSCLIENTLOGICS";
-        "value": "In this context, `'use server functions'` from the current module and `'use client logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerFunctionsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICLOGICS";
-        "value": "In this context, `'use server functions'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerFunctionsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSSERVERCOMPONENTS";
-        "value": "In this context, `'use server functions'` from the current module and `'use server components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerFunctionsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSCLIENTCOMPONENTS";
-        "value": "In this context, `'use server functions'` from the current module and `'use client components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerFunctionsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICCOMPONENTS";
-        "value": "In this context, `'use server functions'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerFunctionsClientContexts: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSCLIENTCONTEXTS";
-        "value": "In this context, `'use server functions'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerFunctionsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICCONDITIONS";
-        "value": "In this context, `'use server functions'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportServerFunctionsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICSTRATEGIES";
-        "value": "In this context, `'use server functions'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientContextsServerLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSSERVERLOGICS";
-        "value": "In this context, `'use client contexts'` from the current module and `'use server logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientContextsClientLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSCLIENTLOGICS";
-        "value": "In this context, `'use client contexts'` from the current module and `'use client logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientContextsAgnosticLogics: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICLOGICS";
-        "value": "In this context, `'use client contexts'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientContextsServerComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSSERVERCOMPONENTS";
-        "value": "In this context, `'use client contexts'` from the current module and `'use server components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientContextsClientComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSCLIENTCOMPONENTS";
-        "value": "In this context, `'use client contexts'` from the current module and `'use client components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientContextsAgnosticComponents: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICCOMPONENTS";
-        "value": "In this context, `'use client contexts'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientContextsServerFunctions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSSERVERFUNCTIONS";
-        "value": "In this context, `'use client contexts'` from the current module and `'use server functions'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientContextsAgnosticConditions: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICCONDITIONS";
-        "value": "In this context, `'use client contexts'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
-    };
-    dissimilarExportClientContextsAgnosticStrategies: {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICSTRATEGIES";
-        "value": "In this context, `'use client contexts'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    readonly useServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS";
+        readonly value: "use server logics";
+    };
+    readonly useClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTLOGICS";
+        readonly value: "use client logics";
+    };
+    readonly useAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICLOGICS";
+        readonly value: "use agnostic logics";
+    };
+    readonly useServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERCOMPONENTS";
+        readonly value: "use server components";
+    };
+    readonly useClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCOMPONENTS";
+        readonly value: "use client components";
+    };
+    readonly useAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCOMPONENTS";
+        readonly value: "use agnostic components";
+    };
+    readonly useServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERFUNCTIONS";
+        readonly value: "use server functions";
+    };
+    readonly useClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCONTEXTS";
+        readonly value: "use client contexts";
+    };
+    readonly useAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCONDITIONS";
+        readonly value: "use agnostic conditions";
+    };
+    readonly useAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICSTRATEGIES";
+        readonly value: "use agnostic strategies";
+    };
+    readonly useServer: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVER";
+        readonly value: "use server";
+    };
+    readonly useClient: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENT";
+        readonly value: "use client";
+    };
+    readonly useAgnostic: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTIC";
+        readonly value: "use agnostic";
+    };
+    readonly use: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USE";
+        readonly value: "use";
+    };
+    readonly server: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVER";
+        readonly value: "server";
+    };
+    readonly client: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENT";
+        readonly value: "client";
+    };
+    readonly agnostic: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTIC";
+        readonly value: "agnostic";
+    };
+    readonly logics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#LOGICS";
+        readonly value: "logics";
+    };
+    readonly components: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#COMPONENTS";
+        readonly value: "components";
+    };
+    readonly serverLogicsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSERVERLOGICS";
+        readonly value: "Prime Server Logics can compose with one another.";
+    };
+    readonly serverLogicsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSCLIENTLOGICS";
+        readonly value: "Prime Client Logics should never leak to the server.";
+    };
+    readonly serverLogicsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSAGNOSTICLOGICS";
+        readonly value: "Prime Agnostic Logics can run safely on the server just like they can on the client.";
+    };
+    readonly serverLogicsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSERVERCOMPONENTS";
+        readonly value: "Lineal Server Components are OK to be composed with Prime Server Logics as long as the importing Prime Server Logics Module, by convention, does not export React components.";
+    };
+    readonly serverLogicsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSCLIENTCOMPONENTS";
+        readonly value: "Lineal Client Components cannot be tinkered with on the server.";
+    };
+    readonly serverLogicsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSAGNOSTICCOMPONENTS";
+        readonly value: "Lineal Agnostic Components are OK to be composed with Prime Environment Logics of any environment agnostically, as long as the importing Prime Environment Logics Module, by convention, does not export React components.";
+    };
+    readonly serverLogicsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSERVERFUNCTIONS";
+        readonly value: "Special Server Functions, being able to import one another, can do so via Prime Server Logics, despite how superfluous this method may seem at first glance.";
+    };
+    readonly serverLogicsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSCLIENTCONTEXTS";
+        readonly value: "Special Client Contexts Components cannot be tinkered with on the server.";
+    };
+    readonly serverLogicsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSAGNOSTICCONDITIONS";
+        readonly value: "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the server just like they can on the client.";
+    };
+    readonly serverLogicsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSAGNOSTICSTRATEGIES";
+        readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+    readonly clientLogicsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSERVERLOGICS";
+        readonly value: "Prime Server Logics should never leak to the client.";
+    };
+    readonly clientLogicsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSCLIENTLOGICS";
+        readonly value: "Prime Client Logics can compose with one another.";
+    };
+    readonly clientLogicsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICLOGICS";
+        readonly value: "Prime Agnostic Logics can run safely on the client just like they can on the server.";
+    };
+    readonly clientLogicsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSERVERCOMPONENTS";
+        readonly value: "Lineal Server Components cannot be tinkered with on the client.";
+    };
+    readonly clientLogicsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSCLIENTCOMPONENTS";
+        readonly value: "Lineal Client Components are OK to be composed with Prime Client Logics as long as the importing Prime Client Logics Module, by convention, does not export React components.";
+    };
+    readonly clientLogicsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICCOMPONENTS";
+        readonly value: "Lineal Agnostic Components are OK to be composed with Prime Environment Logics of any environment agnostically, as long as the importing Prime Environment Logics Module, by convention, does not export React components.";
+    };
+    readonly clientLogicsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSERVERFUNCTIONS";
+        readonly value: "Special Server Functions can technically be assigned to Lineal Client Components being tinkered with within Prime Client Logics Modules.";
+    };
+    readonly clientLogicsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSCLIENTCONTEXTS";
+        readonly value: "Special Client Contexts Components are OK to be composed with Prime Client Logics as long as the importing Prime Client Logics Module, by convention, does not export React components.";
+    };
+    readonly clientLogicsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICCONDITIONS";
+        readonly value: "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the client just like they can on the server.";
+    };
+    readonly clientLogicsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSAGNOSTICSTRATEGIES";
+        readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+    readonly agnosticLogicsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSERVERLOGICS";
+        readonly value: "Prime Server Logics cannot run on both the server and the client.";
+    };
+    readonly agnosticLogicsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSCLIENTLOGICS";
+        readonly value: "Prime Client Logics cannot run on both the client and the server.";
+    };
+    readonly agnosticLogicsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICLOGICS";
+        readonly value: "Prime Agnostic Logics can compose with one another.";
+    };
+    readonly agnosticLogicsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSERVERCOMPONENTS";
+        readonly value: "Lineal Server Components cannot be tinkered with on both the server and the client.";
+    };
+    readonly agnosticLogicsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSCLIENTCOMPONENTS";
+        readonly value: "Lineal Client Components cannot be tinkered with on both the client and the server.";
+    };
+    readonly agnosticLogicsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICCOMPONENTS";
+        readonly value: "Lineal Agnostic Components are OK to be composed with Prime Environment Logics of any environment agnostically, as long as the importing Prime Environment Logics Module, by convention, does not export React components.";
+    };
+    readonly agnosticLogicsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSERVERFUNCTIONS";
+        readonly value: "Special Server Functions can be modified on the server and on the client, but their use cases on both environments are not one-to-one compatible, since they're being addressed as functions on the server and as references on the client.";
+    };
+    readonly agnosticLogicsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSCLIENTCONTEXTS";
+        readonly value: "Special Client Contexts Components cannot be tinkered with on both the client and the server.";
+    };
+    readonly agnosticLogicsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICCONDITIONS";
+        readonly value: "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only and strictly on the Concrete Environments that are the server and the client.";
+    };
+    readonly agnosticLogicsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSAGNOSTICSTRATEGIES";
+        readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+    readonly serverComponentsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSSERVERLOGICS";
+        readonly value: "Prime Server Logics, being from the server, can safely support Lineal Server Components.";
+    };
+    readonly serverComponentsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSCLIENTLOGICS";
+        readonly value: "Prime Client Logics should never leak to the server.";
+    };
+    readonly serverComponentsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSAGNOSTICLOGICS";
+        readonly value: "Prime Agnostic Logics can run safely on the server just like they can on the client.";
+    };
+    readonly serverComponentsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSSERVERCOMPONENTS";
+        readonly value: "Lineal Server Components can compose with one another.";
+    };
+    readonly serverComponentsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSCLIENTCOMPONENTS";
+        readonly value: "Lineal Client Components can be nested inside Lineal Server Components to create client boundaries.";
+    };
+    readonly serverComponentsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSAGNOSTICCOMPONENTS";
+        readonly value: "Lineal Agnostic Components can run safely on the server just like they can on the client.";
+    };
+    readonly serverComponentsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSSERVERFUNCTIONS";
+        readonly value: "Special Server Functions can be passed to imported Lineal Client Components and imported Special Client Contexts Components within Lineal Server Components Modules, even though Lineal Server Components Modules and Lineal Server Components can make their own Special Server Functions through inline `'use server'` directives.";
+    };
+    readonly serverComponentsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSCLIENTCONTEXTS";
+        readonly value: "Special Client Contexts Components can be nested inside Lineal Server Components to pass through child Lineal Server Components and to wrap some of the tree with client state accessible through child Lineal Client Components and child Special Client Contexts Components.";
+    };
+    readonly serverComponentsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSAGNOSTICCONDITIONS";
+        readonly value: "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the server just like they can on the client.";
+    };
+    readonly serverComponentsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSAGNOSTICSTRATEGIES";
+        readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+    readonly clientComponentsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSSERVERLOGICS";
+        readonly value: "Prime Server Logics should never leak to the client.";
+    };
+    readonly clientComponentsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSCLIENTLOGICS";
+        readonly value: "Prime Client Logics, being from the client, can safely support Lineal Client Components.";
+    };
+    readonly clientComponentsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSAGNOSTICLOGICS";
+        readonly value: "Prime Agnostic Logics can run safely on the client just like they can on the server.";
+    };
+    readonly clientComponentsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSSERVERCOMPONENTS";
+        readonly value: "Lineal Server Components cannot be the children of Lineal Client Components.";
+    };
+    readonly clientComponentsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSCLIENTCOMPONENTS";
+        readonly value: "Lineal Client Components can compose with one another.";
+    };
+    readonly clientComponentsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSAGNOSTICCOMPONENTS";
+        readonly value: "Lineal Agnostic Components can run safely on the client just like they can on the server.";
+    };
+    readonly clientComponentsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSSERVERFUNCTIONS";
+        readonly value: "Special Server Functions can be specifically triggered by Lineal Client Components.";
+    };
+    readonly clientComponentsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSCLIENTCONTEXTS";
+        readonly value: "Special Client Contexts Components can effectively become Lineal and render their children only on the client by being the children of Lineal Client Components.";
+    };
+    readonly clientComponentsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSAGNOSTICCONDITIONS";
+        readonly value: "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the client just like they can on the server.";
+    };
+    readonly clientComponentsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSAGNOSTICSTRATEGIES";
+        readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+    readonly agnosticComponentsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSSERVERLOGICS";
+        readonly value: "Prime Server Logics cannot run on both the server and the client.";
+    };
+    readonly agnosticComponentsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSCLIENTLOGICS";
+        readonly value: "Prime Client Logics cannot run on both the client and the server.";
+    };
+    readonly agnosticComponentsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSAGNOSTICLOGICS";
+        readonly value: "Prime Agnostic Logics, being agnostic-environment logic, can safely support Lineal Agnostic Components.";
+    };
+    readonly agnosticComponentsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSSERVERCOMPONENTS";
+        readonly value: "Lineal Server Components, unlike Lineal Client Components, cannot make silos of their own on the opposing environment (the client in this case), and therefore cannot be executed agnostically from both the server and the client.";
+    };
+    readonly agnosticComponentsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSCLIENTCOMPONENTS";
+        readonly value: "Lineal Client Components can be nested inside Lineal Agnostic Components to create client boundaries.";
+    };
+    readonly agnosticComponentsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSAGNOSTICCOMPONENTS";
+        readonly value: "Lineal Agnostic Components can compose with one another.";
+    };
+    readonly agnosticComponentsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSSERVERFUNCTIONS";
+        readonly value: "Special Server Functions can be passed to Lineal Client Components and to Special Client Contexts Components as props when such components are also legally imported in Lineal Agnostic Components Modules.";
+    };
+    readonly agnosticComponentsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSCLIENTCONTEXTS";
+        readonly value: "Special Client Contexts Components can be nested inside Lineal Agnostic Components to pass through child Lineal Server Components when still on the Server Tree, and to wrap some of the tree with client state accessible through child Lineal Client Components and child Special Client Contexts Components.";
+    };
+    readonly agnosticComponentsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSAGNOSTICCONDITIONS";
+        readonly value: "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only and strictly on the Concrete Environments that are the server and the client.";
+    };
+    readonly agnosticComponentsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSAGNOSTICSTRATEGIES";
+        readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+    readonly serverFunctionsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSSERVERLOGICS";
+        readonly value: "Prime Server Logics, being from the server, can safely support Special Server Functions.";
+    };
+    readonly serverFunctionsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSCLIENTLOGICS";
+        readonly value: "Prime Client Logics should never leak to the server.";
+    };
+    readonly serverFunctionsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSAGNOSTICLOGICS";
+        readonly value: "Prime Agnostic Logics can run safely on the server just like they can on the client.";
+    };
+    readonly serverFunctionsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSSERVERCOMPONENTS";
+        readonly value: "Lineal Server Components aren't allowed because Special Server Functions have no business working with React Components.";
+    };
+    readonly serverFunctionsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSCLIENTCOMPONENTS";
+        readonly value: "Lineal Client Components aren't allowed because Special Server Functions have no business working with React Components.";
+    };
+    readonly serverFunctionsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSAGNOSTICCOMPONENTS";
+        readonly value: "Lineal Agnostic Components aren't allowed because Special Server Functions have no business working with React Components.";
+    };
+    readonly serverFunctionsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSSERVERFUNCTIONS";
+        readonly value: "Special Server Functions can compose with one another.";
+    };
+    readonly serverFunctionsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSCLIENTCONTEXTS";
+        readonly value: "Special Client Contexts Components aren't allowed because Special Server Functions have no business working with React Components.";
+    };
+    readonly serverFunctionsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSAGNOSTICCONDITIONS";
+        readonly value: "Special Agnostic Conditions Components and/or Logics aren't allowed because Special Server Functions have no business working with React Components.";
+    };
+    readonly serverFunctionsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSAGNOSTICSTRATEGIES";
+        readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+    readonly clientContextsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSSERVERLOGICS";
+        readonly value: "Prime Server Logics should never leak to the client.";
+    };
+    readonly clientContextsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSCLIENTLOGICS";
+        readonly value: "Prime Client Logics, being from the client, can safely support Special Client Contexts Components.";
+    };
+    readonly clientContextsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSAGNOSTICLOGICS";
+        readonly value: "Prime Agnostic Logics can run safely on the client just like they can on the server.";
+    };
+    readonly clientContextsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSSERVERCOMPONENTS";
+        readonly value: "Lineal Server Components may only pass through Special Client Contexts Components via the `children` prop within Lineal Server Components Modules.";
+    };
+    readonly clientContextsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSCLIENTCOMPONENTS";
+        readonly value: "Lineal Client Components can create client boundaries within Special Client Contexts Components.";
+    };
+    readonly clientContextsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSAGNOSTICCOMPONENTS";
+        readonly value: "Lineal Agnostic Components can run safely on the client just like they can on the server.";
+    };
+    readonly clientContextsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSSERVERFUNCTIONS";
+        readonly value: "Special Server Functions can be specifically triggered by Special Client Contexts Components.";
+    };
+    readonly clientContextsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSCLIENTCONTEXTS";
+        readonly value: "Special Client Contexts Components can compose with one another.";
+    };
+    readonly clientContextsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSAGNOSTICCONDITIONS";
+        readonly value: "Special Agnostic Conditions Components and/or Logics, as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves, can run safely on the client just like they can on the server.";
+    };
+    readonly clientContextsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSAGNOSTICSTRATEGIES";
+        readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+    readonly agnosticConditionsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSSERVERLOGICS";
+        readonly value: "Prime Server Logics are to be paired as server-side logics with client-side logics to form Special Agnostic Conditions Logics. The server-side logic is always the first assigned. The exported logic's name should be prefixed by `utilize-`, like `utilizeUtility`.";
+    };
+    readonly agnosticConditionsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSCLIENTLOGICS";
+        readonly value: "Prime Client Logics are to be paired as client-side logics with server-side logics to form Special Agnostic Conditions Logics. The client-side logic is always the last assigned. The exported logic's name should be prefixed by `utilize-`, like `utilizeUtility`.";
+    };
+    readonly agnosticConditionsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSAGNOSTICLOGICS";
+        readonly value: "Prime Agnostic Logics can take the place of server-side logics and/or client-side logics to form Special Agnostic Conditions Logics. The exported logic's name should be prefixed by `utilize-`, like `utilizeUtility`.";
+    };
+    readonly agnosticConditionsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSSERVERCOMPONENTS";
+        readonly value: "Lineal Server Components are to be paired as server-side components with client-side components to form Special Agnostic Conditions Components. The server-side component is always the first assigned. The exported component's name should be in PascalCase, like `ReactComponent`.";
+    };
+    readonly agnosticConditionsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSCLIENTCOMPONENTS";
+        readonly value: "Lineal Client Components are to be paired as client-side components with server-side components to form Special Agnostic Conditions Components. The client-side component is always the last assigned. The exported component's name should be in PascalCase, like `ReactComponent`.";
+    };
+    readonly agnosticConditionsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSAGNOSTICCOMPONENTS";
+        readonly value: "Lineal Agnostic Components can take the place of server-side components and/or client-side components to form Special Agnostic Conditions Components. The exported component's name should be in PascalCase, like `ReactComponent`.";
+    };
+    readonly agnosticConditionsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSSERVERFUNCTIONS";
+        readonly value: "Special Server Functions do not have one-to-one behavioral equivalents for the client that would satisfy Special Agnostic Conditions Modules.";
+    };
+    readonly agnosticConditionsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSCLIENTCONTEXTS";
+        readonly value: "Special Client Contexts Components can be used as client-side arguments for Special Agnostic Conditions Components notably as counterparts to similar pass-through components selected as server-side arguments.";
+    };
+    readonly agnosticConditionsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSAGNOSTICCONDITIONS";
+        readonly value: "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only and strictly on the Concrete Environments that are the server and the client.";
+    };
+    readonly agnosticConditionsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSAGNOSTICSTRATEGIES";
+        readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+    readonly agnosticStrategiesServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESSERVERLOGICS";
+        readonly value: "Prime Server Logics Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
+    };
+    readonly agnosticStrategiesClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESCLIENTLOGICS";
+        readonly value: "Prime Client Logics Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
+    };
+    readonly agnosticStrategiesAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESAGNOSTICLOGICS";
+        readonly value: "Prime Agnostic Logics Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
+    };
+    readonly agnosticStrategiesServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESSERVERCOMPONENTS";
+        readonly value: "Lineal Server Components Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
+    };
+    readonly agnosticStrategiesClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESCLIENTCOMPONENTS";
+        readonly value: "Lineal Client Components Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
+    };
+    readonly agnosticStrategiesAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESAGNOSTICCOMPONENTS";
+        readonly value: "Lineal Agnostic Components Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
+    };
+    readonly agnosticStrategiesServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESSERVERFUNCTIONS";
+        readonly value: "Special Server Functions Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
+    };
+    readonly agnosticStrategiesClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESCLIENTCONTEXTS";
+        readonly value: "Special Client Contexts Modules are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly.";
+    };
+    readonly agnosticStrategiesAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESAGNOSTICCONDITIONS";
+        readonly value: "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only and strictly on the Concrete Environments that are the server and the client.";
+    };
+    readonly agnosticStrategiesAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESAGNOSTICSTRATEGIES";
+        readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+    readonly serverLogicsShortName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSHORTNAME";
+        readonly value: "Server Logics";
+    };
+    readonly serverLogicsLongName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSLONGNAME";
+        readonly value: "Prime Server Logics";
+    };
+    readonly serverLogicsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSMODULE";
+        readonly value: "Prime Server Logics Module";
+    };
+    readonly clientLogicsShortName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSHORTNAME";
+        readonly value: "Client Logics";
+    };
+    readonly clientLogicsLongName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSLONGNAME";
+        readonly value: "Prime Client Logics";
+    };
+    readonly clientLogicsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSMODULE";
+        readonly value: "Prime Client Logics Module";
+    };
+    readonly agnosticLogicsShortName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSHORTNAME";
+        readonly value: "Agnostic Logics";
+    };
+    readonly agnosticLogicsLongName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSLONGNAME";
+        readonly value: "Prime Agnostic Logics";
+    };
+    readonly agnosticLogicsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSMODULE";
+        readonly value: "Prime Agnostic Logics Module";
+    };
+    readonly serverComponentsShortName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSSHORTNAME";
+        readonly value: "Server Components";
+    };
+    readonly serverComponentsLongName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSLONGNAME";
+        readonly value: "Lineal Server Components";
+    };
+    readonly serverComponentsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSMODULE";
+        readonly value: "Lineal Server Components Module";
+    };
+    readonly clientComponentsShortName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSSHORTNAME";
+        readonly value: "Client Components";
+    };
+    readonly clientComponentsLongName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSLONGNAME";
+        readonly value: "Lineal Client Components";
+    };
+    readonly clientComponentsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSMODULE";
+        readonly value: "Lineal Client Components Module";
+    };
+    readonly agnosticComponentsShortName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSSHORTNAME";
+        readonly value: "Agnostic Components";
+    };
+    readonly agnosticComponentsLongName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSLONGNAME";
+        readonly value: "Lineal Agnostic Components";
+    };
+    readonly agnosticComponentsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSMODULE";
+        readonly value: "Lineal Agnostic Components Module";
+    };
+    readonly serverFunctionsShortName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSSHORTNAME";
+        readonly value: "Server Functions";
+    };
+    readonly serverFunctionsLongName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSLONGNAME";
+        readonly value: "Special Server Functions";
+    };
+    readonly serverFunctionsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSMODULE";
+        readonly value: "Special Server Functions Module";
+    };
+    readonly clientContextsShortName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSSHORTNAME";
+        readonly value: "Client Contexts";
+    };
+    readonly clientContextsLongName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSLONGNAME";
+        readonly value: "Special Client Contexts";
+    };
+    readonly clientContextsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSMODULE";
+        readonly value: "Special Client Contexts Module";
+    };
+    readonly agnosticConditionsShortName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSSHORTNAME";
+        readonly value: "Agnostic Conditions";
+    };
+    readonly agnosticConditionsLongName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSLONGNAME";
+        readonly value: "Special Agnostic Conditions";
+    };
+    readonly agnosticConditionsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSMODULE";
+        readonly value: "Special Agnostic Conditions Module";
+    };
+    readonly agnosticStrategiesShortName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESSHORTNAME";
+        readonly value: "Agnostic Strategies";
+    };
+    readonly agnosticStrategiesLongName: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESLONGNAME";
+        readonly value: "Special Agnostic Strategies";
+    };
+    readonly agnosticStrategiesModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESMODULE";
+        readonly value: "Special Agnostic Strategies Module";
+    };
+    readonly _Prime: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_PRIME";
+        readonly value: "Prime";
+    };
+    readonly _Lineal: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_LINEAL";
+        readonly value: "Lineal";
+    };
+    readonly _Special: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_SPECIAL";
+        readonly value: "Special";
+    };
+    readonly _Module: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_MODULE";
+        readonly value: "Module";
+    };
+    readonly _Server: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_SERVER";
+        readonly value: "Server";
+    };
+    readonly _Client: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_CLIENT";
+        readonly value: "Client";
+    };
+    readonly _Agnostic: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_AGNOSTIC";
+        readonly value: "Agnostic";
+    };
+    readonly _PrimeEnvironmentLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_PRIMEENVIRONMENTLOGICS";
+        readonly value: "Prime Environment Logics";
+    };
+    readonly _PrimeEnvironmentLogicsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_PRIMEENVIRONMENTLOGICSMODULE";
+        readonly value: "Prime Environment Logics Module";
+    };
+    readonly _LinealEnvironmentComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_LINEALENVIRONMENTCOMPONENTS";
+        readonly value: "Lineal Environment Components";
+    };
+    readonly _LinealEnvironmentComponentsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_LINEALENVIRONMENTCOMPONENTSMODULE";
+        readonly value: "Lineal Environment Components Module";
+    };
+    readonly _SpecialEnvironmentDynamics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_SPECIALENVIRONMENTDYNAMICS";
+        readonly value: "Special Environment Dynamics";
+    };
+    readonly _SpecialEnvironmentDynamicsModule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_SPECIALENVIRONMENTDYNAMICSMODULE";
+        readonly value: "Special Environment Dynamics Module";
+    };
+    readonly _Environment: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_ENVIRONMENT";
+        readonly value: "Environment";
+    };
+    readonly _Concrete: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_CONCRETE";
+        readonly value: "Concrete";
+    };
+    readonly _Abstract: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_ABSTRACT";
+        readonly value: "Abstract";
+    };
+    readonly _Logics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_LOGICS";
+        readonly value: "Logics";
+    };
+    readonly _Components: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_COMPONENTS";
+        readonly value: "Components";
+    };
+    readonly _Dynamics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_DYNAMICS";
+        readonly value: "Dynamics";
+    };
+    readonly canComposeOneAnother: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CANCOMPOSEONEANOTHER";
+        readonly value: "can compose with one another";
+    };
+    readonly shouldNeverServer: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SHOULDNEVERSERVER";
+        readonly value: "should never leak to the server";
+    };
+    readonly shouldNeverClient: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SHOULDNEVERCLIENT";
+        readonly value: "should never leak to the client";
+    };
+    readonly shouldNever: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SHOULDNEVER";
+        readonly value: "should never leak to the";
+    };
+    readonly runServerLikeClient: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNSERVERLIKECLIENT";
+        readonly value: "can run safely on the server just like they can on the client";
+    };
+    readonly runClientLikeServer: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNCLIENTLIKESERVER";
+        readonly value: "can run safely on the client just like they can on the server";
+    };
+    readonly areOKWith: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AREOKWITH";
+        readonly value: "are OK to be composed with";
+    };
+    readonly asLongAsThe: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ASLONGASTHE";
+        readonly value: "as long as the importing";
+    };
+    readonly notExportComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#NOTEXPORTCOMPONENTS";
+        readonly value: "by convention, does not export React components";
+    };
+    readonly cannotOnServer: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTONSERVER";
+        readonly value: "cannot be tinkered with on the server";
+    };
+    readonly cannotOnClient: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTONCLIENT";
+        readonly value: "cannot be tinkered with on the client";
+    };
+    readonly cannotOn: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTON";
+        readonly value: "cannot be tinkered with on";
+    };
+    readonly asIfLinealThemselves: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ASIFLINEALTHEMSELVES";
+        readonly value: "as if they were Lineal Agnostic Components and/or Prime Agnostic Logics themselves";
+    };
+    readonly cannotServerAndClient: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTSERVERANDCLIENT";
+        readonly value: "cannot run on both the server and the client";
+    };
+    readonly cannotClientAndServer: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTCLIENTANDSERVER";
+        readonly value: "cannot run on both the client and the server";
+    };
+    readonly cannotOnServerAndClient: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTONSERVERANDCLIENT";
+        readonly value: "cannot be tinkered with on both the server and the client";
+    };
+    readonly cannotOnClientAndServer: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CANNOTONCLIENTANDSERVER";
+        readonly value: "cannot be tinkered with on both the client and the server";
+    };
+    readonly bothServerAndClient: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#BOTHSERVERANDCLIENT";
+        readonly value: "both the server and the client";
+    };
+    readonly bothClientAndServer: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#BOTHCLIENTANDSERVER";
+        readonly value: "both the client and the server";
+    };
+    readonly beingFromServer: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#BEINGFROMSERVER";
+        readonly value: "being from the server";
+    };
+    readonly beingFromClient: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#BEINGFROMCLIENT";
+        readonly value: "being from the client";
+    };
+    readonly beingAgnostic: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#BEINGAGNOSTIC";
+        readonly value: "being agnostic-environment logic";
+    };
+    readonly canSupport: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CANSUPPORT";
+        readonly value: "can safely support";
+    };
+    readonly canBeNestedInside: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CANBENESTEDINSIDE";
+        readonly value: "can be nested inside";
+    };
+    readonly toClientBoundaries: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TOCLIENTBOUNDARIES";
+        readonly value: "to create client boundaries";
+    };
+    readonly arentAllowed: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARENTALLOWED";
+        readonly value: "aren't allowed because";
+    };
+    readonly noReactComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#NOREACTCOMPONENTS";
+        readonly value: "have no business working with React Components";
+    };
+    readonly exportedUtilize: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#EXPORTEDUTILIZE";
+        readonly value: "The exported logic's name should be prefixed by `utilize-`, like `utilizeUtility`.";
+    };
+    readonly exportedPascalCase: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#EXPORTEDPASCALCASE";
+        readonly value: "The exported component's name should be in PascalCase, like `ReactComponent`.";
+    };
+    readonly areAllowed: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AREALLOWED";
+        readonly value: "are allowed because";
+    };
+    readonly agnosticComponentsCanAnyLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSCANANYLOGICS";
+        readonly value: "Lineal Agnostic Components are OK to be composed with Prime Environment Logics of any environment agnostically, as long as the importing Prime Environment Logics Module, by convention, does not export React components.";
+    };
+    readonly serverFunctionsNoComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSNOCOMPONENTS";
+        readonly value: "aren't allowed because Special Server Functions have no business working with React Components";
+    };
+    readonly agnosticConditionsInvalid: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSINVALID";
+        readonly value: "Special Agnostic Conditions Modules cannot be imported on the Abstract Agnostic Environment, only and strictly on the Concrete Environments that are the server and the client.";
+    };
+    readonly agnosticStrategiesInvalid: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESINVALID";
+        readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+    readonly validForAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VALIDFORAGNOSTICSTRATEGIES";
+        readonly value: "are allowed because Special Agnostic Strategies Modules can import all commented modules except Special Agnostic Conditions Modules, which cannot be imported on the Abstract Agnostic Environment, and Special Agnostic Strategies Modules themselves, since as file generators they must not be imported directly";
+    };
+    readonly plugin: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PLUGIN";
+        readonly value: "plugin";
+    };
+    readonly rule: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RULE";
+        readonly value: "rule";
+    };
+    readonly mustHave: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#MUSTHAVE";
+        readonly value: "must have";
+    };
+    readonly mustNotHave: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#MUSTNOTHAVE";
+        readonly value: "must not have";
+    };
+    readonly incompatibleCombination: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#INCOMPATIBLECOMBINATION";
+        readonly value: "The commented directive could not pass validation due to an incompatible combination with its";
+    };
+    readonly _theKindIs: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_THEKINDIS";
+        readonly value: "The kind of the current module is";
+    };
+    readonly thatOfTheModuleOfThe: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#THATOFTHEMODULEOFTHE";
+        readonly value: "that of the module of the";
+    };
+    readonly highlightedHere: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#HIGHLIGHTEDHERE";
+        readonly value: "highlighted here";
+    };
+    readonly _inThisContext: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_INTHISCONTEXT";
+        readonly value: "In this context";
+    };
+    readonly tsExtension: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSION";
+        readonly value: "TypeScript extension";
+    };
+    readonly tsExtensionFailedMessageIdB: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONFAILEDMESSAGEIDB";
+        readonly value: "In this context,";
+    };
+    readonly tsExtensionFailedMessageIdC1: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONFAILEDMESSAGEIDC1";
+        readonly value: "must not have React JSX extensions (like `.tsx`).";
+    };
+    readonly tsExtensionFailedMessageIdC2: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONFAILEDMESSAGEIDC2";
+        readonly value: "must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly tsExtensionServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONSERVERLOGICS";
+        readonly value: "In this context, Prime Server Logics Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    readonly tsExtensionClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONCLIENTLOGICS";
+        readonly value: "In this context, Prime Client Logics Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    readonly tsExtensionAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICLOGICS";
+        readonly value: "In this context, Prime Agnostic Logics Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    readonly tsExtensionServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONSERVERCOMPONENTS";
+        readonly value: "In this context, Lineal Server Components Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly tsExtensionClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONCLIENTCOMPONENTS";
+        readonly value: "In this context, Lineal Client Components Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly tsExtensionAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICCOMPONENTS";
+        readonly value: "In this context, Lineal Agnostic Components Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly tsExtensionServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONSERVERFUNCTIONS";
+        readonly value: "In this context, Special Server Functions Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    readonly tsExtensionClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONCLIENTCONTEXTS";
+        readonly value: "In this context, Special Client Contexts Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly tsExtensionAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICCONDITIONS";
+        readonly value: "In this context, Special Agnostic Conditions Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly tsExtensionAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#TSEXTENSIONAGNOSTICSTRATEGIES";
+        readonly value: "In this context, Special Agnostic Strategies Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly reactDirective: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVE";
+        readonly value: "React directive";
+    };
+    readonly reactDirectiveFailedMessageIdB: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDB";
+        readonly value: "In this context,";
+    };
+    readonly reactDirectiveFailedMessageIdC1: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC1";
+        readonly value: "must have the `\"use server\"` React directive.";
+    };
+    readonly reactDirectiveFailedMessageIdC2: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC2";
+        readonly value: "must have the `\"use client\"` React directive.";
+    };
+    readonly reactDirectiveFailedMessageIdC3: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC3";
+        readonly value: "must have the `\"use agnostic\"` React directive.";
+    };
+    readonly reactDirectiveFailedMessageIdC4: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEFAILEDMESSAGEIDC4";
+        readonly value: "must have no React directive.";
+    };
+    readonly reactDirectiveServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVESERVERLOGICS";
+        readonly value: "In this context, Prime Server Logics Modules must have no React directive.";
+    };
+    readonly reactDirectiveClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVECLIENTLOGICS";
+        readonly value: "In this context, Prime Client Logics Modules must have the `\"use client\"` React directive.";
+    };
+    readonly reactDirectiveAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICLOGICS";
+        readonly value: "In this context, Prime Agnostic Logics Modules must have the `\"use agnostic\"` React directive.";
+    };
+    readonly reactDirectiveServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVESERVERCOMPONENTS";
+        readonly value: "In this context, Lineal Server Components Modules must have no React directive.";
+    };
+    readonly reactDirectiveClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVECLIENTCOMPONENTS";
+        readonly value: "In this context, Lineal Client Components Modules must have the `\"use client\"` React directive.";
+    };
+    readonly reactDirectiveAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICCOMPONENTS";
+        readonly value: "In this context, Lineal Agnostic Components Modules must have the `\"use agnostic\"` React directive.";
+    };
+    readonly reactDirectiveServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVESERVERFUNCTIONS";
+        readonly value: "In this context, Special Server Functions Modules must have the `\"use server\"` React directive.";
+    };
+    readonly reactDirectiveClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVECLIENTCONTEXTS";
+        readonly value: "In this context, Special Client Contexts Modules must have the `\"use client\"` React directive.";
+    };
+    readonly reactDirectiveAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICCONDITIONS";
+        readonly value: "In this context, Special Agnostic Conditions Modules must have no React directive.";
+    };
+    readonly reactDirectiveAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#REACTDIRECTIVEAGNOSTICSTRATEGIES";
+        readonly value: "In this context, Special Agnostic Strategies Modules must have no React directive.";
+    };
+    readonly blockedImportMessageIdB: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#BLOCKEDIMPORTMESSAGEIDB";
+        readonly value: "In this context,";
+    };
+    readonly dissimilarExportMessageIdB: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDB";
+        readonly value: "In this context,";
+    };
+    readonly dissimilarExportMessageIdC: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDC";
+        readonly value: "from the current module and";
+    };
+    readonly dissimilarExportMessageIdD: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDD";
+        readonly value: "from the module of the re-export need to be same.";
+    };
+    readonly dissimilarExportMessageIdE: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDE";
+        readonly value: "can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExport: {
+        readonly serverLogicsClientLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERLOGICSCLIENTLOGICS";
+            readonly value: "use server logics§use client logics§Prime Server Logics Module";
+        };
+        readonly serverLogicsAgnosticLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERLOGICSAGNOSTICLOGICS";
+            readonly value: "use server logics§use agnostic logics§Prime Server Logics Module";
+        };
+        readonly serverLogicsServerComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERLOGICSSERVERCOMPONENTS";
+            readonly value: "use server logics§use server components§Prime Server Logics Module";
+        };
+        readonly serverLogicsClientComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERLOGICSCLIENTCOMPONENTS";
+            readonly value: "use server logics§use client components§Prime Server Logics Module";
+        };
+        readonly serverLogicsAgnosticComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERLOGICSAGNOSTICCOMPONENTS";
+            readonly value: "use server logics§use agnostic components§Prime Server Logics Module";
+        };
+        readonly serverLogicsServerFunctions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERLOGICSSERVERFUNCTIONS";
+            readonly value: "use server logics§use server functions§Prime Server Logics Module";
+        };
+        readonly serverLogicsClientContexts: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERLOGICSCLIENTCONTEXTS";
+            readonly value: "use server logics§use client contexts§Prime Server Logics Module";
+        };
+        readonly serverLogicsAgnosticConditions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERLOGICSAGNOSTICCONDITIONS";
+            readonly value: "use server logics§use agnostic conditions§Prime Server Logics Module";
+        };
+        readonly serverLogicsAgnosticStrategies: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERLOGICSAGNOSTICSTRATEGIES";
+            readonly value: "use server logics§use agnostic strategies§Prime Server Logics Module";
+        };
+        readonly clientLogicsServerLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTLOGICSSERVERLOGICS";
+            readonly value: "use client logics§use server logics§Prime Client Logics Module";
+        };
+        readonly clientLogicsAgnosticLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTLOGICSAGNOSTICLOGICS";
+            readonly value: "use client logics§use agnostic logics§Prime Client Logics Module";
+        };
+        readonly clientLogicsServerComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTLOGICSSERVERCOMPONENTS";
+            readonly value: "use client logics§use server components§Prime Client Logics Module";
+        };
+        readonly clientLogicsClientComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTLOGICSCLIENTCOMPONENTS";
+            readonly value: "use client logics§use client components§Prime Client Logics Module";
+        };
+        readonly clientLogicsAgnosticComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTLOGICSAGNOSTICCOMPONENTS";
+            readonly value: "use client logics§use agnostic components§Prime Client Logics Module";
+        };
+        readonly clientLogicsServerFunctions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTLOGICSSERVERFUNCTIONS";
+            readonly value: "use client logics§use server functions§Prime Client Logics Module";
+        };
+        readonly clientLogicsClientContexts: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTLOGICSCLIENTCONTEXTS";
+            readonly value: "use client logics§use client contexts§Prime Client Logics Module";
+        };
+        readonly clientLogicsAgnosticConditions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTLOGICSAGNOSTICCONDITIONS";
+            readonly value: "use client logics§use agnostic conditions§Prime Client Logics Module";
+        };
+        readonly clientLogicsAgnosticStrategies: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTLOGICSAGNOSTICSTRATEGIES";
+            readonly value: "use client logics§use agnostic strategies§Prime Client Logics Module";
+        };
+        readonly agnosticLogicsServerLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICLOGICSSERVERLOGICS";
+            readonly value: "use agnostic logics§use server logics§Prime Agnostic Logics Module";
+        };
+        readonly agnosticLogicsClientLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICLOGICSCLIENTLOGICS";
+            readonly value: "use agnostic logics§use client logics§Prime Agnostic Logics Module";
+        };
+        readonly agnosticLogicsServerComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICLOGICSSERVERCOMPONENTS";
+            readonly value: "use agnostic logics§use server components§Prime Agnostic Logics Module";
+        };
+        readonly agnosticLogicsClientComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICLOGICSCLIENTCOMPONENTS";
+            readonly value: "use agnostic logics§use client components§Prime Agnostic Logics Module";
+        };
+        readonly agnosticLogicsAgnosticComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICLOGICSAGNOSTICCOMPONENTS";
+            readonly value: "use agnostic logics§use agnostic components§Prime Agnostic Logics Module";
+        };
+        readonly agnosticLogicsServerFunctions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICLOGICSSERVERFUNCTIONS";
+            readonly value: "use agnostic logics§use server functions§Prime Agnostic Logics Module";
+        };
+        readonly agnosticLogicsClientContexts: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICLOGICSCLIENTCONTEXTS";
+            readonly value: "use agnostic logics§use client contexts§Prime Agnostic Logics Module";
+        };
+        readonly agnosticLogicsAgnosticConditions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICLOGICSAGNOSTICCONDITIONS";
+            readonly value: "use agnostic logics§use agnostic conditions§Prime Agnostic Logics Module";
+        };
+        readonly agnosticLogicsAgnosticStrategies: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICLOGICSAGNOSTICSTRATEGIES";
+            readonly value: "use agnostic logics§use agnostic strategies§Prime Agnostic Logics Module";
+        };
+        readonly serverComponentsServerLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERCOMPONENTSSERVERLOGICS";
+            readonly value: "use server components§use server logics§Lineal Server Components Module";
+        };
+        readonly serverComponentsClientLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERCOMPONENTSCLIENTLOGICS";
+            readonly value: "use server components§use client logics§Lineal Server Components Module";
+        };
+        readonly serverComponentsAgnosticLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERCOMPONENTSAGNOSTICLOGICS";
+            readonly value: "use server components§use agnostic logics§Lineal Server Components Module";
+        };
+        readonly serverComponentsClientComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERCOMPONENTSCLIENTCOMPONENTS";
+            readonly value: "use server components§use client components§Lineal Server Components Module";
+        };
+        readonly serverComponentsAgnosticComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERCOMPONENTSAGNOSTICCOMPONENTS";
+            readonly value: "use server components§use agnostic components§Lineal Server Components Module";
+        };
+        readonly serverComponentsServerFunctions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERCOMPONENTSSERVERFUNCTIONS";
+            readonly value: "use server components§use server functions§Lineal Server Components Module";
+        };
+        readonly serverComponentsClientContexts: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERCOMPONENTSCLIENTCONTEXTS";
+            readonly value: "use server components§use client contexts§Lineal Server Components Module";
+        };
+        readonly serverComponentsAgnosticConditions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERCOMPONENTSAGNOSTICCONDITIONS";
+            readonly value: "use server components§use agnostic conditions§Lineal Server Components Module";
+        };
+        readonly serverComponentsAgnosticStrategies: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERCOMPONENTSAGNOSTICSTRATEGIES";
+            readonly value: "use server components§use agnostic strategies§Lineal Server Components Module";
+        };
+        readonly clientComponentsServerLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCOMPONENTSSERVERLOGICS";
+            readonly value: "use client components§use server logics§Lineal Client Components Module";
+        };
+        readonly clientComponentsClientLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCOMPONENTSCLIENTLOGICS";
+            readonly value: "use client components§use client logics§Lineal Client Components Module";
+        };
+        readonly clientComponentsAgnosticLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCOMPONENTSAGNOSTICLOGICS";
+            readonly value: "use client components§use agnostic logics§Lineal Client Components Module";
+        };
+        readonly clientComponentsServerComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCOMPONENTSSERVERCOMPONENTS";
+            readonly value: "use client components§use server components§Lineal Client Components Module";
+        };
+        readonly clientComponentsAgnosticComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCOMPONENTSAGNOSTICCOMPONENTS";
+            readonly value: "use client components§use agnostic components§Lineal Client Components Module";
+        };
+        readonly clientComponentsServerFunctions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCOMPONENTSSERVERFUNCTIONS";
+            readonly value: "use client components§use server functions§Lineal Client Components Module";
+        };
+        readonly clientComponentsClientContexts: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCOMPONENTSCLIENTCONTEXTS";
+            readonly value: "use client components§use client contexts§Lineal Client Components Module";
+        };
+        readonly clientComponentsAgnosticConditions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCOMPONENTSAGNOSTICCONDITIONS";
+            readonly value: "use client components§use agnostic conditions§Lineal Client Components Module";
+        };
+        readonly clientComponentsAgnosticStrategies: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCOMPONENTSAGNOSTICSTRATEGIES";
+            readonly value: "use client components§use agnostic strategies§Lineal Client Components Module";
+        };
+        readonly agnosticComponentsServerLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICCOMPONENTSSERVERLOGICS";
+            readonly value: "use agnostic components§use server logics§Lineal Agnostic Components Module";
+        };
+        readonly agnosticComponentsClientLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICCOMPONENTSCLIENTLOGICS";
+            readonly value: "use agnostic components§use client logics§Lineal Agnostic Components Module";
+        };
+        readonly agnosticComponentsAgnosticLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICCOMPONENTSAGNOSTICLOGICS";
+            readonly value: "use agnostic components§use agnostic logics§Lineal Agnostic Components Module";
+        };
+        readonly agnosticComponentsServerComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICCOMPONENTSSERVERCOMPONENTS";
+            readonly value: "use agnostic components§use server components§Lineal Agnostic Components Module";
+        };
+        readonly agnosticComponentsClientComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICCOMPONENTSCLIENTCOMPONENTS";
+            readonly value: "use agnostic components§use client components§Lineal Agnostic Components Module";
+        };
+        readonly agnosticComponentsServerFunctions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICCOMPONENTSSERVERFUNCTIONS";
+            readonly value: "use agnostic components§use server functions§Lineal Agnostic Components Module";
+        };
+        readonly agnosticComponentsClientContexts: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICCOMPONENTSCLIENTCONTEXTS";
+            readonly value: "use agnostic components§use client contexts§Lineal Agnostic Components Module";
+        };
+        readonly agnosticComponentsAgnosticConditions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICCOMPONENTSAGNOSTICCONDITIONS";
+            readonly value: "use agnostic components§use agnostic conditions§Lineal Agnostic Components Module";
+        };
+        readonly agnosticComponentsAgnosticStrategies: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#AGNOSTICCOMPONENTSAGNOSTICSTRATEGIES";
+            readonly value: "use agnostic components§use agnostic strategies§Lineal Agnostic Components Module";
+        };
+        readonly serverFunctionsServerLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERFUNCTIONSSERVERLOGICS";
+            readonly value: "use server functions§use server logics§Special Server Functions Module";
+        };
+        readonly serverFunctionsClientLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERFUNCTIONSCLIENTLOGICS";
+            readonly value: "use server functions§use client logics§Special Server Functions Module";
+        };
+        readonly serverFunctionsAgnosticLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERFUNCTIONSAGNOSTICLOGICS";
+            readonly value: "use server functions§use agnostic logics§Special Server Functions Module";
+        };
+        readonly serverFunctionsServerComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERFUNCTIONSSERVERCOMPONENTS";
+            readonly value: "use server functions§use server components§Special Server Functions Module";
+        };
+        readonly serverFunctionsClientComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERFUNCTIONSCLIENTCOMPONENTS";
+            readonly value: "use server functions§use client components§Special Server Functions Module";
+        };
+        readonly serverFunctionsAgnosticComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERFUNCTIONSAGNOSTICCOMPONENTS";
+            readonly value: "use server functions§use agnostic components§Special Server Functions Module";
+        };
+        readonly serverFunctionsClientContexts: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERFUNCTIONSCLIENTCONTEXTS";
+            readonly value: "use server functions§use client contexts§Special Server Functions Module";
+        };
+        readonly serverFunctionsAgnosticConditions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERFUNCTIONSAGNOSTICCONDITIONS";
+            readonly value: "use server functions§use agnostic conditions§Special Server Functions Module";
+        };
+        readonly serverFunctionsAgnosticStrategies: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#SERVERFUNCTIONSAGNOSTICSTRATEGIES";
+            readonly value: "use server functions§use agnostic strategies§Special Server Functions Module";
+        };
+        readonly clientContextsServerLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCONTEXTSSERVERLOGICS";
+            readonly value: "use client contexts§use server logics§Special Client Contexts Module";
+        };
+        readonly clientContextsClientLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCONTEXTSCLIENTLOGICS";
+            readonly value: "use client contexts§use client logics§Special Client Contexts Module";
+        };
+        readonly clientContextsAgnosticLogics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCONTEXTSAGNOSTICLOGICS";
+            readonly value: "use client contexts§use agnostic logics§Special Client Contexts Module";
+        };
+        readonly clientContextsServerComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCONTEXTSSERVERCOMPONENTS";
+            readonly value: "use client contexts§use server components§Special Client Contexts Module";
+        };
+        readonly clientContextsClientComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCONTEXTSCLIENTCOMPONENTS";
+            readonly value: "use client contexts§use client components§Special Client Contexts Module";
+        };
+        readonly clientContextsAgnosticComponents: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCONTEXTSAGNOSTICCOMPONENTS";
+            readonly value: "use client contexts§use agnostic components§Special Client Contexts Module";
+        };
+        readonly clientContextsServerFunctions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCONTEXTSSERVERFUNCTIONS";
+            readonly value: "use client contexts§use server functions§Special Client Contexts Module";
+        };
+        readonly clientContextsAgnosticConditions: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCONTEXTSAGNOSTICCONDITIONS";
+            readonly value: "use client contexts§use agnostic conditions§Special Client Contexts Module";
+        };
+        readonly clientContextsAgnosticStrategies: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORT#CLIENTCONTEXTSAGNOSTICSTRATEGIES";
+            readonly value: "use client contexts§use agnostic strategies§Special Client Contexts Module";
+        };
+    };
+    readonly dissimilarExportServerLogicsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSCLIENTLOGICS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use client logics'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerLogicsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerLogicsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerLogicsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerLogicsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerLogicsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerLogicsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerLogicsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerLogicsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERLOGICSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientLogicsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSSERVERLOGICS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use server logics'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientLogicsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientLogicsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientLogicsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientLogicsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientLogicsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientLogicsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientLogicsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientLogicsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTLOGICSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticLogicsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSSERVERLOGICS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use server logics'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticLogicsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSCLIENTLOGICS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use client logics'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticLogicsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticLogicsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticLogicsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticLogicsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticLogicsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticLogicsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticLogicsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICLOGICSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientComponentsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSSERVERLOGICS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientComponentsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSCLIENTLOGICS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientComponentsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientComponentsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use server components'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientComponentsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientComponentsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientComponentsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientComponentsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientComponentsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCOMPONENTSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use client components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticComponentsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSSERVERLOGICS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticComponentsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSCLIENTLOGICS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticComponentsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticComponentsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use server components'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticComponentsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use client components'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticComponentsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticComponentsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticComponentsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportAgnosticComponentsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTAGNOSTICCOMPONENTSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerComponentsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSSERVERLOGICS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerComponentsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSCLIENTLOGICS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerComponentsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerComponentsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use client components'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerComponentsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerComponentsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerComponentsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerComponentsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerComponentsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERCOMPONENTSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use server components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerFunctionsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSSERVERLOGICS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use server logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerFunctionsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSCLIENTLOGICS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use client logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerFunctionsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerFunctionsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use server components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerFunctionsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use client components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerFunctionsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerFunctionsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerFunctionsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportServerFunctionsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTSERVERFUNCTIONSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientContextsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSSERVERLOGICS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use server logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientContextsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSCLIENTLOGICS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use client logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientContextsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientContextsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use server components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientContextsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use client components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientContextsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientContextsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use server functions'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientContextsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly dissimilarExportClientContextsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
     };
 };
