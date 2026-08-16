@@ -33,7 +33,7 @@ export const exportNamedDeclarationFlow = (
   // Does not operate on `export type`.
   if (node.exportKind === "type") return;
 
-  // Does not operate on regular exports, only on re-exports.
+  // Does not operate on internal exports, only on re-exports.
   const nodeSource = node.source;
   if (!nodeSource) return;
 
