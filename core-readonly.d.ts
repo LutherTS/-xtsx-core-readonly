@@ -337,8 +337,6 @@ export declare const commentVariablesData: {
     readonly libraryKey: "_XTSX_CORE_READONLY";
     readonly libraryVariations: {
         readonly EN: {
-            readonly "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#PLUGINS#DFAREADONLY": "dfa-readonly-plugin";
-            readonly "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES": "import-rules-rule";
             readonly "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#PLUGINS#DFAREADONLY": "DFA Readonly's core ESLint plugin, powering the DFA Readonly config through its unique `import-rules-rule` validating cross-environment imports in the Fullstack React Architecture.";
             readonly "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY": "The ESLint config that applies Directive-First Architecture (DFA) import rules across your project. Add it to your ESLint flat config's array of configs as an added element through object destructuration `{ ...dfaReadonlyConfig }`, then adapt the destructured object's keys as you see fit. (Exported members `dfaReadonlyPluginName` and `importRulesRuleName` are your friends.)";
             readonly "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE": "The rules are";
@@ -356,6 +354,8 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#REACTDIRECTIVEFAILED": "reactDirectiveFailedDataId";
             readonly "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#BLOCKEDIMPORT": "blockedImportDataId";
             readonly "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#DATA#DISSIMILAREXPORT": "dissimilarExportDataId";
+            readonly "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#PLUGINS#DFAREADONLY": "dfa-readonly-plugin";
+            readonly "_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#NAMES#RULES#IMPORTRULES": "import-rules-rule";
             readonly "_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";

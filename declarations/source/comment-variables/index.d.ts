@@ -69,6 +69,25 @@ export declare const dataIds: {
     };
 };
 export declare const composedVariablesExclusives: {
+    readonly templateFunctions: {};
+    readonly runtimeVariables: {
+        readonly names: {
+            readonly eslint: {
+                readonly plugins: {
+                    readonly dfaReadonly: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ESLINT#PLUGINS#DFAREADONLY";
+                        readonly value: "dfa-readonly-plugin";
+                    };
+                };
+                readonly rules: {
+                    readonly importRules: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ESLINT#RULES#IMPORTRULES";
+                        readonly value: "import-rules-rule";
+                    };
+                };
+            };
+        };
+    };
     readonly variables: {
         readonly importRulesRule: {
             readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#IMPORTRULESRULE";
