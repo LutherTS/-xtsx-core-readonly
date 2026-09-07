@@ -111,6 +111,25 @@ export const resolvedConfigData = /** @type {const} */ ({
       }
     },
     "composedVariablesExclusives": {
+      "templateFunctions": {},
+      "runtimeVariables": {
+        "names": {
+          "eslint": {
+            "plugins": {
+              "dfaReadonly": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ESLINT#PLUGINS#DFAREADONLY",
+                "value": "dfa-readonly-plugin"
+              }
+            },
+            "rules": {
+              "importRules": {
+                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ESLINT#RULES#IMPORTRULES",
+                "value": "import-rules-rule"
+              }
+            }
+          }
+        }
+      },
       "variables": {
         "importRulesRule": {
           "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#IMPORTRULESRULE",
