@@ -69,6 +69,23 @@ export const frData = /** @type {const} */ ({
       },
     },
   },
+  sharedVariables: {
+    public: {
+      names: {
+        eslint: {
+          plugins: {
+            dfaReadonly:
+              "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ESLINT#PLUGINS#DFAREADONLY" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY / core: $COMMENT#FR#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY */,
+          },
+          rules: {
+            importRules:
+              "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ESLINT#RULES#IMPORTRULES" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES / core: $COMMENT#FR#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES */,
+          },
+        },
+      },
+    },
+  },
+
   composedVariablesExclusives: {
     variables: {},
     arguments: {},

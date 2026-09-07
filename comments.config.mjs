@@ -110,6 +110,26 @@ export const resolvedConfigData = /** @type {const} */ ({
         }
       }
     },
+    "sharedVariables": {
+      "public": {
+        "names": {
+          "eslint": {
+            "plugins": {
+              "dfaReadonly": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY",
+                "value": "dfa-readonly-plugin"
+              }
+            },
+            "rules": {
+              "importRules": {
+                "key": "EN#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES",
+                "value": "import-rules-rule"
+              }
+            }
+          }
+        }
+      }
+    },
     "composedVariablesExclusives": {
       "templateFunctions": {},
       "runtimeVariables": {
@@ -1823,6 +1843,26 @@ export const resolvedConfigData = /** @type {const} */ ({
                     "value": "dissimilarExportDataId"
                   }
                 }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sharedVariables": {
+      "public": {
+        "names": {
+          "eslint": {
+            "plugins": {
+              "dfaReadonly": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY",
+                "value": "dfa-readonly-plugin"
+              }
+            },
+            "rules": {
+              "importRules": {
+                "key": "FR#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES",
+                "value": "import-rules-rule"
               }
             }
           }
