@@ -1,4 +1,4 @@
-export type ImportRulesRule = import("../../types/index.ts").ImportRulesRule;
+export type ImportRulesRule = import("../../types/index.ts").ImportRulesRuleType;
 /**
  * $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES
  *

@@ -8,6 +8,7 @@ declare const blockedImportMessageId: "blockedImportMessageId";
 
 declare type CommentedDirective = CommentedDirective_2;
 
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE */
 declare type CommentedDirective_2 = (typeof commentedDirectives)[number];
 
 declare type CommentedDirective_3 = CommentedDirective_2;
@@ -359,6 +360,7 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY": "dfa-readonly-plugin";
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES": "import-rules-rule";
             readonly "_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";
@@ -428,6 +430,7 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY": "dfa-readonly-plugin";
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES": "import-rules-rule";
             readonly "_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";
@@ -497,7 +500,7 @@ export declare const dfaReadonlyConfig: {
     plugins: {
         "dfa-readonly-plugin": {
             rules: {
-                "import-rules-rule": ImportRulesRule;
+                "import-rules-rule": ImportRulesRuleType;
             };
         };
     };
@@ -527,7 +530,7 @@ export declare const dfaReadonlyConfig: {
  */
 export declare const dfaReadonlyPlugin: {
     rules: {
-        "import-rules-rule": ImportRulesRule;
+        "import-rules-rule": ImportRulesRuleType;
     };
 };
 
@@ -569,7 +572,7 @@ declare type ImportRulesReport = ImportRulesReport_2;
 
 declare type ImportRulesReport_2 = (descriptor: ReportDescriptor<ImportRulesMessageId>) => void;
 
-declare type ImportRulesRule = RuleModule<ImportRulesMessageId, ImportRulesOptions, ImportRulesDescription>;
+declare type ImportRulesRule = ImportRulesRuleType;
 
 /**
  * $COMMENT#_XTSX_CORE_READONLY#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES
@@ -582,12 +585,12 @@ declare type ImportRulesRule = RuleModule<ImportRulesMessageId, ImportRulesOptio
  *
  * @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULE
  */
-export declare const importRulesRule: ImportRulesRule_2;
-
-declare type ImportRulesRule_2 = ImportRulesRule;
+export declare const importRulesRule: ImportRulesRule;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME */
 export declare const importRulesRuleName: "import-rules-rule";
+
+declare type ImportRulesRuleType = RuleModule<ImportRulesMessageId, ImportRulesOptions, ImportRulesDescription>;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS */
 export declare const jsExtensions: readonly [".js", ".mjs", ".cjs", ".jsx", ".mjsx", ".cjsx"];

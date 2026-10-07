@@ -19,7 +19,7 @@ export declare const dfaReadonlyConfig: {
     plugins: {
         "dfa-readonly-plugin": {
             rules: {
-                "import-rules-rule": import("../../types/index.ts").ImportRulesRule;
+                "import-rules-rule": import("../../types/index.ts").ImportRulesRuleType;
             };
         };
     };

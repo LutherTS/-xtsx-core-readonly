@@ -31,7 +31,7 @@ import {
 } from "../flows/exports.js";
 
 /**
- * @typedef {import("../../types/index.ts").ImportRulesRule} ImportRulesRule
+ * @typedef {import("../../types/index.ts").ImportRulesRuleType} ImportRulesRule
  */
 
 /* importRulesRule */

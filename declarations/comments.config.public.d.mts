@@ -25,6 +25,7 @@ export declare const resolvedPublicData: {
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY": "dfa-readonly-plugin";
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES": "import-rules-rule";
             readonly "_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";
@@ -94,6 +95,7 @@ export declare const resolvedPublicData: {
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY": "dfa-readonly-plugin";
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES": "import-rules-rule";
             readonly "_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";

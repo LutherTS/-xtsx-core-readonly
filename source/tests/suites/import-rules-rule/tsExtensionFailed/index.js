@@ -19,8 +19,8 @@ import {
 } from "../../../utilities/index.js";
 
 /**
- * @typedef {import("../../../../types/index.ts").ImportRulesRule} ImportRulesRule
- * @typedef {import("../../../../types/index.ts").ImportRulesRuleName} ImportRulesRuleName
+ * @typedef {import("../../../../types/index.ts").ImportRulesRuleType} ImportRulesRule
+ * @typedef {import("../../../../types/index.ts").ImportRulesRuleNameType} ImportRulesRuleName
  */
 
 /* tsExtensionFailedSuite */

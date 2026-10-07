@@ -9,7 +9,7 @@ export type Plugin = import("../../types/index.ts").Plugin;
  */
 export declare const dfaReadonlyPlugin: {
     rules: {
-        "import-rules-rule": import("../../types/index.ts").ImportRulesRule;
+        "import-rules-rule": import("../../types/index.ts").ImportRulesRuleType;
     };
 };
 export default dfaReadonlyPlugin;
