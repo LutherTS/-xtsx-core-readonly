@@ -77,6 +77,7 @@ export const enData = /** @type {const} */ ({
   },
   sharedVariables: {
     public: {
+      // BUT THIS IS NOT SUPPOSED TO BE NAMES THOUGH.
       names: {
         eslint: {
           plugins: {
@@ -95,6 +96,7 @@ export const enData = /** @type {const} */ ({
   composedVariablesExclusives: {
     templateFunctions: {},
     runtimeVariables: {
+      // BUT THIS IS NOT SUPPOSED TO BE NAMES THOUGH.
       names: {
         eslint: {
           plugins: {

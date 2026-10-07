@@ -109,6 +109,26 @@ export declare const resolvedConfigData: {
                 };
             };
         };
+        readonly sharedVariables: {
+            readonly public: {
+                readonly names: {
+                    readonly eslint: {
+                        readonly plugins: {
+                            readonly dfaReadonly: {
+                                readonly key: "EN#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY";
+                                readonly value: "dfa-readonly-plugin";
+                            };
+                        };
+                        readonly rules: {
+                            readonly importRules: {
+                                readonly key: "EN#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES";
+                                readonly value: "import-rules-rule";
+                            };
+                        };
+                    };
+                };
+            };
+        };
         readonly composedVariablesExclusives: {
             readonly templateFunctions: {};
             readonly runtimeVariables: {
@@ -1822,6 +1842,26 @@ export declare const resolvedConfigData: {
                                         readonly value: "dissimilarExportDataId";
                                     };
                                 };
+                            };
+                        };
+                    };
+                };
+            };
+        };
+        readonly sharedVariables: {
+            readonly public: {
+                readonly names: {
+                    readonly eslint: {
+                        readonly plugins: {
+                            readonly dfaReadonly: {
+                                readonly key: "FR#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY";
+                                readonly value: "dfa-readonly-plugin";
+                            };
+                        };
+                        readonly rules: {
+                            readonly importRules: {
+                                readonly key: "FR#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES";
+                                readonly value: "import-rules-rule";
                             };
                         };
                     };
