@@ -1,29 +1,29 @@
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_TSEXTENSIONSMESSAGES */
-export declare const commentedDirectives_tsExtensionsMessages: Readonly<{
-    "use server logics": "In this context, Prime Server Logics Modules must not have React JSX extensions (like `.tsx`).";
-    "use client logics": "In this context, Prime Client Logics Modules must not have React JSX extensions (like `.tsx`).";
-    "use agnostic logics": "In this context, Prime Agnostic Logics Modules must not have React JSX extensions (like `.tsx`).";
-    "use server components": "In this context, Lineal Server Components Modules must have React JSX extensions (such as `.tsx`).";
-    "use client components": "In this context, Lineal Client Components Modules must have React JSX extensions (such as `.tsx`).";
-    "use agnostic components": "In this context, Lineal Agnostic Components Modules must have React JSX extensions (such as `.tsx`).";
-    "use server functions": "In this context, Special Server Functions Modules must not have React JSX extensions (like `.tsx`).";
-    "use client contexts": "In this context, Special Client Contexts Modules must have React JSX extensions (such as `.tsx`).";
-    "use agnostic conditions": "In this context, Special Agnostic Conditions Modules must have React JSX extensions (such as `.tsx`).";
-    "use agnostic strategies": "In this context, Special Agnostic Strategies Modules must have React JSX extensions (such as `.tsx`).";
-}>;
+export declare const commentedDirectives_tsExtensionsMessages: {
+    readonly "use server logics": "In this context, Prime Server Logics Modules must not have React JSX extensions (like `.tsx`).";
+    readonly "use client logics": "In this context, Prime Client Logics Modules must not have React JSX extensions (like `.tsx`).";
+    readonly "use agnostic logics": "In this context, Prime Agnostic Logics Modules must not have React JSX extensions (like `.tsx`).";
+    readonly "use server components": "In this context, Lineal Server Components Modules must have React JSX extensions (such as `.tsx`).";
+    readonly "use client components": "In this context, Lineal Client Components Modules must have React JSX extensions (such as `.tsx`).";
+    readonly "use agnostic components": "In this context, Lineal Agnostic Components Modules must have React JSX extensions (such as `.tsx`).";
+    readonly "use server functions": "In this context, Special Server Functions Modules must not have React JSX extensions (like `.tsx`).";
+    readonly "use client contexts": "In this context, Special Client Contexts Modules must have React JSX extensions (such as `.tsx`).";
+    readonly "use agnostic conditions": "In this context, Special Agnostic Conditions Modules must have React JSX extensions (such as `.tsx`).";
+    readonly "use agnostic strategies": "In this context, Special Agnostic Strategies Modules must have React JSX extensions (such as `.tsx`).";
+};
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_REACTDIRECTIVESMESSAGES */
-export declare const commentedDirectives_reactDirectivesMessages: Readonly<{
-    "use server logics": "In this context, Prime Server Logics Modules must have no React directive.";
-    "use client logics": "In this context, Prime Client Logics Modules must have the `\"use client\"` React directive.";
-    "use agnostic logics": "In this context, Prime Agnostic Logics Modules must have the `\"use agnostic\"` React directive.";
-    "use server components": "In this context, Lineal Server Components Modules must have no React directive.";
-    "use client components": "In this context, Lineal Client Components Modules must have the `\"use client\"` React directive.";
-    "use agnostic components": "In this context, Lineal Agnostic Components Modules must have the `\"use agnostic\"` React directive.";
-    "use server functions": "In this context, Special Server Functions Modules must have the `\"use server\"` React directive.";
-    "use client contexts": "In this context, Special Client Contexts Modules must have the `\"use client\"` React directive.";
-    "use agnostic conditions": "In this context, Special Agnostic Conditions Modules must have no React directive.";
-    "use agnostic strategies": "In this context, Special Agnostic Strategies Modules must have no React directive.";
-}>;
+export declare const commentedDirectives_reactDirectivesMessages: {
+    readonly "use server logics": "In this context, Prime Server Logics Modules must have no React directive.";
+    readonly "use client logics": "In this context, Prime Client Logics Modules must have the `\"use client\"` React directive.";
+    readonly "use agnostic logics": "In this context, Prime Agnostic Logics Modules must have the `\"use agnostic\"` React directive.";
+    readonly "use server components": "In this context, Lineal Server Components Modules must have no React directive.";
+    readonly "use client components": "In this context, Lineal Client Components Modules must have the `\"use client\"` React directive.";
+    readonly "use agnostic components": "In this context, Lineal Agnostic Components Modules must have the `\"use agnostic\"` React directive.";
+    readonly "use server functions": "In this context, Special Server Functions Modules must have the `\"use server\"` React directive.";
+    readonly "use client contexts": "In this context, Special Client Contexts Modules must have the `\"use client\"` React directive.";
+    readonly "use agnostic conditions": "In this context, Special Agnostic Conditions Modules must have no React directive.";
+    readonly "use agnostic strategies": "In this context, Special Agnostic Strategies Modules must have no React directive.";
+};
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_DISSIMILAREXPORTSMESSAGES */
 export declare const commentedDirectives_dissimilarExportsMessages: {
     readonly "use server logics": {

@@ -194,7 +194,8 @@ export const resolvedConfigData = /** @type {const} */ ({
             "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVES#USEAGNOSTIC",
             "value": "use agnostic"
           }
-        }
+        },
+        "rationales": {}
       },
       "serverLogicsServerLogics": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSERVERLOGICS",

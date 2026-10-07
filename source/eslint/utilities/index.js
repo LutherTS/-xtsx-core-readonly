@@ -5,6 +5,12 @@ import { successFalse, successTrue } from "@lutherts/error-handling";
 import { ResolverFactory } from "oxc-resolver";
 
 import {
+  // commented directives
+  USE_AGNOSTIC_CONDITIONS,
+  USE_AGNOSTIC_STRATEGIES,
+} from "../../comment-variables/items.js";
+
+import {
   jsExtensionsSet,
   tsExtensions,
   tsExtensionsSet,
@@ -14,8 +20,6 @@ import {
   reactDirectivesSet,
   commentedDirectives_tsExtensionsSets,
   commentedDirectives_reactDirectives,
-  USE_AGNOSTIC_CONDITIONS,
-  USE_AGNOSTIC_STRATEGIES,
 } from "../../library/constants/commented-directives.js";
 
 import {

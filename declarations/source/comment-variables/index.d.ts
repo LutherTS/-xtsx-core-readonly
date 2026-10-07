@@ -16,38 +16,40 @@ export declare const ruleDescriptions: {
         readonly value: "Enforces DFA (Directive-First Architecture) import rules based on the importing file's commented directive and on that of the files it imports and/or re-exports.";
     };
 };
+export declare const messageDescriptions: {
+    readonly tsExtensionFailedA: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#TSEXTENSIONFAILEDA";
+        readonly value: "The commented directive could not pass validation due to an incompatible combination with its TypeScript extension.";
+    };
+    readonly reactDirectiveFailedA: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#REACTDIRECTIVEFAILEDA";
+        readonly value: "The commented directive could not pass validation due to an incompatible combination with its React directive.";
+    };
+    readonly blockedImportA: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#BLOCKEDIMPORTA";
+        readonly value: "The kind of the current module is incompatible with that of the module of the import or re-export highlighted here.";
+    };
+    readonly dissimilarExportA: {
+        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#DISSIMILAREXPORTA";
+        readonly value: "The kind of the current module is dissimilar to that of the module of the re-export highlighted here.";
+    };
+};
 export declare const messageIds: {
     readonly tsExtensionFailed: {
         readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED";
         readonly value: "tsExtensionFailedMessageId";
     };
-    readonly tsExtensionFailedMessageIdA: {
-        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDA";
-        readonly value: "The commented directive could not pass validation due to an incompatible combination with its TypeScript extension.";
-    };
     readonly reactDirectiveFailed: {
         readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED";
         readonly value: "reactDirectiveFailedMessageId";
-    };
-    readonly reactDirectiveFailedMessageIdA: {
-        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDA";
-        readonly value: "The commented directive could not pass validation due to an incompatible combination with its React directive.";
     };
     readonly blockedImport: {
         readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT";
         readonly value: "blockedImportMessageId";
     };
-    readonly blockedImportMessageIdA: {
-        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDA";
-        readonly value: "The kind of the current module is incompatible with that of the module of the import or re-export highlighted here.";
-    };
     readonly dissimilarExport: {
         readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT";
         readonly value: "dissimilarExportMessageId";
-    };
-    readonly dissimilarExportMessageIdA: {
-        readonly key: "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDA";
-        readonly value: "The kind of the current module is dissimilar to that of the module of the re-export highlighted here.";
     };
 };
 export declare const dataIds: {
@@ -69,124 +71,90 @@ export declare const dataIds: {
     };
 };
 export declare const composedVariablesExclusives: {
-    readonly templateFunctions: {};
+    readonly words: {
+        readonly use: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#USE";
+            readonly value: "use";
+        };
+        readonly server: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#SERVER";
+            readonly value: "server";
+        };
+        readonly client: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#CLIENT";
+            readonly value: "client";
+        };
+        readonly agnostic: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#AGNOSTIC";
+            readonly value: "agnostic";
+        };
+        readonly logics: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#LOGICS";
+            readonly value: "logics";
+        };
+        readonly components: {
+            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#COMPONENTS";
+            readonly value: "components";
+        };
+    };
+    readonly phrases: {};
     readonly runtimeVariables: {
-        readonly names: {
-            readonly eslint: {
-                readonly plugins: {
-                    readonly dfaReadonly: {
-                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ESLINT#PLUGINS#DFAREADONLY";
-                        readonly value: "dfa-readonly-plugin";
-                    };
-                };
-                readonly rules: {
-                    readonly importRules: {
-                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ESLINT#RULES#IMPORTRULES";
-                        readonly value: "import-rules-rule";
-                    };
-                };
+        readonly commentedDirectives: {
+            readonly useServerLogics: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USESERVERLOGICS";
+                readonly value: "use server logics";
+            };
+            readonly useClientLogics: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USECLIENTLOGICS";
+                readonly value: "use client logics";
+            };
+            readonly useAgnosticLogics: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USEAGNOSTICLOGICS";
+                readonly value: "use agnostic logics";
+            };
+            readonly useServerComponents: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USESERVERCOMPONENTS";
+                readonly value: "use server components";
+            };
+            readonly useClientComponents: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USECLIENTCOMPONENTS";
+                readonly value: "use client components";
+            };
+            readonly useAgnosticComponents: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USEAGNOSTICCOMPONENTS";
+                readonly value: "use agnostic components";
+            };
+            readonly useServerFunctions: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USESERVERFUNCTIONS";
+                readonly value: "use server functions";
+            };
+            readonly useClientContexts: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USECLIENTCONTEXTS";
+                readonly value: "use client contexts";
+            };
+            readonly useAgnosticConditions: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USEAGNOSTICCONDITIONS";
+                readonly value: "use agnostic conditions";
+            };
+            readonly useAgnosticStrategies: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USEAGNOSTICSTRATEGIES";
+                readonly value: "use agnostic strategies";
             };
         };
-    };
-    readonly variables: {
-        readonly importRulesRule: {
-            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#IMPORTRULESRULE";
-            readonly value: "importRulesRule";
+        readonly reactDirectives: {
+            readonly useServer: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVES#USESERVER";
+                readonly value: "use server";
+            };
+            readonly useClient: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVES#USECLIENT";
+                readonly value: "use client";
+            };
+            readonly useAgnostic: {
+                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVES#USEAGNOSTIC";
+                readonly value: "use agnostic";
+            };
         };
-    };
-    readonly arguments: {
-        readonly tsExtensionFailed: {
-            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#TSEXTENSIONFAILED";
-            readonly value: "tsExtensionFailed";
-        };
-        readonly reactDirectiveFailed: {
-            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#REACTDIRECTIVEFAILED";
-            readonly value: "reactDirectiveFailed";
-        };
-        readonly blockedImport: {
-            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#BLOCKEDIMPORT";
-            readonly value: "blockedImport";
-        };
-        readonly dissimilarExport: {
-            readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#DISSIMILAREXPORT";
-            readonly value: "dissimilarExport";
-        };
-    };
-    readonly useServerLogics: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS";
-        readonly value: "use server logics";
-    };
-    readonly useClientLogics: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTLOGICS";
-        readonly value: "use client logics";
-    };
-    readonly useAgnosticLogics: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICLOGICS";
-        readonly value: "use agnostic logics";
-    };
-    readonly useServerComponents: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERCOMPONENTS";
-        readonly value: "use server components";
-    };
-    readonly useClientComponents: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCOMPONENTS";
-        readonly value: "use client components";
-    };
-    readonly useAgnosticComponents: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCOMPONENTS";
-        readonly value: "use agnostic components";
-    };
-    readonly useServerFunctions: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERFUNCTIONS";
-        readonly value: "use server functions";
-    };
-    readonly useClientContexts: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCONTEXTS";
-        readonly value: "use client contexts";
-    };
-    readonly useAgnosticConditions: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCONDITIONS";
-        readonly value: "use agnostic conditions";
-    };
-    readonly useAgnosticStrategies: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICSTRATEGIES";
-        readonly value: "use agnostic strategies";
-    };
-    readonly useServer: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVER";
-        readonly value: "use server";
-    };
-    readonly useClient: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENT";
-        readonly value: "use client";
-    };
-    readonly useAgnostic: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTIC";
-        readonly value: "use agnostic";
-    };
-    readonly use: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#USE";
-        readonly value: "use";
-    };
-    readonly server: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVER";
-        readonly value: "server";
-    };
-    readonly client: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENT";
-        readonly value: "client";
-    };
-    readonly agnostic: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTIC";
-        readonly value: "agnostic";
-    };
-    readonly logics: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#LOGICS";
-        readonly value: "logics";
-    };
-    readonly components: {
-        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#COMPONENTS";
-        readonly value: "components";
     };
     readonly serverLogicsServerLogics: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSERVERLOGICS";
