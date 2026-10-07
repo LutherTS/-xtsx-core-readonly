@@ -8,6 +8,8 @@ export const ruleNames =
   commentVariablesData.en.tsDoc.src.eslint.public.consts.names.rules;
 export const ruleDescriptions =
   commentVariablesData.en.tsDoc.src.eslint.public.consts.descriptions.rules;
+export const messageDescriptions =
+  commentVariablesData.en.tsDoc.src.eslint.public.consts.descriptions.messages;
 export const messageIds =
   commentVariablesData.en.tsDoc.src.eslint.public.consts.ids.messages;
 export const dataIds =

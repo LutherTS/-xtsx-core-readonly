@@ -4,14 +4,11 @@ import { typeScriptAndJSXCompatible as languageOptions } from "@lutherts/get-sou
 
 import { RuleTester } from "eslint";
 
+import { importRulesName } from "../../../../eslint/constants/names/rules/index.js";
 import { reactDirectiveFailedMessageId } from "../../../../eslint/constants/ids/messages/index.js";
 import { reactDirectiveFailedDataId } from "../../../../eslint/constants/ids/data/index.js";
 
-import {
-  IMPORT_RULES_RULE,
-  REACT_DIRECTIVE_FAILED,
-  invalidReactDirectiveFailedPaths_dataIdValues,
-} from "../../../constants/index.js";
+import { invalidReactDirectiveFailedPaths_dataIdValues } from "../../../constants/index.js";
 
 import {
   readFilesRecursivelyValid,
@@ -36,7 +33,7 @@ export const reactDirectiveFailedSuite = (
   /** @type {ImportRulesRule} */ importRulesRule,
   /** @type {ImportRulesRuleName} */ importRulesRuleName,
 ) => {
-  describe(`${IMPORT_RULES_RULE} - ${REACT_DIRECTIVE_FAILED}`, () => {
+  describe(`${importRulesName} - reactDirectiveFailed`, () => {
     it("should pass its `RuleTester` run", () => {
       ruleTester.run(importRulesRuleName, importRulesRule, {
         // valid test cases

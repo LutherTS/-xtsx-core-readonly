@@ -1,8 +1,6 @@
 import { composedVariablesExclusives } from "../../../comment-variables/index.js";
-
-import { makeSpecificViolationMessage } from "../../utilities/index.js";
-
 import {
+  // commented directives
   USE_SERVER_LOGICS,
   USE_CLIENT_LOGICS,
   USE_AGNOSTIC_LOGICS,
@@ -13,7 +11,9 @@ import {
   USE_CLIENT_CONTEXTS,
   USE_AGNOSTIC_CONDITIONS,
   USE_AGNOSTIC_STRATEGIES,
-} from "../commented-directives.js";
+} from "../../../comment-variables/items.js";
+
+import { makeSpecificViolationMessage } from "../../utilities/index.js";
 
 /* valid */
 

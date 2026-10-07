@@ -4,14 +4,11 @@ import { typeScriptAndJSXCompatible as languageOptions } from "@lutherts/get-sou
 
 import { RuleTester } from "eslint";
 
+import { importRulesName } from "../../../../eslint/constants/names/rules/index.js";
 import { tsExtensionFailedMessageId } from "../../../../eslint/constants/ids/messages/index.js";
 import { tsExtensionFailedDataId } from "../../../../eslint/constants/ids/data/index.js";
 
-import {
-  IMPORT_RULES_RULE,
-  TS_EXTENSION_FAILED,
-  invalidTsExtensionFailedPaths_dataIdValues,
-} from "../../../constants/index.js";
+import { invalidTsExtensionFailedPaths_dataIdValues } from "../../../constants/index.js";
 
 import {
   readFilesRecursivelyValid,
@@ -36,7 +33,7 @@ export const tsExtensionFailedSuite = (
   /** @type {ImportRulesRule} */ importRulesRule,
   /** @type {ImportRulesRuleName} */ importRulesRuleName,
 ) => {
-  describe(`${IMPORT_RULES_RULE} - ${TS_EXTENSION_FAILED}`, () => {
+  describe(`${importRulesName} - tsExtensionFailed`, () => {
     it("should pass its `RuleTester` run", () => {
       ruleTester.run(importRulesRuleName, importRulesRule, {
         // valid test cases

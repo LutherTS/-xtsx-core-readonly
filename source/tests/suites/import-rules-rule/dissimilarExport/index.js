@@ -4,14 +4,11 @@ import { typeScriptAndJSXCompatible as languageOptions } from "@lutherts/get-sou
 
 import { RuleTester } from "eslint";
 
+import { importRulesName } from "../../../../eslint/constants/names/rules/index.js";
 import { dissimilarExportMessageId } from "../../../../eslint/constants/ids/messages/index.js";
 import { dissimilarExportDataId } from "../../../../eslint/constants/ids/data/index.js";
 
-import {
-  IMPORT_RULES_RULE,
-  DISSIMILAR_EXPORT,
-  invalidDissimilarExportPaths_dataIdValues,
-} from "../../../constants/index.js";
+import { invalidDissimilarExportPaths_dataIdValues } from "../../../constants/index.js";
 
 import {
   readFilesRecursivelyValid,
@@ -36,7 +33,7 @@ export const dissimilarExportSuite = (
   /** @type {ImportRulesRule} */ importRulesRule,
   /** @type {ImportRulesRuleName} */ importRulesRuleName,
 ) => {
-  describe(`${IMPORT_RULES_RULE} - ${DISSIMILAR_EXPORT}`, () => {
+  describe(`${importRulesName} - dissimilarExport`, () => {
     it("should pass its `RuleTester` run", () => {
       ruleTester.run(importRulesRuleName, importRulesRule, {
         // valid test cases

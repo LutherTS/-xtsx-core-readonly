@@ -3,10 +3,14 @@ import {
   highlightFirstLineOfCode,
 } from "@lutherts/error-handling";
 
-import { messageIds } from "../../comment-variables/index.js";
-
 import { importRulesName } from "../constants/names/rules/index.js";
 import { importRulesDescription } from "../constants/descriptions/rules/index.js";
+import {
+  tsExtensionFailedAMessageDescription,
+  reactDirectiveFailedAMessageDescription,
+  blockedImportAMessageDescription,
+  dissimilarExportAMessageDescription,
+} from "../constants/descriptions/messages/index.js";
 import {
   tsExtensionFailedMessageId,
   reactDirectiveFailedMessageId,
@@ -40,10 +44,10 @@ import {
  * $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES
  *
  * $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE:
- * - `$COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED`: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDA
- * - `$COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED`: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDA
- * - `$COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT`: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDA
- * - `$COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT`: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDA
+ * - `$COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED`: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#TSEXTENSIONFAILEDA
+ * - `$COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED`: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#REACTDIRECTIVEFAILEDA
+ * - `$COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT`: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#BLOCKEDIMPORTA
+ * - `$COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT`: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#DISSIMILAREXPORTA
  *
  * @public
  */
@@ -56,17 +60,17 @@ export const importRulesRule = /** @type {ImportRulesRule} */ ({
     schema: [],
     messages: {
       [tsExtensionFailedMessageId]:
-        spaceOutESLintMessage(`${messageIds.tsExtensionFailedMessageIdA.value}
+        spaceOutESLintMessage(`${tsExtensionFailedAMessageDescription}
 {{ ${tsExtensionFailedDataId} }}`),
       [reactDirectiveFailedMessageId]:
-        spaceOutESLintMessage(`${messageIds.reactDirectiveFailedMessageIdA.value}
+        spaceOutESLintMessage(`${reactDirectiveFailedAMessageDescription}
 {{ ${reactDirectiveFailedDataId} }}`),
       [blockedImportMessageId]: spaceOutESLintMessage(
-        `${messageIds.blockedImportMessageIdA.value}
+        `${blockedImportAMessageDescription}
 {{ ${blockedImportDataId} }}`,
       ),
       [dissimilarExportMessageId]:
-        spaceOutESLintMessage(`${messageIds.dissimilarExportMessageIdA.value}
+        spaceOutESLintMessage(`${dissimilarExportAMessageDescription}
 {{ ${dissimilarExportDataId} }}`),
     },
   },

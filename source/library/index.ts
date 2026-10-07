@@ -15,6 +15,25 @@ export {
 /* secondary exports */
 
 export {
+  // commented directives
+  USE_SERVER_LOGICS,
+  USE_CLIENT_LOGICS,
+  USE_AGNOSTIC_LOGICS,
+  USE_SERVER_COMPONENTS,
+  USE_CLIENT_COMPONENTS,
+  USE_AGNOSTIC_COMPONENTS,
+  USE_SERVER_FUNCTIONS,
+  USE_CLIENT_CONTEXTS,
+  USE_AGNOSTIC_CONDITIONS,
+  USE_AGNOSTIC_STRATEGIES,
+  // React directives
+  noDirective,
+  USE_SERVER,
+  USE_CLIENT,
+  USE_AGNOSTIC,
+} from "../comment-variables/items.js";
+
+export {
   jsExtensions,
   jsExtensionsSet,
   tsOriginalExtensions,
@@ -26,16 +45,6 @@ export {
 } from "./constants/index.js";
 
 export {
-  USE_SERVER_LOGICS,
-  USE_CLIENT_LOGICS,
-  USE_AGNOSTIC_LOGICS,
-  USE_SERVER_COMPONENTS,
-  USE_CLIENT_COMPONENTS,
-  USE_AGNOSTIC_COMPONENTS,
-  USE_SERVER_FUNCTIONS,
-  USE_CLIENT_CONTEXTS,
-  USE_AGNOSTIC_CONDITIONS,
-  USE_AGNOSTIC_STRATEGIES,
   commentedDirectives,
   commentedDirectivesSet,
   commentedDirectives_commentedModules,

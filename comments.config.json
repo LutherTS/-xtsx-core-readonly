@@ -2,9 +2,6 @@
   "en": {
     "tsDoc": {
       "src": {
-        "lib": {
-          "consts": {}
-        },
         "eslint": {
           "public": {
             "consts": {
@@ -48,6 +45,24 @@
                 "_theMessagesAre": {
                   "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE",
                   "value": "The messages are"
+                },
+                "messages": {
+                  "tsExtensionFailedA": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#TSEXTENSIONFAILEDA",
+                    "value": "The commented directive could not pass validation due to an incompatible combination with its TypeScript extension."
+                  },
+                  "reactDirectiveFailedA": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#REACTDIRECTIVEFAILEDA",
+                    "value": "The commented directive could not pass validation due to an incompatible combination with its React directive."
+                  },
+                  "blockedImportA": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#BLOCKEDIMPORTA",
+                    "value": "The kind of the current module is incompatible with that of the module of the import or re-export highlighted here."
+                  },
+                  "dissimilarExportA": {
+                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#DISSIMILAREXPORTA",
+                    "value": "The kind of the current module is dissimilar to that of the module of the re-export highlighted here."
+                  }
                 }
               },
               "ids": {
@@ -56,33 +71,17 @@
                     "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED",
                     "value": "tsExtensionFailedMessageId"
                   },
-                  "tsExtensionFailedMessageIdA": {
-                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDA",
-                    "value": "The commented directive could not pass validation due to an incompatible combination with its TypeScript extension."
-                  },
                   "reactDirectiveFailed": {
                     "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED",
                     "value": "reactDirectiveFailedMessageId"
-                  },
-                  "reactDirectiveFailedMessageIdA": {
-                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDA",
-                    "value": "The commented directive could not pass validation due to an incompatible combination with its React directive."
                   },
                   "blockedImport": {
                     "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT",
                     "value": "blockedImportMessageId"
                   },
-                  "blockedImportMessageIdA": {
-                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDA",
-                    "value": "The kind of the current module is incompatible with that of the module of the import or re-export highlighted here."
-                  },
                   "dissimilarExport": {
                     "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT",
                     "value": "dissimilarExportMessageId"
-                  },
-                  "dissimilarExportMessageIdA": {
-                    "key": "EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDA",
-                    "value": "The kind of the current module is dissimilar to that of the module of the re-export highlighted here."
                   }
                 },
                 "data": {
@@ -109,145 +108,92 @@
         }
       }
     },
-    "sharedVariables": {
-      "public": {
-        "names": {
-          "eslint": {
-            "plugins": {
-              "dfaReadonly": {
-                "key": "EN#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY",
-                "value": "dfa-readonly-plugin"
-              }
-            },
-            "rules": {
-              "importRules": {
-                "key": "EN#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES",
-                "value": "import-rules-rule"
-              }
-            }
-          }
-        }
-      }
-    },
+    "templateFunctions": {},
     "composedVariablesExclusives": {
-      "templateFunctions": {},
+      "words": {
+        "use": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#USE",
+          "value": "use"
+        },
+        "server": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#SERVER",
+          "value": "server"
+        },
+        "client": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#CLIENT",
+          "value": "client"
+        },
+        "agnostic": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#AGNOSTIC",
+          "value": "agnostic"
+        },
+        "logics": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#LOGICS",
+          "value": "logics"
+        },
+        "components": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#COMPONENTS",
+          "value": "components"
+        }
+      },
+      "phrases": {},
       "runtimeVariables": {
-        "names": {
-          "eslint": {
-            "plugins": {
-              "dfaReadonly": {
-                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ESLINT#PLUGINS#DFAREADONLY",
-                "value": "dfa-readonly-plugin"
-              }
-            },
-            "rules": {
-              "importRules": {
-                "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#NAMES#ESLINT#RULES#IMPORTRULES",
-                "value": "import-rules-rule"
-              }
-            }
+        "commentedDirectives": {
+          "useServerLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USESERVERLOGICS",
+            "value": "use server logics"
+          },
+          "useClientLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USECLIENTLOGICS",
+            "value": "use client logics"
+          },
+          "useAgnosticLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USEAGNOSTICLOGICS",
+            "value": "use agnostic logics"
+          },
+          "useServerComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USESERVERCOMPONENTS",
+            "value": "use server components"
+          },
+          "useClientComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USECLIENTCOMPONENTS",
+            "value": "use client components"
+          },
+          "useAgnosticComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USEAGNOSTICCOMPONENTS",
+            "value": "use agnostic components"
+          },
+          "useServerFunctions": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USESERVERFUNCTIONS",
+            "value": "use server functions"
+          },
+          "useClientContexts": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USECLIENTCONTEXTS",
+            "value": "use client contexts"
+          },
+          "useAgnosticConditions": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USEAGNOSTICCONDITIONS",
+            "value": "use agnostic conditions"
+          },
+          "useAgnosticStrategies": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USEAGNOSTICSTRATEGIES",
+            "value": "use agnostic strategies"
+          }
+        },
+        "reactDirectives": {
+          "useServer": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVES#USESERVER",
+            "value": "use server"
+          },
+          "useClient": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVES#USECLIENT",
+            "value": "use client"
+          },
+          "useAgnostic": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVES#USEAGNOSTIC",
+            "value": "use agnostic"
           }
         }
-      },
-      "variables": {
-        "importRulesRule": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#VARIABLES#IMPORTRULESRULE",
-          "value": "importRulesRule"
-        }
-      },
-      "arguments": {
-        "tsExtensionFailed": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#TSEXTENSIONFAILED",
-          "value": "tsExtensionFailed"
-        },
-        "reactDirectiveFailed": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#REACTDIRECTIVEFAILED",
-          "value": "reactDirectiveFailed"
-        },
-        "blockedImport": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#BLOCKEDIMPORT",
-          "value": "blockedImport"
-        },
-        "dissimilarExport": {
-          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#ARGUMENTS#DISSIMILAREXPORT",
-          "value": "dissimilarExport"
-        }
-      },
-      "useServerLogics": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERLOGICS",
-        "value": "use server logics"
-      },
-      "useClientLogics": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTLOGICS",
-        "value": "use client logics"
-      },
-      "useAgnosticLogics": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICLOGICS",
-        "value": "use agnostic logics"
-      },
-      "useServerComponents": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERCOMPONENTS",
-        "value": "use server components"
-      },
-      "useClientComponents": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCOMPONENTS",
-        "value": "use client components"
-      },
-      "useAgnosticComponents": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCOMPONENTS",
-        "value": "use agnostic components"
-      },
-      "useServerFunctions": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVERFUNCTIONS",
-        "value": "use server functions"
-      },
-      "useClientContexts": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENTCONTEXTS",
-        "value": "use client contexts"
-      },
-      "useAgnosticConditions": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICCONDITIONS",
-        "value": "use agnostic conditions"
-      },
-      "useAgnosticStrategies": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTICSTRATEGIES",
-        "value": "use agnostic strategies"
-      },
-      "useServer": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USESERVER",
-        "value": "use server"
-      },
-      "useClient": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USECLIENT",
-        "value": "use client"
-      },
-      "useAgnostic": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USEAGNOSTIC",
-        "value": "use agnostic"
-      },
-      "use": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#USE",
-        "value": "use"
-      },
-      "server": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVER",
-        "value": "server"
-      },
-      "client": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENT",
-        "value": "client"
-      },
-      "agnostic": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTIC",
-        "value": "agnostic"
-      },
-      "logics": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#LOGICS",
-        "value": "logics"
-      },
-      "components": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#COMPONENTS",
-        "value": "components"
       },
       "serverLogicsServerLogics": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSERVERLOGICS",
@@ -1739,6 +1685,66 @@
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTCLIENTCONTEXTSAGNOSTICSTRATEGIES",
         "value": "In this context, `'use client contexts'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind."
       }
+    },
+    "sharedVariables": {
+      "public": {
+        "commentedDirectives": {
+          "useServerLogics": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USESERVERLOGICS",
+            "value": "use server logics"
+          },
+          "useClientLogics": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USECLIENTLOGICS",
+            "value": "use client logics"
+          },
+          "useAgnosticLogics": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICLOGICS",
+            "value": "use agnostic logics"
+          },
+          "useServerComponents": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USESERVERCOMPONENTS",
+            "value": "use server components"
+          },
+          "useClientComponents": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USECLIENTCOMPONENTS",
+            "value": "use client components"
+          },
+          "useAgnosticComponents": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICCOMPONENTS",
+            "value": "use agnostic components"
+          },
+          "useServerFunctions": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USESERVERFUNCTIONS",
+            "value": "use server functions"
+          },
+          "useClientContexts": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USECLIENTCONTEXTS",
+            "value": "use client contexts"
+          },
+          "useAgnosticConditions": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICCONDITIONS",
+            "value": "use agnostic conditions"
+          },
+          "useAgnosticStrategies": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICSTRATEGIES",
+            "value": "use agnostic strategies"
+          }
+        },
+        "reactDirectives": {
+          "useServer": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USESERVER",
+            "value": "use server"
+          },
+          "useClient": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USECLIENT",
+            "value": "use client"
+          },
+          "useAgnostic": {
+            "key": "EN#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC",
+            "value": "use agnostic"
+          }
+        }
+      }
     }
   },
   "fr": {
@@ -1787,6 +1793,24 @@
                 "_theMessagesAre": {
                   "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE",
                   "value": "Les messages sont"
+                },
+                "messages": {
+                  "tsExtensionFailedA": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#TSEXTENSIONFAILEDA",
+                    "value": "La directive commentée n'a pu être validée à cause d'une incompatibilité avec son extension TypeScript."
+                  },
+                  "reactDirectiveFailedA": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#REACTDIRECTIVEFAILEDA",
+                    "value": "La directive commentée n'a pu être validée à cause d'une incompatibilité avec sa directive React."
+                  },
+                  "blockedImportA": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#BLOCKEDIMPORTA",
+                    "value": "Le genre du module courant est incompatible avec celui du module importé ou re-exporté ici présent."
+                  },
+                  "dissimilarExportA": {
+                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#MESSAGES#DISSIMILAREXPORTA",
+                    "value": "Le genre du module courant est différent de celui du module re-exporté ici présent."
+                  }
                 }
               },
               "ids": {
@@ -1795,33 +1819,17 @@
                     "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILED",
                     "value": "tsExtensionFailedMessageId"
                   },
-                  "tsExtensionFailedMessageIdA": {
-                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#TSEXTENSIONFAILEDMESSAGEIDA",
-                    "value": "La directive commentée n'a pu être validée à cause d'une incompatibilité avec son extension TypeScript."
-                  },
                   "reactDirectiveFailed": {
                     "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILED",
                     "value": "reactDirectiveFailedMessageId"
-                  },
-                  "reactDirectiveFailedMessageIdA": {
-                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#REACTDIRECTIVEFAILEDMESSAGEIDA",
-                    "value": "La directive commentée n'a pu être validée à cause d'une incompatibilité avec sa directive React."
                   },
                   "blockedImport": {
                     "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORT",
                     "value": "blockedImportMessageId"
                   },
-                  "blockedImportMessageIdA": {
-                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#BLOCKEDIMPORTMESSAGEIDA",
-                    "value": "Le genre du module courant est incompatible avec celui du module importé ou re-exporté ici présent."
-                  },
                   "dissimilarExport": {
                     "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORT",
                     "value": "dissimilarExportMessageId"
-                  },
-                  "dissimilarExportMessageIdA": {
-                    "key": "FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#IDS#MESSAGES#DISSIMILAREXPORTMESSAGEIDA",
-                    "value": "Le genre du module courant est différent de celui du module re-exporté ici présent."
                   }
                 },
                 "data": {
@@ -1848,29 +1856,71 @@
         }
       }
     },
+    "templateFunctions": {},
+    "composedVariablesExclusives": {
+      "words": {},
+      "phrases": {},
+      "runtimeVariables": {}
+    },
     "sharedVariables": {
       "public": {
-        "names": {
-          "eslint": {
-            "plugins": {
-              "dfaReadonly": {
-                "key": "FR#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#PLUGINS#DFAREADONLY",
-                "value": "dfa-readonly-plugin"
-              }
-            },
-            "rules": {
-              "importRules": {
-                "key": "FR#SHAREDVARIABLES#PUBLIC#NAMES#ESLINT#RULES#IMPORTRULES",
-                "value": "import-rules-rule"
-              }
-            }
+        "commentedDirectives": {
+          "useServerLogics": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USESERVERLOGICS",
+            "value": "use server logics"
+          },
+          "useClientLogics": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USECLIENTLOGICS",
+            "value": "use client logics"
+          },
+          "useAgnosticLogics": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICLOGICS",
+            "value": "use agnostic logics"
+          },
+          "useServerComponents": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USESERVERCOMPONENTS",
+            "value": "use server components"
+          },
+          "useClientComponents": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USECLIENTCOMPONENTS",
+            "value": "use client components"
+          },
+          "useAgnosticComponents": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICCOMPONENTS",
+            "value": "use agnostic components"
+          },
+          "useServerFunctions": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USESERVERFUNCTIONS",
+            "value": "use server functions"
+          },
+          "useClientContexts": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USECLIENTCONTEXTS",
+            "value": "use client contexts"
+          },
+          "useAgnosticConditions": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICCONDITIONS",
+            "value": "use agnostic conditions"
+          },
+          "useAgnosticStrategies": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICSTRATEGIES",
+            "value": "use agnostic strategies"
+          }
+        },
+        "reactDirectives": {
+          "useServer": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USESERVER",
+            "value": "use server"
+          },
+          "useClient": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USECLIENT",
+            "value": "use client"
+          },
+          "useAgnostic": {
+            "key": "FR#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC",
+            "value": "use agnostic"
           }
         }
       }
-    },
-    "composedVariablesExclusives": {
-      "variables": {},
-      "arguments": {}
     }
   }
 }

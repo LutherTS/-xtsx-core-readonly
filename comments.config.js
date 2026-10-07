@@ -30,20 +30,20 @@ import { EN, ENGLISH, FR, FRANÇAIS } from "./comment-variables/index.js";
 import { enData } from "./comment-variables/data/en/index.js";
 import tsConfigJson from "./tsconfig.json" with { type: "json" };
 
-const variations = Object.freeze({
-  variants: Object.freeze({
-    [EN]: Object.freeze({ label: ENGLISH }),
-    [FR]: Object.freeze({ label: FRANÇAIS }),
-  }), // Defines all variants that have matching variations duly defined within the top-level keys of `data`.
+const variations = /** @type {const} */ ({
+  variants: {
+    [EN]: { label: ENGLISH },
+    [FR]: { label: FRANÇAIS },
+  }, // Defines all variants that have matching variations duly defined within the top-level keys of `data`.
   variant: EN, // Defines the current variant that Comment Variables currently resolves to.
   referenceData: enData, // Defines the reference variation that all other variations need to have (or aim to have) matching keys with. Requires a JavaScript variable as it needs to be the exact same object as the one referenced at `data[variations.referenceVariant]`.
   referenceVariant: EN, // Defines the variant of the reference variation.
   allowIncompleteVariations: true, // Defines the behavior of the error handling in case of variations that do not match one-to-one with the reference variation. If `true`, allows incomplete variations data to remain. If `false`, errors and guides the fixing of missing variations data (while ignoring composed variables exclusives).
   public: [EN, FR], // can be omitted, otherwise must include `variations.referenceVariant` as its first element // Defines which variants' `#PUBLIC#` Comment Variables should be publicly available through `comments.config.public.mjs` and `comments.config.public.json`.
-  docCommandData: Object.freeze({
+  docCommandData: {
     declarationDir: tsConfigJson.compilerOptions.declarationDir,
     rootDir: tsConfigJson.compilerOptions.rootDir,
-  }), // can be omitted // Defines the declarations directory and the root directory relative to this configuration file for the `comvar doc` command, which reapplies your library's public Comment Variables as documentation to the applicable exported members of your API.
+  }, // can be omitted // Defines the declarations directory and the root directory relative to this configuration file for the `comvar doc` command, which reapplies your library's public Comment Variables as documentation to the applicable exported members of your API.
 });
 
 /* libraries */
@@ -88,6 +88,10 @@ const templateFunctions = {
   },
 }; // can be omitted
 
+/* runtimeVariables */
+
+import { runtimeVariables } from "./comment-variables/runtime-variables/index.js"; // can be omitted
+
 /* config */
 
 const config = {
@@ -100,6 +104,7 @@ const config = {
   libraries,
   sharedVariables,
   templateFunctions,
+  runtimeVariables,
 };
 
 export default config;

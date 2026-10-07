@@ -1,6 +1,6 @@
 import { composedVariablesExclusives } from "../../comment-variables/index.js";
-
 import {
+  // commented directives
   USE_SERVER_LOGICS,
   USE_CLIENT_LOGICS,
   USE_AGNOSTIC_LOGICS,
@@ -11,7 +11,7 @@ import {
   USE_CLIENT_CONTEXTS,
   USE_AGNOSTIC_CONDITIONS,
   USE_AGNOSTIC_STRATEGIES,
-} from "../../library/constants/commented-directives.js";
+} from "../../comment-variables/items.js";
 
 /* commentedDirectives_tsExtensionsMessages */
 

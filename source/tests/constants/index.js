@@ -1,17 +1,17 @@
-import { composedVariablesExclusives } from "../../comment-variables/index.js";
-
 import {
-  USE_AGNOSTIC_COMPONENTS,
-  USE_AGNOSTIC_CONDITIONS,
-  USE_AGNOSTIC_LOGICS,
-  USE_AGNOSTIC_STRATEGIES,
-  USE_CLIENT_COMPONENTS,
-  USE_CLIENT_CONTEXTS,
-  USE_CLIENT_LOGICS,
-  USE_SERVER_COMPONENTS,
-  USE_SERVER_FUNCTIONS,
+  // commented directives
   USE_SERVER_LOGICS,
-} from "../../library/constants/commented-directives.js";
+  USE_CLIENT_LOGICS,
+  USE_AGNOSTIC_LOGICS,
+  USE_SERVER_COMPONENTS,
+  USE_CLIENT_COMPONENTS,
+  USE_AGNOSTIC_COMPONENTS,
+  USE_SERVER_FUNCTIONS,
+  USE_CLIENT_CONTEXTS,
+  USE_AGNOSTIC_CONDITIONS,
+  USE_AGNOSTIC_STRATEGIES,
+} from "../../comment-variables/items.js";
+
 import { commentedDirectives_blockedImports } from "../../library/constants/rationales/index.js";
 
 import {
@@ -19,20 +19,6 @@ import {
   commentedDirectives_reactDirectivesMessages,
   commentedDirectives_dissimilarExportsMessages,
 } from "../../eslint/constants/commented-directives.js";
-
-/* primary export names */
-
-export const IMPORT_RULES_RULE =
-  composedVariablesExclusives.variables.importRulesRule.value;
-
-export const TS_EXTENSION_FAILED =
-  composedVariablesExclusives.arguments.tsExtensionFailed.value;
-export const REACT_DIRECTIVE_FAILED =
-  composedVariablesExclusives.arguments.reactDirectiveFailed.value;
-export const BLOCKED_IMPORT =
-  composedVariablesExclusives.arguments.blockedImport.value;
-export const DISSIMILAR_EXPORT =
-  composedVariablesExclusives.arguments.dissimilarExport.value;
 
 /* invalidTsExtensionFailedPaths_dataIdValues */
 
