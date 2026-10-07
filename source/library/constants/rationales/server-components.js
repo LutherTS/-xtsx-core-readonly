@@ -34,16 +34,17 @@ export const serverComponentsCanClientContexts =
 export const serverComponentsCanAgnosticConditions =
   composedVariablesExclusives.serverComponentsAgnosticConditions.value;
 
-export const serverComponentsValidImports_validRationales = Object.freeze({
-  [USE_SERVER_LOGICS]: serverComponentsCanServerLogics,
-  [USE_AGNOSTIC_LOGICS]: serverComponentsCanAgnosticLogics,
-  [USE_SERVER_COMPONENTS]: serverComponentsCanServerComponents,
-  [USE_CLIENT_COMPONENTS]: serverComponentsCanClientComponents,
-  [USE_AGNOSTIC_COMPONENTS]: serverComponentsCanAgnosticComponents,
-  [USE_SERVER_FUNCTIONS]: serverComponentsCanServerFunctions,
-  [USE_CLIENT_CONTEXTS]: serverComponentsCanClientContexts,
-  [USE_AGNOSTIC_CONDITIONS]: serverComponentsCanAgnosticConditions,
-});
+export const serverComponentsValidImports_validRationales =
+  /** @type {const} */ ({
+    [USE_SERVER_LOGICS]: serverComponentsCanServerLogics,
+    [USE_AGNOSTIC_LOGICS]: serverComponentsCanAgnosticLogics,
+    [USE_SERVER_COMPONENTS]: serverComponentsCanServerComponents,
+    [USE_CLIENT_COMPONENTS]: serverComponentsCanClientComponents,
+    [USE_AGNOSTIC_COMPONENTS]: serverComponentsCanAgnosticComponents,
+    [USE_SERVER_FUNCTIONS]: serverComponentsCanServerFunctions,
+    [USE_CLIENT_CONTEXTS]: serverComponentsCanClientContexts,
+    [USE_AGNOSTIC_CONDITIONS]: serverComponentsCanAgnosticConditions,
+  });
 
 /* invalid */
 
@@ -52,22 +53,23 @@ export const serverComponentsCannotClientLogics =
 export const serverComponentsCannotAgnosticStrategies =
   composedVariablesExclusives.serverComponentsAgnosticStrategies.value;
 
-export const serverComponentsInvalidImports_invalidRationales = Object.freeze({
-  [USE_CLIENT_LOGICS]: makeSpecificViolationMessage(
-    USE_SERVER_COMPONENTS,
-    USE_CLIENT_LOGICS,
-    serverComponentsCannotClientLogics,
-  ),
-  [USE_AGNOSTIC_STRATEGIES]: makeSpecificViolationMessage(
-    USE_SERVER_COMPONENTS,
-    USE_AGNOSTIC_STRATEGIES,
-    serverComponentsCannotAgnosticStrategies,
-  ),
-});
+export const serverComponentsInvalidImports_invalidRationales =
+  /** @type {const} */ ({
+    [USE_CLIENT_LOGICS]: makeSpecificViolationMessage(
+      USE_SERVER_COMPONENTS,
+      USE_CLIENT_LOGICS,
+      serverComponentsCannotClientLogics,
+    ),
+    [USE_AGNOSTIC_STRATEGIES]: makeSpecificViolationMessage(
+      USE_SERVER_COMPONENTS,
+      USE_AGNOSTIC_STRATEGIES,
+      serverComponentsCannotAgnosticStrategies,
+    ),
+  });
 
 /* merged */
 
-export const serverComponentsImports_rationales = Object.freeze({
+export const serverComponentsImports_rationales = /** @type {const} */ ({
   ...serverComponentsInvalidImports_invalidRationales,
   ...serverComponentsValidImports_validRationales,
 });

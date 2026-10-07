@@ -32,7 +32,7 @@ export const clientLogicsCanClientContexts =
 export const clientLogicsCanAgnosticConditions =
   composedVariablesExclusives.clientLogicsAgnosticConditions.value;
 
-export const clientLogicsValidImports_validRationales = Object.freeze({
+export const clientLogicsValidImports_validRationales = /** @type {const} */ ({
   [USE_CLIENT_LOGICS]: clientLogicsCanClientLogics,
   [USE_AGNOSTIC_LOGICS]: clientLogicsCanAgnosticLogics,
   [USE_CLIENT_COMPONENTS]: clientLogicsCanClientComponents,
@@ -51,27 +51,28 @@ export const clientLogicsCannotServerComponents =
 export const clientLogicsCannotAgnosticStrategies =
   composedVariablesExclusives.clientLogicsAgnosticStrategies.value;
 
-export const clientLogicsInvalidImports_invalidRationales = Object.freeze({
-  [USE_SERVER_LOGICS]: makeSpecificViolationMessage(
-    USE_CLIENT_LOGICS,
-    USE_SERVER_LOGICS,
-    clientLogicsCannotServerLogics,
-  ),
-  [USE_SERVER_COMPONENTS]: makeSpecificViolationMessage(
-    USE_CLIENT_LOGICS,
-    USE_SERVER_COMPONENTS,
-    clientLogicsCannotServerComponents,
-  ),
-  [USE_AGNOSTIC_STRATEGIES]: makeSpecificViolationMessage(
-    USE_CLIENT_LOGICS,
-    USE_AGNOSTIC_STRATEGIES,
-    clientLogicsCannotAgnosticStrategies,
-  ),
-});
+export const clientLogicsInvalidImports_invalidRationales =
+  /** @type {const} */ ({
+    [USE_SERVER_LOGICS]: makeSpecificViolationMessage(
+      USE_CLIENT_LOGICS,
+      USE_SERVER_LOGICS,
+      clientLogicsCannotServerLogics,
+    ),
+    [USE_SERVER_COMPONENTS]: makeSpecificViolationMessage(
+      USE_CLIENT_LOGICS,
+      USE_SERVER_COMPONENTS,
+      clientLogicsCannotServerComponents,
+    ),
+    [USE_AGNOSTIC_STRATEGIES]: makeSpecificViolationMessage(
+      USE_CLIENT_LOGICS,
+      USE_AGNOSTIC_STRATEGIES,
+      clientLogicsCannotAgnosticStrategies,
+    ),
+  });
 
 /* merged */
 
-export const clientLogicsImports_rationales = Object.freeze({
+export const clientLogicsImports_rationales = /** @type {const} */ ({
   ...clientLogicsInvalidImports_invalidRationales,
   ...clientLogicsValidImports_validRationales,
 });

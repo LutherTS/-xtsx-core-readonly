@@ -32,15 +32,16 @@ export const clientComponentsCanClientContexts =
 export const clientComponentsCanAgnosticConditions =
   composedVariablesExclusives.clientComponentsAgnosticConditions.value;
 
-export const clientComponentsValidImports_validRationales = Object.freeze({
-  [USE_CLIENT_LOGICS]: clientComponentsCanClientLogics,
-  [USE_AGNOSTIC_LOGICS]: clientComponentsCanAgnosticLogics,
-  [USE_CLIENT_COMPONENTS]: clientComponentsCanClientComponents,
-  [USE_AGNOSTIC_COMPONENTS]: clientComponentsCanAgnosticComponents,
-  [USE_SERVER_FUNCTIONS]: clientComponentsCanServerFunctions,
-  [USE_CLIENT_CONTEXTS]: clientComponentsCanClientContexts,
-  [USE_AGNOSTIC_CONDITIONS]: clientComponentsCanAgnosticConditions,
-});
+export const clientComponentsValidImports_validRationales =
+  /** @type {const} */ ({
+    [USE_CLIENT_LOGICS]: clientComponentsCanClientLogics,
+    [USE_AGNOSTIC_LOGICS]: clientComponentsCanAgnosticLogics,
+    [USE_CLIENT_COMPONENTS]: clientComponentsCanClientComponents,
+    [USE_AGNOSTIC_COMPONENTS]: clientComponentsCanAgnosticComponents,
+    [USE_SERVER_FUNCTIONS]: clientComponentsCanServerFunctions,
+    [USE_CLIENT_CONTEXTS]: clientComponentsCanClientContexts,
+    [USE_AGNOSTIC_CONDITIONS]: clientComponentsCanAgnosticConditions,
+  });
 
 /* invalid */
 
@@ -51,27 +52,28 @@ export const clientComponentsCannotServerComponents =
 export const clientComponentsCannotAgnosticStrategies =
   composedVariablesExclusives.clientComponentsAgnosticStrategies.value;
 
-export const clientComponentsInvalidImports_invalidRationales = Object.freeze({
-  [USE_SERVER_LOGICS]: makeSpecificViolationMessage(
-    USE_CLIENT_COMPONENTS,
-    USE_SERVER_LOGICS,
-    clientComponentsCannotServerLogics,
-  ),
-  [USE_SERVER_COMPONENTS]: makeSpecificViolationMessage(
-    USE_CLIENT_COMPONENTS,
-    USE_SERVER_COMPONENTS,
-    clientComponentsCannotServerComponents,
-  ),
-  [USE_AGNOSTIC_STRATEGIES]: makeSpecificViolationMessage(
-    USE_CLIENT_COMPONENTS,
-    USE_AGNOSTIC_STRATEGIES,
-    clientComponentsCannotAgnosticStrategies,
-  ),
-});
+export const clientComponentsInvalidImports_invalidRationales =
+  /** @type {const} */ ({
+    [USE_SERVER_LOGICS]: makeSpecificViolationMessage(
+      USE_CLIENT_COMPONENTS,
+      USE_SERVER_LOGICS,
+      clientComponentsCannotServerLogics,
+    ),
+    [USE_SERVER_COMPONENTS]: makeSpecificViolationMessage(
+      USE_CLIENT_COMPONENTS,
+      USE_SERVER_COMPONENTS,
+      clientComponentsCannotServerComponents,
+    ),
+    [USE_AGNOSTIC_STRATEGIES]: makeSpecificViolationMessage(
+      USE_CLIENT_COMPONENTS,
+      USE_AGNOSTIC_STRATEGIES,
+      clientComponentsCannotAgnosticStrategies,
+    ),
+  });
 
 /* merged */
 
-export const clientComponentsImports_rationales = Object.freeze({
+export const clientComponentsImports_rationales = /** @type {const} */ ({
   ...clientComponentsInvalidImports_invalidRationales,
   ...clientComponentsValidImports_validRationales,
 });

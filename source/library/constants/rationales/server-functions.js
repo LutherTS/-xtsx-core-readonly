@@ -24,11 +24,12 @@ export const serverFunctionsCanAgnosticLogics =
 export const serverFunctionsCanServerFunctions =
   composedVariablesExclusives.serverFunctionsServerFunctions.value;
 
-export const serverFunctionsValidImports_validRationales = Object.freeze({
-  [USE_SERVER_LOGICS]: serverFunctionsCanServerLogics,
-  [USE_AGNOSTIC_LOGICS]: serverFunctionsCanAgnosticLogics,
-  [USE_SERVER_FUNCTIONS]: serverFunctionsCanServerFunctions,
-});
+export const serverFunctionsValidImports_validRationales =
+  /** @type {const} */ ({
+    [USE_SERVER_LOGICS]: serverFunctionsCanServerLogics,
+    [USE_AGNOSTIC_LOGICS]: serverFunctionsCanAgnosticLogics,
+    [USE_SERVER_FUNCTIONS]: serverFunctionsCanServerFunctions,
+  });
 
 /* invalid */
 
@@ -47,47 +48,48 @@ export const serverFunctionsCannotAgnosticConditions =
 export const serverFunctionsCannotAgnosticStrategies =
   composedVariablesExclusives.serverFunctionsAgnosticStrategies.value;
 
-export const serverFunctionsInvalidImports_invalidRationales = Object.freeze({
-  [USE_CLIENT_LOGICS]: makeSpecificViolationMessage(
-    USE_SERVER_FUNCTIONS,
-    USE_CLIENT_LOGICS,
-    serverFunctionsCannotClientLogics,
-  ),
-  [USE_SERVER_COMPONENTS]: makeSpecificViolationMessage(
-    USE_SERVER_FUNCTIONS,
-    USE_SERVER_COMPONENTS,
-    serverFunctionsCannotServerComponents,
-  ),
-  [USE_CLIENT_COMPONENTS]: makeSpecificViolationMessage(
-    USE_SERVER_FUNCTIONS,
-    USE_CLIENT_COMPONENTS,
-    serverFunctionsCannotClientComponents,
-  ),
-  [USE_AGNOSTIC_COMPONENTS]: makeSpecificViolationMessage(
-    USE_SERVER_FUNCTIONS,
-    USE_AGNOSTIC_COMPONENTS,
-    serverFunctionsCannotAgnosticComponents,
-  ),
-  [USE_CLIENT_CONTEXTS]: makeSpecificViolationMessage(
-    USE_SERVER_FUNCTIONS,
-    USE_CLIENT_CONTEXTS,
-    serverFunctionsCannotClientContexts,
-  ),
-  [USE_AGNOSTIC_CONDITIONS]: makeSpecificViolationMessage(
-    USE_SERVER_FUNCTIONS,
-    USE_AGNOSTIC_CONDITIONS,
-    serverFunctionsCannotAgnosticConditions,
-  ),
-  [USE_AGNOSTIC_STRATEGIES]: makeSpecificViolationMessage(
-    USE_SERVER_FUNCTIONS,
-    USE_AGNOSTIC_STRATEGIES,
-    serverFunctionsCannotAgnosticStrategies,
-  ),
-});
+export const serverFunctionsInvalidImports_invalidRationales =
+  /** @type {const} */ ({
+    [USE_CLIENT_LOGICS]: makeSpecificViolationMessage(
+      USE_SERVER_FUNCTIONS,
+      USE_CLIENT_LOGICS,
+      serverFunctionsCannotClientLogics,
+    ),
+    [USE_SERVER_COMPONENTS]: makeSpecificViolationMessage(
+      USE_SERVER_FUNCTIONS,
+      USE_SERVER_COMPONENTS,
+      serverFunctionsCannotServerComponents,
+    ),
+    [USE_CLIENT_COMPONENTS]: makeSpecificViolationMessage(
+      USE_SERVER_FUNCTIONS,
+      USE_CLIENT_COMPONENTS,
+      serverFunctionsCannotClientComponents,
+    ),
+    [USE_AGNOSTIC_COMPONENTS]: makeSpecificViolationMessage(
+      USE_SERVER_FUNCTIONS,
+      USE_AGNOSTIC_COMPONENTS,
+      serverFunctionsCannotAgnosticComponents,
+    ),
+    [USE_CLIENT_CONTEXTS]: makeSpecificViolationMessage(
+      USE_SERVER_FUNCTIONS,
+      USE_CLIENT_CONTEXTS,
+      serverFunctionsCannotClientContexts,
+    ),
+    [USE_AGNOSTIC_CONDITIONS]: makeSpecificViolationMessage(
+      USE_SERVER_FUNCTIONS,
+      USE_AGNOSTIC_CONDITIONS,
+      serverFunctionsCannotAgnosticConditions,
+    ),
+    [USE_AGNOSTIC_STRATEGIES]: makeSpecificViolationMessage(
+      USE_SERVER_FUNCTIONS,
+      USE_AGNOSTIC_STRATEGIES,
+      serverFunctionsCannotAgnosticStrategies,
+    ),
+  });
 
 /* merged */
 
-export const serverFunctionsImports_rationales = Object.freeze({
+export const serverFunctionsImports_rationales = /** @type {const} */ ({
   ...serverFunctionsInvalidImports_invalidRationales,
   ...serverFunctionsValidImports_validRationales,
 });

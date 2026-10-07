@@ -32,15 +32,16 @@ export const agnosticConditionsCanAgnosticComponents =
 export const agnosticConditionsCanClientContexts =
   composedVariablesExclusives.agnosticConditionsClientContexts.value;
 
-export const agnosticConditionsValidImports_validRationales = Object.freeze({
-  [USE_SERVER_LOGICS]: agnosticConditionsCanServerLogics,
-  [USE_CLIENT_LOGICS]: agnosticConditionsCanClientLogics,
-  [USE_AGNOSTIC_LOGICS]: agnosticConditionsCanAgnosticLogics,
-  [USE_SERVER_COMPONENTS]: agnosticConditionsCanServerComponents,
-  [USE_CLIENT_COMPONENTS]: agnosticConditionsCanClientComponents,
-  [USE_AGNOSTIC_COMPONENTS]: agnosticConditionsCanAgnosticComponents,
-  [USE_CLIENT_CONTEXTS]: agnosticConditionsCanClientContexts,
-});
+export const agnosticConditionsValidImports_validRationales =
+  /** @type {const} */ ({
+    [USE_SERVER_LOGICS]: agnosticConditionsCanServerLogics,
+    [USE_CLIENT_LOGICS]: agnosticConditionsCanClientLogics,
+    [USE_AGNOSTIC_LOGICS]: agnosticConditionsCanAgnosticLogics,
+    [USE_SERVER_COMPONENTS]: agnosticConditionsCanServerComponents,
+    [USE_CLIENT_COMPONENTS]: agnosticConditionsCanClientComponents,
+    [USE_AGNOSTIC_COMPONENTS]: agnosticConditionsCanAgnosticComponents,
+    [USE_CLIENT_CONTEXTS]: agnosticConditionsCanClientContexts,
+  });
 
 /* invalid */
 
@@ -51,8 +52,8 @@ export const agnosticConditionsCannotAgnosticConditions =
 export const agnosticConditionsCannotAgnosticStrategies =
   composedVariablesExclusives.agnosticConditionsAgnosticStrategies.value;
 
-export const agnosticConditionsInvalidImports_invalidRationales = Object.freeze(
-  {
+export const agnosticConditionsInvalidImports_invalidRationales =
+  /** @type {const} */ ({
     [USE_SERVER_FUNCTIONS]: makeSpecificViolationMessage(
       USE_AGNOSTIC_CONDITIONS,
       USE_SERVER_FUNCTIONS,
@@ -68,12 +69,11 @@ export const agnosticConditionsInvalidImports_invalidRationales = Object.freeze(
       USE_AGNOSTIC_STRATEGIES,
       agnosticConditionsCannotAgnosticStrategies,
     ),
-  },
-);
+  });
 
 /* merged */
 
-export const agnosticConditionsImports_rationales = Object.freeze({
+export const agnosticConditionsImports_rationales = /** @type {const} */ ({
   ...agnosticConditionsInvalidImports_invalidRationales,
   ...agnosticConditionsValidImports_validRationales,
 });

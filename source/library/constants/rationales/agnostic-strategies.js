@@ -34,16 +34,17 @@ export const agnosticStrategiesCanServerFunctions =
 export const agnosticStrategiesCanClientContexts =
   composedVariablesExclusives.agnosticStrategiesClientContexts.value;
 
-export const agnosticStrategiesValidImports_validRationales = Object.freeze({
-  [USE_SERVER_LOGICS]: agnosticStrategiesCanServerLogics,
-  [USE_CLIENT_LOGICS]: agnosticStrategiesCanClientLogics,
-  [USE_AGNOSTIC_LOGICS]: agnosticStrategiesCanAgnosticLogics,
-  [USE_SERVER_COMPONENTS]: agnosticStrategiesCanServerComponents,
-  [USE_CLIENT_COMPONENTS]: agnosticStrategiesCanClientComponents,
-  [USE_AGNOSTIC_COMPONENTS]: agnosticStrategiesCanAgnosticComponents,
-  [USE_SERVER_FUNCTIONS]: agnosticStrategiesCanServerFunctions,
-  [USE_CLIENT_CONTEXTS]: agnosticStrategiesCanClientContexts,
-});
+export const agnosticStrategiesValidImports_validRationales =
+  /** @type {const} */ ({
+    [USE_SERVER_LOGICS]: agnosticStrategiesCanServerLogics,
+    [USE_CLIENT_LOGICS]: agnosticStrategiesCanClientLogics,
+    [USE_AGNOSTIC_LOGICS]: agnosticStrategiesCanAgnosticLogics,
+    [USE_SERVER_COMPONENTS]: agnosticStrategiesCanServerComponents,
+    [USE_CLIENT_COMPONENTS]: agnosticStrategiesCanClientComponents,
+    [USE_AGNOSTIC_COMPONENTS]: agnosticStrategiesCanAgnosticComponents,
+    [USE_SERVER_FUNCTIONS]: agnosticStrategiesCanServerFunctions,
+    [USE_CLIENT_CONTEXTS]: agnosticStrategiesCanClientContexts,
+  });
 
 /* invalid */
 
@@ -52,8 +53,8 @@ export const agnosticStrategiesCannotAgnosticConditions =
 export const agnosticStrategiesCannotAgnosticStrategies =
   composedVariablesExclusives.agnosticStrategiesAgnosticStrategies.value;
 
-export const agnosticStrategiesInvalidImports_invalidRationales = Object.freeze(
-  {
+export const agnosticStrategiesInvalidImports_invalidRationales =
+  /** @type {const} */ ({
     [USE_AGNOSTIC_CONDITIONS]: makeSpecificViolationMessage(
       USE_AGNOSTIC_STRATEGIES,
       USE_AGNOSTIC_CONDITIONS,
@@ -64,12 +65,11 @@ export const agnosticStrategiesInvalidImports_invalidRationales = Object.freeze(
       USE_AGNOSTIC_STRATEGIES,
       agnosticStrategiesCannotAgnosticStrategies,
     ),
-  },
-);
+  });
 
 /* merged */
 
-export const agnosticStrategiesImports_rationales = Object.freeze({
+export const agnosticStrategiesImports_rationales = /** @type {const} */ ({
   ...agnosticStrategiesInvalidImports_invalidRationales,
   ...agnosticStrategiesValidImports_validRationales,
 });

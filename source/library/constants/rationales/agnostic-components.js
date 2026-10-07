@@ -28,13 +28,14 @@ export const agnosticComponentsCanServerFunctions =
 export const agnosticComponentsCanClientContexts =
   composedVariablesExclusives.agnosticComponentsClientContexts.value;
 
-export const agnosticComponentsValidImports_validRationales = Object.freeze({
-  [USE_AGNOSTIC_LOGICS]: agnosticComponentsCanAgnosticLogics,
-  [USE_CLIENT_COMPONENTS]: agnosticComponentsCanClientComponents,
-  [USE_AGNOSTIC_COMPONENTS]: agnosticComponentsCanAgnosticComponents,
-  [USE_SERVER_FUNCTIONS]: agnosticComponentsCanServerFunctions,
-  [USE_CLIENT_CONTEXTS]: agnosticComponentsCanClientContexts,
-});
+export const agnosticComponentsValidImports_validRationales =
+  /** @type {const} */ ({
+    [USE_AGNOSTIC_LOGICS]: agnosticComponentsCanAgnosticLogics,
+    [USE_CLIENT_COMPONENTS]: agnosticComponentsCanClientComponents,
+    [USE_AGNOSTIC_COMPONENTS]: agnosticComponentsCanAgnosticComponents,
+    [USE_SERVER_FUNCTIONS]: agnosticComponentsCanServerFunctions,
+    [USE_CLIENT_CONTEXTS]: agnosticComponentsCanClientContexts,
+  });
 
 /* invalid */
 
@@ -49,8 +50,8 @@ export const agnosticComponentsCannotAgnosticConditions =
 export const agnosticComponentsCannotAgnosticStrategies =
   composedVariablesExclusives.agnosticComponentsAgnosticStrategies.value;
 
-export const agnosticComponentsInvalidImports_invalidRationales = Object.freeze(
-  {
+export const agnosticComponentsInvalidImports_invalidRationales =
+  /** @type {const} */ ({
     [USE_SERVER_LOGICS]: makeSpecificViolationMessage(
       USE_AGNOSTIC_COMPONENTS,
       USE_SERVER_LOGICS,
@@ -76,12 +77,11 @@ export const agnosticComponentsInvalidImports_invalidRationales = Object.freeze(
       USE_AGNOSTIC_STRATEGIES,
       agnosticComponentsCannotAgnosticStrategies,
     ),
-  },
-);
+  });
 
 /* merged */
 
-export const agnosticComponentsImports_rationales = Object.freeze({
+export const agnosticComponentsImports_rationales = /** @type {const} */ ({
   ...agnosticComponentsInvalidImports_invalidRationales,
   ...agnosticComponentsValidImports_validRationales,
 });
