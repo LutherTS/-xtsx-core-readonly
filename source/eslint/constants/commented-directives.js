@@ -1,7 +1,7 @@
-import { composedVariablesExclusives } from "../../comment-variables/index.js";
 import {
   tsExtensionsMessages,
   reactDirectivesMessages,
+  dissimilarExportMessages,
 } from "../../comment-variables/groups.js";
 import {
   // commented directives
@@ -60,234 +60,162 @@ export const commentedDirectives_dissimilarExportsMessages =
   /** @type {const} */ ({
     [USE_SERVER_LOGICS]: {
       [USE_CLIENT_LOGICS]:
-        composedVariablesExclusives.dissimilarExportServerLogicsClientLogics
-          .value,
+        dissimilarExportMessages.serverLogicsClientLogics.value,
       [USE_AGNOSTIC_LOGICS]:
-        composedVariablesExclusives.dissimilarExportServerLogicsAgnosticLogics
-          .value,
+        dissimilarExportMessages.serverLogicsAgnosticLogics.value,
       [USE_SERVER_COMPONENTS]:
-        composedVariablesExclusives.dissimilarExportServerLogicsServerComponents
-          .value,
+        dissimilarExportMessages.serverLogicsServerComponents.value,
       [USE_CLIENT_COMPONENTS]:
-        composedVariablesExclusives.dissimilarExportServerLogicsClientComponents
-          .value,
+        dissimilarExportMessages.serverLogicsClientComponents.value,
       [USE_AGNOSTIC_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportServerLogicsAgnosticComponents.value,
+        dissimilarExportMessages.serverLogicsAgnosticComponents.value,
       [USE_SERVER_FUNCTIONS]:
-        composedVariablesExclusives.dissimilarExportServerLogicsServerFunctions
-          .value,
+        dissimilarExportMessages.serverLogicsServerFunctions.value,
       [USE_CLIENT_CONTEXTS]:
-        composedVariablesExclusives.dissimilarExportServerLogicsClientContexts
-          .value,
+        dissimilarExportMessages.serverLogicsClientContexts.value,
       [USE_AGNOSTIC_CONDITIONS]:
-        composedVariablesExclusives
-          .dissimilarExportServerLogicsAgnosticConditions.value,
+        dissimilarExportMessages.serverLogicsAgnosticConditions.value,
       [USE_AGNOSTIC_STRATEGIES]:
-        composedVariablesExclusives
-          .dissimilarExportServerLogicsAgnosticStrategies.value,
+        dissimilarExportMessages.serverLogicsAgnosticStrategies.value,
     },
     [USE_CLIENT_LOGICS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportClientLogicsServerLogics
-          .value,
+        dissimilarExportMessages.clientLogicsServerLogics.value,
       [USE_AGNOSTIC_LOGICS]:
-        composedVariablesExclusives.dissimilarExportClientLogicsAgnosticLogics
-          .value,
+        dissimilarExportMessages.clientLogicsAgnosticLogics.value,
       [USE_SERVER_COMPONENTS]:
-        composedVariablesExclusives.dissimilarExportClientLogicsServerComponents
-          .value,
+        dissimilarExportMessages.clientLogicsServerComponents.value,
       [USE_CLIENT_COMPONENTS]:
-        composedVariablesExclusives.dissimilarExportClientLogicsClientComponents
-          .value,
+        dissimilarExportMessages.clientLogicsClientComponents.value,
       [USE_AGNOSTIC_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportClientLogicsAgnosticComponents.value,
+        dissimilarExportMessages.clientLogicsAgnosticComponents.value,
       [USE_SERVER_FUNCTIONS]:
-        composedVariablesExclusives.dissimilarExportClientLogicsServerFunctions
-          .value,
+        dissimilarExportMessages.clientLogicsServerFunctions.value,
       [USE_CLIENT_CONTEXTS]:
-        composedVariablesExclusives.dissimilarExportClientLogicsClientContexts
-          .value,
+        dissimilarExportMessages.clientLogicsClientContexts.value,
       [USE_AGNOSTIC_CONDITIONS]:
-        composedVariablesExclusives
-          .dissimilarExportClientLogicsAgnosticConditions.value,
+        dissimilarExportMessages.clientLogicsAgnosticConditions.value,
       [USE_AGNOSTIC_STRATEGIES]:
-        composedVariablesExclusives
-          .dissimilarExportClientLogicsAgnosticStrategies.value,
+        dissimilarExportMessages.clientLogicsAgnosticStrategies.value,
     },
     [USE_AGNOSTIC_LOGICS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportAgnosticLogicsServerLogics
-          .value,
+        dissimilarExportMessages.agnosticLogicsServerLogics.value,
       [USE_CLIENT_LOGICS]:
-        composedVariablesExclusives.dissimilarExportAgnosticLogicsClientLogics
-          .value,
+        dissimilarExportMessages.agnosticLogicsClientLogics.value,
       [USE_SERVER_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticLogicsServerComponents.value,
+        dissimilarExportMessages.agnosticLogicsServerComponents.value,
       [USE_CLIENT_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticLogicsClientComponents.value,
+        dissimilarExportMessages.agnosticLogicsClientComponents.value,
       [USE_AGNOSTIC_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticLogicsAgnosticComponents.value,
+        dissimilarExportMessages.agnosticLogicsAgnosticComponents.value,
       [USE_SERVER_FUNCTIONS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticLogicsServerFunctions.value,
+        dissimilarExportMessages.agnosticLogicsServerFunctions.value,
       [USE_CLIENT_CONTEXTS]:
-        composedVariablesExclusives.dissimilarExportAgnosticLogicsClientContexts
-          .value,
+        dissimilarExportMessages.agnosticLogicsClientContexts.value,
       [USE_AGNOSTIC_CONDITIONS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticLogicsAgnosticConditions.value,
+        dissimilarExportMessages.agnosticLogicsAgnosticConditions.value,
       [USE_AGNOSTIC_STRATEGIES]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticLogicsAgnosticStrategies.value,
+        dissimilarExportMessages.agnosticLogicsAgnosticStrategies.value,
     },
     [USE_SERVER_COMPONENTS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportServerComponentsServerLogics
-          .value,
+        dissimilarExportMessages.serverComponentsServerLogics.value,
       [USE_CLIENT_LOGICS]:
-        composedVariablesExclusives.dissimilarExportServerComponentsClientLogics
-          .value,
+        dissimilarExportMessages.serverComponentsClientLogics.value,
       [USE_AGNOSTIC_LOGICS]:
-        composedVariablesExclusives
-          .dissimilarExportServerComponentsAgnosticLogics.value,
+        dissimilarExportMessages.serverComponentsAgnosticLogics.value,
       [USE_CLIENT_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportServerComponentsClientComponents.value,
+        dissimilarExportMessages.serverComponentsClientComponents.value,
       [USE_AGNOSTIC_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportServerComponentsAgnosticComponents.value,
+        dissimilarExportMessages.serverComponentsAgnosticComponents.value,
       [USE_SERVER_FUNCTIONS]:
-        composedVariablesExclusives
-          .dissimilarExportServerComponentsServerFunctions.value,
+        dissimilarExportMessages.serverComponentsServerFunctions.value,
       [USE_CLIENT_CONTEXTS]:
-        composedVariablesExclusives
-          .dissimilarExportServerComponentsClientContexts.value,
+        dissimilarExportMessages.serverComponentsClientContexts.value,
       [USE_AGNOSTIC_CONDITIONS]:
-        composedVariablesExclusives
-          .dissimilarExportServerComponentsAgnosticConditions.value,
+        dissimilarExportMessages.serverComponentsAgnosticConditions.value,
       [USE_AGNOSTIC_STRATEGIES]:
-        composedVariablesExclusives
-          .dissimilarExportServerComponentsAgnosticStrategies.value,
+        dissimilarExportMessages.serverComponentsAgnosticStrategies.value,
     },
     [USE_CLIENT_COMPONENTS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportClientComponentsServerLogics
-          .value,
+        dissimilarExportMessages.clientComponentsServerLogics.value,
       [USE_CLIENT_LOGICS]:
-        composedVariablesExclusives.dissimilarExportClientComponentsClientLogics
-          .value,
+        dissimilarExportMessages.clientComponentsClientLogics.value,
       [USE_AGNOSTIC_LOGICS]:
-        composedVariablesExclusives
-          .dissimilarExportClientComponentsAgnosticLogics.value,
+        dissimilarExportMessages.clientComponentsAgnosticLogics.value,
       [USE_SERVER_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportClientComponentsServerComponents.value,
+        dissimilarExportMessages.clientComponentsServerComponents.value,
       [USE_AGNOSTIC_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportClientComponentsAgnosticComponents.value,
+        dissimilarExportMessages.clientComponentsAgnosticComponents.value,
       [USE_SERVER_FUNCTIONS]:
-        composedVariablesExclusives
-          .dissimilarExportClientComponentsServerFunctions.value,
+        dissimilarExportMessages.clientComponentsServerFunctions.value,
       [USE_CLIENT_CONTEXTS]:
-        composedVariablesExclusives
-          .dissimilarExportClientComponentsClientContexts.value,
+        dissimilarExportMessages.clientComponentsClientContexts.value,
       [USE_AGNOSTIC_CONDITIONS]:
-        composedVariablesExclusives
-          .dissimilarExportClientComponentsAgnosticConditions.value,
+        dissimilarExportMessages.clientComponentsAgnosticConditions.value,
       [USE_AGNOSTIC_STRATEGIES]:
-        composedVariablesExclusives
-          .dissimilarExportClientComponentsAgnosticStrategies.value,
+        dissimilarExportMessages.clientComponentsAgnosticStrategies.value,
     },
     [USE_AGNOSTIC_COMPONENTS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticComponentsServerLogics.value,
+        dissimilarExportMessages.agnosticComponentsServerLogics.value,
       [USE_CLIENT_LOGICS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticComponentsClientLogics.value,
+        dissimilarExportMessages.agnosticComponentsClientLogics.value,
       [USE_AGNOSTIC_LOGICS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticComponentsAgnosticLogics.value,
+        dissimilarExportMessages.agnosticComponentsAgnosticLogics.value,
       [USE_SERVER_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticComponentsServerComponents.value,
+        dissimilarExportMessages.agnosticComponentsServerComponents.value,
       [USE_CLIENT_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticComponentsClientComponents.value,
+        dissimilarExportMessages.agnosticComponentsClientComponents.value,
       [USE_SERVER_FUNCTIONS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticComponentsServerFunctions.value,
+        dissimilarExportMessages.agnosticComponentsServerFunctions.value,
       [USE_CLIENT_CONTEXTS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticComponentsClientContexts.value,
+        dissimilarExportMessages.agnosticComponentsClientContexts.value,
       [USE_AGNOSTIC_CONDITIONS]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticComponentsAgnosticConditions.value,
+        dissimilarExportMessages.agnosticComponentsAgnosticConditions.value,
       [USE_AGNOSTIC_STRATEGIES]:
-        composedVariablesExclusives
-          .dissimilarExportAgnosticComponentsAgnosticStrategies.value,
+        dissimilarExportMessages.agnosticComponentsAgnosticStrategies.value,
     },
     [USE_SERVER_FUNCTIONS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportServerFunctionsServerLogics
-          .value,
+        dissimilarExportMessages.serverFunctionsServerLogics.value,
       [USE_CLIENT_LOGICS]:
-        composedVariablesExclusives.dissimilarExportServerFunctionsClientLogics
-          .value,
+        dissimilarExportMessages.serverFunctionsClientLogics.value,
       [USE_AGNOSTIC_LOGICS]:
-        composedVariablesExclusives
-          .dissimilarExportServerFunctionsAgnosticLogics.value,
+        dissimilarExportMessages.serverFunctionsAgnosticLogics.value,
       [USE_SERVER_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportServerFunctionsServerComponents.value,
+        dissimilarExportMessages.serverFunctionsServerComponents.value,
       [USE_CLIENT_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportServerFunctionsClientComponents.value,
+        dissimilarExportMessages.serverFunctionsClientComponents.value,
       [USE_AGNOSTIC_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportServerFunctionsAgnosticComponents.value,
+        dissimilarExportMessages.serverFunctionsAgnosticComponents.value,
       [USE_CLIENT_CONTEXTS]:
-        composedVariablesExclusives
-          .dissimilarExportServerFunctionsClientContexts.value,
+        dissimilarExportMessages.serverFunctionsClientContexts.value,
       [USE_AGNOSTIC_CONDITIONS]:
-        composedVariablesExclusives
-          .dissimilarExportServerFunctionsAgnosticConditions.value,
+        dissimilarExportMessages.serverFunctionsAgnosticConditions.value,
       [USE_AGNOSTIC_STRATEGIES]:
-        composedVariablesExclusives
-          .dissimilarExportServerFunctionsAgnosticStrategies.value,
+        dissimilarExportMessages.serverFunctionsAgnosticStrategies.value,
     },
     [USE_CLIENT_CONTEXTS]: {
       [USE_SERVER_LOGICS]:
-        composedVariablesExclusives.dissimilarExportClientContextsServerLogics
-          .value,
+        dissimilarExportMessages.clientContextsServerLogics.value,
       [USE_CLIENT_LOGICS]:
-        composedVariablesExclusives.dissimilarExportClientContextsClientLogics
-          .value,
+        dissimilarExportMessages.clientContextsClientLogics.value,
       [USE_AGNOSTIC_LOGICS]:
-        composedVariablesExclusives.dissimilarExportClientContextsAgnosticLogics
-          .value,
+        dissimilarExportMessages.clientContextsAgnosticLogics.value,
       [USE_SERVER_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportClientContextsServerComponents.value,
+        dissimilarExportMessages.clientContextsServerComponents.value,
       [USE_CLIENT_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportClientContextsClientComponents.value,
+        dissimilarExportMessages.clientContextsClientComponents.value,
       [USE_AGNOSTIC_COMPONENTS]:
-        composedVariablesExclusives
-          .dissimilarExportClientContextsAgnosticComponents.value,
+        dissimilarExportMessages.clientContextsAgnosticComponents.value,
       [USE_SERVER_FUNCTIONS]:
-        composedVariablesExclusives
-          .dissimilarExportClientContextsServerFunctions.value,
+        dissimilarExportMessages.clientContextsServerFunctions.value,
       [USE_AGNOSTIC_CONDITIONS]:
-        composedVariablesExclusives
-          .dissimilarExportClientContextsAgnosticConditions.value,
+        dissimilarExportMessages.clientContextsAgnosticConditions.value,
       [USE_AGNOSTIC_STRATEGIES]:
-        composedVariablesExclusives
-          .dissimilarExportClientContextsAgnosticStrategies.value,
+        dissimilarExportMessages.clientContextsAgnosticStrategies.value,
     },
   });

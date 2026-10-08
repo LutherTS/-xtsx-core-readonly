@@ -26,3 +26,5 @@ export const rationales = runtimeVariables.rationales;
 
 export const tsExtensionsMessages = runtimeVariables.tsExtensionsMessages;
 export const reactDirectivesMessages = runtimeVariables.reactDirectivesMessages;
+export const dissimilarExportMessages =
+  runtimeVariables.dissimilarExportMessages;

@@ -1,7 +1,9 @@
 /* data */
 
-import { dissimilarExport } from "./dissimilarExport.js";
-import { dissimilarExportAliases } from "./dissimilarExportAliases.js";
+import {
+  dissimilarExport,
+  dissimilarExportComposedVariablesExclusives,
+} from "./dissimilarExport.js";
 import { dissimilarExportMessages } from "./dissimilarExportMessages.js";
 
 export const enData = /** @type {const} */ ({
@@ -76,7 +78,9 @@ export const enData = /** @type {const} */ ({
     },
   },
 
-  templateFunctions: {},
+  templateFunctions: {
+    dissimilarExport,
+  },
 
   composedVariablesExclusives: {
     words: {
@@ -619,9 +623,6 @@ export const enData = /** @type {const} */ ({
       "from the module of the re-export need to be same." /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDD / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDD */,
     dissimilarExportMessageIdE:
       "can only re-export from modules of the same kind." /* variations: $COMMENT#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDE / core: $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDE */,
-
-    dissimilarExport,
-    ...dissimilarExportAliases,
   },
 
   sharedVariables: {
@@ -676,4 +677,5 @@ export const enComposedVariablesExclusives = /** @type {const} */ ([
   "EN#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USESERVER",
   "EN#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USECLIENT",
   "EN#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC",
+  ...dissimilarExportComposedVariablesExclusives,
 ]);

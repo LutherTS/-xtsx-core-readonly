@@ -14,8 +14,3 @@ export const messageIds =
   commentVariablesData.en.tsDoc.src.eslint.public.consts.ids.messages;
 export const dataIds =
   commentVariablesData.en.tsDoc.src.eslint.public.consts.ids.data;
-
-/* composedVariablesExclusives */
-
-export const composedVariablesExclusives =
-  commentVariablesData.en.composedVariablesExclusives;
