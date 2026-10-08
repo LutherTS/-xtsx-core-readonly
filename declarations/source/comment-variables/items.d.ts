@@ -1,3 +1,4 @@
+export declare const IN_THIS_CONTEXT: "In this context";
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#USE_SERVER_LOGICS */
 export declare const USE_SERVER_LOGICS: "use server logics";
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#USE_CLIENT_LOGICS */

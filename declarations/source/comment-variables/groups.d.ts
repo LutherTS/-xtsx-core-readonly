@@ -1,3 +1,9 @@
+export declare const phrases: {
+    readonly _inThisContext: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#PHRASES#_INTHISCONTEXT";
+        readonly value: "In this context";
+    };
+};
 export declare const groupCommentedDirectives: {
     readonly useServerLogics: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#COMMENTEDDIRECTIVES#USESERVERLOGICS";
@@ -496,5 +502,379 @@ export declare const rationales: {
     readonly agnosticStrategiesAgnosticStrategies: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#RATIONALES#AGNOSTICSTRATEGIESAGNOSTICSTRATEGIES";
         readonly value: "Special Agnostic Strategies Modules cannot be imported by any of the commented modules since they must be imported via the strategized files they generate instead.";
+    };
+};
+export declare const tsExtensionsMessages: {
+    readonly useServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TSEXTENSIONSMESSAGES#USESERVERLOGICS";
+        readonly value: "In this context, Prime Server Logics Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    readonly useClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TSEXTENSIONSMESSAGES#USECLIENTLOGICS";
+        readonly value: "In this context, Prime Client Logics Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    readonly useAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TSEXTENSIONSMESSAGES#USEAGNOSTICLOGICS";
+        readonly value: "In this context, Prime Agnostic Logics Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    readonly useServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TSEXTENSIONSMESSAGES#USESERVERCOMPONENTS";
+        readonly value: "In this context, Lineal Server Components Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly useClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TSEXTENSIONSMESSAGES#USECLIENTCOMPONENTS";
+        readonly value: "In this context, Lineal Client Components Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly useAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TSEXTENSIONSMESSAGES#USEAGNOSTICCOMPONENTS";
+        readonly value: "In this context, Lineal Agnostic Components Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly useServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TSEXTENSIONSMESSAGES#USESERVERFUNCTIONS";
+        readonly value: "In this context, Special Server Functions Modules must not have React JSX extensions (like `.tsx`).";
+    };
+    readonly useClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TSEXTENSIONSMESSAGES#USECLIENTCONTEXTS";
+        readonly value: "In this context, Special Client Contexts Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly useAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TSEXTENSIONSMESSAGES#USEAGNOSTICCONDITIONS";
+        readonly value: "In this context, Special Agnostic Conditions Modules must have React JSX extensions (such as `.tsx`).";
+    };
+    readonly useAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#TSEXTENSIONSMESSAGES#USEAGNOSTICSTRATEGIES";
+        readonly value: "In this context, Special Agnostic Strategies Modules must have React JSX extensions (such as `.tsx`).";
+    };
+};
+export declare const reactDirectivesMessages: {
+    readonly useServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVESMESSAGES#USESERVERLOGICS";
+        readonly value: "In this context, Prime Server Logics Modules must have no React directive.";
+    };
+    readonly useClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVESMESSAGES#USECLIENTLOGICS";
+        readonly value: "In this context, Prime Client Logics Modules must have the `\"use client\"` React directive.";
+    };
+    readonly useAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVESMESSAGES#USEAGNOSTICLOGICS";
+        readonly value: "In this context, Prime Agnostic Logics Modules must have the `\"use agnostic\"` React directive.";
+    };
+    readonly useServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVESMESSAGES#USESERVERCOMPONENTS";
+        readonly value: "In this context, Lineal Server Components Modules must have no React directive.";
+    };
+    readonly useClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVESMESSAGES#USECLIENTCOMPONENTS";
+        readonly value: "In this context, Lineal Client Components Modules must have the `\"use client\"` React directive.";
+    };
+    readonly useAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVESMESSAGES#USEAGNOSTICCOMPONENTS";
+        readonly value: "In this context, Lineal Agnostic Components Modules must have the `\"use agnostic\"` React directive.";
+    };
+    readonly useServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVESMESSAGES#USESERVERFUNCTIONS";
+        readonly value: "In this context, Special Server Functions Modules must have the `\"use server\"` React directive.";
+    };
+    readonly useClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVESMESSAGES#USECLIENTCONTEXTS";
+        readonly value: "In this context, Special Client Contexts Modules must have the `\"use client\"` React directive.";
+    };
+    readonly useAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVESMESSAGES#USEAGNOSTICCONDITIONS";
+        readonly value: "In this context, Special Agnostic Conditions Modules must have no React directive.";
+    };
+    readonly useAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVESMESSAGES#USEAGNOSTICSTRATEGIES";
+        readonly value: "In this context, Special Agnostic Strategies Modules must have no React directive.";
+    };
+};
+export declare const dissimilarExportMessages: {
+    readonly serverLogicsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERLOGICSCLIENTLOGICS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use client logics'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverLogicsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERLOGICSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverLogicsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERLOGICSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverLogicsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERLOGICSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverLogicsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERLOGICSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverLogicsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERLOGICSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverLogicsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERLOGICSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverLogicsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERLOGICSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverLogicsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERLOGICSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use server logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Server Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientLogicsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTLOGICSSERVERLOGICS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use server logics'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientLogicsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTLOGICSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientLogicsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTLOGICSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientLogicsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTLOGICSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientLogicsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTLOGICSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientLogicsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTLOGICSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientLogicsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTLOGICSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientLogicsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTLOGICSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientLogicsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTLOGICSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use client logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Client Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticLogicsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICLOGICSSERVERLOGICS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use server logics'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticLogicsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICLOGICSCLIENTLOGICS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use client logics'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticLogicsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICLOGICSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use server components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticLogicsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICLOGICSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use client components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticLogicsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICLOGICSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticLogicsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICLOGICSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use server functions'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticLogicsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICLOGICSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticLogicsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICLOGICSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticLogicsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICLOGICSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use agnostic logics'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Prime Agnostic Logics Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientComponentsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCOMPONENTSSERVERLOGICS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientComponentsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCOMPONENTSCLIENTLOGICS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientComponentsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCOMPONENTSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientComponentsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCOMPONENTSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use server components'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientComponentsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCOMPONENTSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientComponentsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCOMPONENTSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientComponentsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCOMPONENTSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientComponentsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCOMPONENTSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use client components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientComponentsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCOMPONENTSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use client components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Client Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticComponentsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICCOMPONENTSSERVERLOGICS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticComponentsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICCOMPONENTSCLIENTLOGICS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticComponentsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICCOMPONENTSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticComponentsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICCOMPONENTSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use server components'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticComponentsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICCOMPONENTSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use client components'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticComponentsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICCOMPONENTSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticComponentsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICCOMPONENTSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticComponentsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICCOMPONENTSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly agnosticComponentsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#AGNOSTICCOMPONENTSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use agnostic components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Agnostic Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverComponentsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERCOMPONENTSSERVERLOGICS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use server logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverComponentsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERCOMPONENTSCLIENTLOGICS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use client logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverComponentsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERCOMPONENTSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverComponentsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERCOMPONENTSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use client components'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverComponentsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERCOMPONENTSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverComponentsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERCOMPONENTSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use server functions'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverComponentsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERCOMPONENTSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverComponentsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERCOMPONENTSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use server components'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverComponentsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERCOMPONENTSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use server components'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Lineal Server Components Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverFunctionsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERFUNCTIONSSERVERLOGICS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use server logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverFunctionsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERFUNCTIONSCLIENTLOGICS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use client logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverFunctionsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERFUNCTIONSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverFunctionsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERFUNCTIONSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use server components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverFunctionsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERFUNCTIONSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use client components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverFunctionsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERFUNCTIONSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverFunctionsClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERFUNCTIONSCLIENTCONTEXTS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use client contexts'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverFunctionsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERFUNCTIONSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use server functions'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Special Server Functions Modules can only re-export from modules of the same kind.";
+    };
+    readonly serverFunctionsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#SERVERFUNCTIONSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientContextsServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCONTEXTSSERVERLOGICS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use server logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientContextsClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCONTEXTSCLIENTLOGICS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use client logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientContextsAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCONTEXTSAGNOSTICLOGICS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use agnostic logics'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientContextsServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCONTEXTSSERVERCOMPONENTS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use server components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientContextsClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCONTEXTSCLIENTCOMPONENTS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use client components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientContextsAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCONTEXTSAGNOSTICCOMPONENTS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use agnostic components'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientContextsServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCONTEXTSSERVERFUNCTIONS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use server functions'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientContextsAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCONTEXTSAGNOSTICCONDITIONS";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use agnostic conditions'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
+    };
+    readonly clientContextsAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#DISSIMILAREXPORTMESSAGES#CLIENTCONTEXTSAGNOSTICSTRATEGIES";
+        readonly value: "In this context, `'use client contexts'` from the current module and `'use agnostic strategies'` from the module of the re-export need to be same. Special Client Contexts Modules can only re-export from modules of the same kind.";
     };
 };
