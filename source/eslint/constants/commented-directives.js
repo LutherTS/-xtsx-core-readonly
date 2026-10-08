@@ -1,5 +1,9 @@
 import { composedVariablesExclusives } from "../../comment-variables/index.js";
 import {
+  tsExtensionsMessages,
+  reactDirectivesMessages,
+} from "../../comment-variables/groups.js";
+import {
   // commented directives
   USE_SERVER_LOGICS,
   USE_CLIENT_LOGICS,
@@ -17,26 +21,16 @@ import {
 
 /** @public */
 export const commentedDirectives_tsExtensionsMessages = /** @type {const} */ ({
-  [USE_SERVER_LOGICS]:
-    composedVariablesExclusives.tsExtensionServerLogics.value,
-  [USE_CLIENT_LOGICS]:
-    composedVariablesExclusives.tsExtensionClientLogics.value,
-  [USE_AGNOSTIC_LOGICS]:
-    composedVariablesExclusives.tsExtensionAgnosticLogics.value,
-  [USE_SERVER_COMPONENTS]:
-    composedVariablesExclusives.tsExtensionServerComponents.value,
-  [USE_CLIENT_COMPONENTS]:
-    composedVariablesExclusives.tsExtensionClientComponents.value,
-  [USE_AGNOSTIC_COMPONENTS]:
-    composedVariablesExclusives.tsExtensionAgnosticComponents.value,
-  [USE_SERVER_FUNCTIONS]:
-    composedVariablesExclusives.tsExtensionServerFunctions.value,
-  [USE_CLIENT_CONTEXTS]:
-    composedVariablesExclusives.tsExtensionClientContexts.value,
-  [USE_AGNOSTIC_CONDITIONS]:
-    composedVariablesExclusives.tsExtensionAgnosticConditions.value,
-  [USE_AGNOSTIC_STRATEGIES]:
-    composedVariablesExclusives.tsExtensionAgnosticStrategies.value,
+  [USE_SERVER_LOGICS]: tsExtensionsMessages.useServerLogics.value,
+  [USE_CLIENT_LOGICS]: tsExtensionsMessages.useClientLogics.value,
+  [USE_AGNOSTIC_LOGICS]: tsExtensionsMessages.useAgnosticLogics.value,
+  [USE_SERVER_COMPONENTS]: tsExtensionsMessages.useServerComponents.value,
+  [USE_CLIENT_COMPONENTS]: tsExtensionsMessages.useClientComponents.value,
+  [USE_AGNOSTIC_COMPONENTS]: tsExtensionsMessages.useAgnosticComponents.value,
+  [USE_SERVER_FUNCTIONS]: tsExtensionsMessages.useServerFunctions.value,
+  [USE_CLIENT_CONTEXTS]: tsExtensionsMessages.useClientContexts.value,
+  [USE_AGNOSTIC_CONDITIONS]: tsExtensionsMessages.useAgnosticConditions.value,
+  [USE_AGNOSTIC_STRATEGIES]: tsExtensionsMessages.useAgnosticStrategies.value,
 });
 
 /* commentedDirectives_reactDirectivesMessages */
@@ -44,26 +38,19 @@ export const commentedDirectives_tsExtensionsMessages = /** @type {const} */ ({
 /** @public */
 export const commentedDirectives_reactDirectivesMessages =
   /** @type {const} */ ({
-    [USE_SERVER_LOGICS]:
-      composedVariablesExclusives.reactDirectiveServerLogics.value,
-    [USE_CLIENT_LOGICS]:
-      composedVariablesExclusives.reactDirectiveClientLogics.value,
-    [USE_AGNOSTIC_LOGICS]:
-      composedVariablesExclusives.reactDirectiveAgnosticLogics.value,
-    [USE_SERVER_COMPONENTS]:
-      composedVariablesExclusives.reactDirectiveServerComponents.value,
-    [USE_CLIENT_COMPONENTS]:
-      composedVariablesExclusives.reactDirectiveClientComponents.value,
+    [USE_SERVER_LOGICS]: reactDirectivesMessages.useServerLogics.value,
+    [USE_CLIENT_LOGICS]: reactDirectivesMessages.useClientLogics.value,
+    [USE_AGNOSTIC_LOGICS]: reactDirectivesMessages.useAgnosticLogics.value,
+    [USE_SERVER_COMPONENTS]: reactDirectivesMessages.useServerComponents.value,
+    [USE_CLIENT_COMPONENTS]: reactDirectivesMessages.useClientComponents.value,
     [USE_AGNOSTIC_COMPONENTS]:
-      composedVariablesExclusives.reactDirectiveAgnosticComponents.value,
-    [USE_SERVER_FUNCTIONS]:
-      composedVariablesExclusives.reactDirectiveServerFunctions.value,
-    [USE_CLIENT_CONTEXTS]:
-      composedVariablesExclusives.reactDirectiveClientContexts.value,
+      reactDirectivesMessages.useAgnosticComponents.value,
+    [USE_SERVER_FUNCTIONS]: reactDirectivesMessages.useServerFunctions.value,
+    [USE_CLIENT_CONTEXTS]: reactDirectivesMessages.useClientContexts.value,
     [USE_AGNOSTIC_CONDITIONS]:
-      composedVariablesExclusives.reactDirectiveAgnosticConditions.value,
+      reactDirectivesMessages.useAgnosticConditions.value,
     [USE_AGNOSTIC_STRATEGIES]:
-      composedVariablesExclusives.reactDirectiveAgnosticStrategies.value,
+      reactDirectivesMessages.useAgnosticStrategies.value,
   });
 
 /* commentedDirectives_dissimilarExportsMessages */

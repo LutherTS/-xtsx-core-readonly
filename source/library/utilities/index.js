@@ -1,4 +1,4 @@
-import { composedVariablesExclusives } from "../../comment-variables/index.js";
+import { IN_THIS_CONTEXT } from "../../comment-variables/items.js";
 
 import { commentedDirectives_commentedModules } from "../constants/commented-directives.js";
 
@@ -31,5 +31,5 @@ export const makeSpecificViolationMessage =
     /** @type {V} */ cannotMessage,
   ) =>
     /** @type {const} */ (
-      `${composedVariablesExclusives._inThisContext.value}, ${makeIntroForSpecificViolationMessage(importingFileCommentedDirective, importedFileCommentedDirective)} ${cannotMessage}`
+      `${IN_THIS_CONTEXT}, ${makeIntroForSpecificViolationMessage(importingFileCommentedDirective, importedFileCommentedDirective)} ${cannotMessage}`
     );

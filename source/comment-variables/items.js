@@ -1,4 +1,12 @@
-import { groupCommentedDirectives, groupReactDirectives } from "./groups.js";
+import {
+  phrases,
+  groupCommentedDirectives,
+  groupReactDirectives,
+} from "./groups.js";
+
+/* phrases */
+
+export const IN_THIS_CONTEXT = phrases._inThisContext.value;
 
 /* commented directives */
 
