@@ -82,6 +82,16 @@ export const frData = /** @type {const} */ ({
   },
 
   sharedVariables: {
+    words: {},
+    phrases: {},
+
+    wordsAndPhrases: {
+      public: {
+        words: {},
+        phrases: {},
+      },
+    },
+
     public: {
       commentedDirectives: {
         useServerLogics:
@@ -113,6 +123,10 @@ export const frData = /** @type {const} */ ({
         useAgnostic:
           "EN#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC / core: $COMMENT#FR#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC */,
       },
+    },
+
+    notRuntimeVariables: {
+      public: {},
     },
   },
 });

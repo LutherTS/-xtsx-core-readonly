@@ -626,6 +626,16 @@ export const enData = /** @type {const} */ ({
   },
 
   sharedVariables: {
+    words: {},
+    phrases: {},
+
+    wordsAndPhrases: {
+      public: {
+        words: {},
+        phrases: {},
+      },
+    },
+
     public: {
       commentedDirectives: {
         useServerLogics:
@@ -657,6 +667,10 @@ export const enData = /** @type {const} */ ({
         useAgnostic:
           "$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#USE $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#AGNOSTIC" /* variations: $COMMENT#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC / core: $COMMENT#EN#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC */,
       },
+    },
+
+    notRuntimeVariables: {
+      public: {},
     },
   },
 });

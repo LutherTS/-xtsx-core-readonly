@@ -1706,6 +1706,14 @@ export const resolvedConfigData = /** @type {const} */ ({
       }
     },
     "sharedVariables": {
+      "words": {},
+      "phrases": {},
+      "wordsAndPhrases": {
+        "public": {
+          "words": {},
+          "phrases": {}
+        }
+      },
       "public": {
         "commentedDirectives": {
           "useServerLogics": {
@@ -1763,6 +1771,9 @@ export const resolvedConfigData = /** @type {const} */ ({
             "value": "use agnostic"
           }
         }
+      },
+      "notRuntimeVariables": {
+        "public": {}
       }
     }
   },
@@ -1882,6 +1893,14 @@ export const resolvedConfigData = /** @type {const} */ ({
       "runtimeVariables": {}
     },
     "sharedVariables": {
+      "words": {},
+      "phrases": {},
+      "wordsAndPhrases": {
+        "public": {
+          "words": {},
+          "phrases": {}
+        }
+      },
       "public": {
         "commentedDirectives": {
           "useServerLogics": {
@@ -1939,6 +1958,9 @@ export const resolvedConfigData = /** @type {const} */ ({
             "value": "use agnostic"
           }
         }
+      },
+      "notRuntimeVariables": {
+        "public": {}
       }
     }
   }
