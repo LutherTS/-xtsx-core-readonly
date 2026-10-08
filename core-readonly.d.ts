@@ -572,19 +572,19 @@ export declare const getCommentedDirectiveFromSourceCode: (sourceCode: SourceCod
 export declare const getReactDirectiveFromSourceCode: (sourceCode: SourceCode) => "use agnostic" | "use client" | "use server" | null;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#GETTSEXTENSIONFROMFILENAME */
-export declare const getTsExtensionFromFilename: (filename: string) => Readonly<{
-    success: false;
-}> | {
+export declare const getTsExtensionFromFilename: (filename: string) => {
+    readonly success: false;
+} | {
     readonly success: true;
     readonly tsExtension: TsExtension;
 };
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#HANDLEDISSIMILAREXPORT */
-export declare const handleDissimilarExport: (importingFileCommentedDirective: CommentedDirective_3, importedFileCommentedDirective: CommentedDirective_3, report: ImportRulesReport, loc: SourceLocation) => Readonly<{
-    success: false;
-}> | Readonly<{
-    success: true;
-}>;
+export declare const handleDissimilarExport: (importingFileCommentedDirective: CommentedDirective_3, importedFileCommentedDirective: CommentedDirective_3, report: ImportRulesReport, loc: SourceLocation) => {
+    readonly success: false;
+} | {
+    readonly success: true;
+};
 
 declare type ImportRulesDescription = typeof importRulesDescription;
 
@@ -751,9 +751,9 @@ export declare const USE_SERVER_FUNCTIONS: "use server functions";
 export declare const USE_SERVER_LOGICS: "use server logics";
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVE */
-export declare const validateCommentedDirective: (commentedDirective: CommentedDirective_3, sourceCode: SourceCode, tsExtension: TsExtension, report: ImportRulesReport, loc: SourceLocation) => Readonly<{
-    success: false;
-}> | {
+export declare const validateCommentedDirective: (commentedDirective: CommentedDirective_3, sourceCode: SourceCode, tsExtension: TsExtension, report: ImportRulesReport, loc: SourceLocation) => {
+    readonly success: false;
+} | {
     readonly success: true;
     readonly commentedDirective: "use agnostic components" | "use agnostic conditions" | "use agnostic logics" | "use agnostic strategies" | "use client components" | "use client contexts" | "use client logics" | "use server components" | "use server functions" | "use server logics";
     readonly reactDirective: "use agnostic" | "use client" | "use server" | null;

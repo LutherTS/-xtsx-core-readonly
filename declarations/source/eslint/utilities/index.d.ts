@@ -8,9 +8,9 @@ export type TsconfigResults = import("../../types/index.ts").TsconfigResults;
 export type ImportRulesReport = import("../../types/index.ts").ImportRulesReport;
 export type SourceLocation = import("../../types/index.ts").SourceLocation;
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#GETTSEXTENSIONFROMFILENAME */
-export declare const getTsExtensionFromFilename: (filename: string) => Readonly<{
-    success: false;
-}> | {
+export declare const getTsExtensionFromFilename: (filename: string) => {
+    readonly success: false;
+} | {
     readonly success: true;
     readonly tsExtension: TsExtension;
 };
@@ -19,9 +19,9 @@ export declare const getCommentedDirectiveFromSourceCode: (sourceCode: SourceCod
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#GETREACTDIRECTIVEFROMSOURCECODE */
 export declare const getReactDirectiveFromSourceCode: (sourceCode: SourceCode) => "use agnostic" | "use client" | "use server" | null;
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVE */
-export declare const validateCommentedDirective: (commentedDirective: CommentedDirective, sourceCode: SourceCode, tsExtension: TsExtension, report: ImportRulesReport, loc: SourceLocation) => Readonly<{
-    success: false;
-}> | {
+export declare const validateCommentedDirective: (commentedDirective: CommentedDirective, sourceCode: SourceCode, tsExtension: TsExtension, report: ImportRulesReport, loc: SourceLocation) => {
+    readonly success: false;
+} | {
     readonly success: true;
     readonly commentedDirective: "use agnostic components" | "use agnostic conditions" | "use agnostic logics" | "use agnostic strategies" | "use client components" | "use client contexts" | "use client logics" | "use server components" | "use server functions" | "use server logics";
     readonly reactDirective: "use agnostic" | "use client" | "use server" | null;
@@ -29,8 +29,8 @@ export declare const validateCommentedDirective: (commentedDirective: CommentedD
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER */
 export declare const makeResolver: (tsconfigResults: TsconfigResults) => ResolverFactory;
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#HANDLEDISSIMILAREXPORT */
-export declare const handleDissimilarExport: (importingFileCommentedDirective: CommentedDirective, importedFileCommentedDirective: CommentedDirective, report: ImportRulesReport, loc: SourceLocation) => Readonly<{
-    success: false;
-}> | Readonly<{
-    success: true;
-}>;
+export declare const handleDissimilarExport: (importingFileCommentedDirective: CommentedDirective, importedFileCommentedDirective: CommentedDirective, report: ImportRulesReport, loc: SourceLocation) => {
+    readonly success: false;
+} | {
+    readonly success: true;
+};
