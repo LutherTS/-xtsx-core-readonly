@@ -10,6 +10,10 @@ const runtimeVariables =
 export const groupCommentedDirectives = runtimeVariables.commentedDirectives;
 export const groupReactDirectives = runtimeVariables.reactDirectives;
 
+/* modules */
+
+export const modules = runtimeVariables.modules;
+
 /* rationales */
 
 export const rationales = runtimeVariables.rationales;

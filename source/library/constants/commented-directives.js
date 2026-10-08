@@ -1,4 +1,4 @@
-import { composedVariablesExclusives } from "../../comment-variables/index.js";
+import { modules } from "../../comment-variables/groups.js";
 import {
   // commented directives
   USE_SERVER_LOGICS,
@@ -42,22 +42,16 @@ export const commentedDirectivesSet = new Set(commentedDirectives);
 
 /** @public */
 export const commentedDirectives_commentedModules = /** @type {const} */ ({
-  [USE_SERVER_LOGICS]: composedVariablesExclusives.serverLogicsModule.value,
-  [USE_CLIENT_LOGICS]: composedVariablesExclusives.clientLogicsModule.value,
-  [USE_AGNOSTIC_LOGICS]: composedVariablesExclusives.agnosticLogicsModule.value,
-  [USE_SERVER_COMPONENTS]:
-    composedVariablesExclusives.serverComponentsModule.value,
-  [USE_CLIENT_COMPONENTS]:
-    composedVariablesExclusives.clientComponentsModule.value,
-  [USE_AGNOSTIC_COMPONENTS]:
-    composedVariablesExclusives.agnosticComponentsModule.value,
-  [USE_SERVER_FUNCTIONS]:
-    composedVariablesExclusives.serverFunctionsModule.value,
-  [USE_CLIENT_CONTEXTS]: composedVariablesExclusives.clientContextsModule.value,
-  [USE_AGNOSTIC_CONDITIONS]:
-    composedVariablesExclusives.agnosticConditionsModule.value,
-  [USE_AGNOSTIC_STRATEGIES]:
-    composedVariablesExclusives.agnosticStrategiesModule.value,
+  [USE_SERVER_LOGICS]: modules.useServerLogics.value,
+  [USE_CLIENT_LOGICS]: modules.useClientLogics.value,
+  [USE_AGNOSTIC_LOGICS]: modules.useAgnosticLogics.value,
+  [USE_SERVER_COMPONENTS]: modules.useServerComponents.value,
+  [USE_CLIENT_COMPONENTS]: modules.useClientComponents.value,
+  [USE_AGNOSTIC_COMPONENTS]: modules.useAgnosticComponents.value,
+  [USE_SERVER_FUNCTIONS]: modules.useServerFunctions.value,
+  [USE_CLIENT_CONTEXTS]: modules.useClientContexts.value,
+  [USE_AGNOSTIC_CONDITIONS]: modules.useAgnosticConditions.value,
+  [USE_AGNOSTIC_STRATEGIES]: modules.useAgnosticStrategies.value,
 });
 
 /* commentedDirectives_tsExtensionsSets */

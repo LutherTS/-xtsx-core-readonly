@@ -135,9 +135,142 @@ export const resolvedConfigData = /** @type {const} */ ({
         "components": {
           "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#COMPONENTS",
           "value": "components"
+        },
+        "_Prime": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_PRIME",
+          "value": "Prime"
+        },
+        "_Lineal": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_LINEAL",
+          "value": "Lineal"
+        },
+        "_Special": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_SPECIAL",
+          "value": "Special"
+        },
+        "_Server": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_SERVER",
+          "value": "Server"
+        },
+        "_Client": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_CLIENT",
+          "value": "Client"
+        },
+        "_Agnostic": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_AGNOSTIC",
+          "value": "Agnostic"
+        },
+        "_Logics": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_LOGICS",
+          "value": "Logics"
+        },
+        "_Components": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_COMPONENTS",
+          "value": "Components"
+        },
+        "_Dynamics": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_DYNAMICS",
+          "value": "Dynamics"
+        },
+        "_Module": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_MODULE",
+          "value": "Module"
+        },
+        "_Concrete": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_CONCRETE",
+          "value": "Concrete"
+        },
+        "_Abstract": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_ABSTRACT",
+          "value": "Abstract"
+        },
+        "_Environment": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_ENVIRONMENT",
+          "value": "Environment"
         }
       },
-      "phrases": {},
+      "phrases": {
+        "serverLogicsShortName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERLOGICSSHORTNAME",
+          "value": "Server Logics"
+        },
+        "clientLogicsShortName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTLOGICSSHORTNAME",
+          "value": "Client Logics"
+        },
+        "agnosticLogicsShortName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICLOGICSSHORTNAME",
+          "value": "Agnostic Logics"
+        },
+        "serverComponentsShortName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERCOMPONENTSSHORTNAME",
+          "value": "Server Components"
+        },
+        "clientComponentsShortName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTCOMPONENTSSHORTNAME",
+          "value": "Client Components"
+        },
+        "agnosticComponentsShortName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICCOMPONENTSSHORTNAME",
+          "value": "Agnostic Components"
+        },
+        "serverFunctionsShortName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERFUNCTIONSSHORTNAME",
+          "value": "Server Functions"
+        },
+        "clientContextsShortName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTCONTEXTSSHORTNAME",
+          "value": "Client Contexts"
+        },
+        "agnosticConditionsShortName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICCONDITIONSSHORTNAME",
+          "value": "Agnostic Conditions"
+        },
+        "agnosticStrategiesShortName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICSTRATEGIESSHORTNAME",
+          "value": "Agnostic Strategies"
+        },
+        "serverLogicsLongName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERLOGICSLONGNAME",
+          "value": "Prime Server Logics"
+        },
+        "clientLogicsLongName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTLOGICSLONGNAME",
+          "value": "Prime Client Logics"
+        },
+        "agnosticLogicsLongName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICLOGICSLONGNAME",
+          "value": "Prime Agnostic Logics"
+        },
+        "serverComponentsLongName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERCOMPONENTSLONGNAME",
+          "value": "Lineal Server Components"
+        },
+        "clientComponentsLongName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTCOMPONENTSLONGNAME",
+          "value": "Lineal Client Components"
+        },
+        "agnosticComponentsLongName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICCOMPONENTSLONGNAME",
+          "value": "Lineal Agnostic Components"
+        },
+        "serverFunctionsLongName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERFUNCTIONSLONGNAME",
+          "value": "Special Server Functions"
+        },
+        "clientContextsLongName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTCONTEXTSLONGNAME",
+          "value": "Special Client Contexts"
+        },
+        "agnosticConditionsLongName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICCONDITIONSLONGNAME",
+          "value": "Special Agnostic Conditions"
+        },
+        "agnosticStrategiesLongName": {
+          "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICSTRATEGIESLONGNAME",
+          "value": "Special Agnostic Strategies"
+        }
+      },
       "runtimeVariables": {
         "commentedDirectives": {
           "useServerLogics": {
@@ -193,6 +326,48 @@ export const resolvedConfigData = /** @type {const} */ ({
           "useAgnostic": {
             "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVES#USEAGNOSTIC",
             "value": "use agnostic"
+          }
+        },
+        "modules": {
+          "useServerLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USESERVERLOGICS",
+            "value": "Prime Server Logics Module"
+          },
+          "useClientLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USECLIENTLOGICS",
+            "value": "Prime Client Logics Module"
+          },
+          "useAgnosticLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICLOGICS",
+            "value": "Prime Agnostic Logics Module"
+          },
+          "useServerComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USESERVERCOMPONENTS",
+            "value": "Lineal Server Components Module"
+          },
+          "useClientComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USECLIENTCOMPONENTS",
+            "value": "Lineal Client Components Module"
+          },
+          "useAgnosticComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICCOMPONENTS",
+            "value": "Lineal Agnostic Components Module"
+          },
+          "useServerFunctions": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USESERVERFUNCTIONS",
+            "value": "Special Server Functions Module"
+          },
+          "useClientContexts": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USECLIENTCONTEXTS",
+            "value": "Special Client Contexts Module"
+          },
+          "useAgnosticConditions": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICCONDITIONS",
+            "value": "Special Agnostic Conditions Module"
+          },
+          "useAgnosticStrategies": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICSTRATEGIES",
+            "value": "Special Agnostic Strategies Module"
           }
         },
         "rationales": {
@@ -598,154 +773,6 @@ export const resolvedConfigData = /** @type {const} */ ({
           }
         }
       },
-      "serverLogicsShortName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSHORTNAME",
-        "value": "Server Logics"
-      },
-      "serverLogicsLongName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSLONGNAME",
-        "value": "Prime Server Logics"
-      },
-      "serverLogicsModule": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSMODULE",
-        "value": "Prime Server Logics Module"
-      },
-      "clientLogicsShortName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSHORTNAME",
-        "value": "Client Logics"
-      },
-      "clientLogicsLongName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSLONGNAME",
-        "value": "Prime Client Logics"
-      },
-      "clientLogicsModule": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSMODULE",
-        "value": "Prime Client Logics Module"
-      },
-      "agnosticLogicsShortName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSHORTNAME",
-        "value": "Agnostic Logics"
-      },
-      "agnosticLogicsLongName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSLONGNAME",
-        "value": "Prime Agnostic Logics"
-      },
-      "agnosticLogicsModule": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSMODULE",
-        "value": "Prime Agnostic Logics Module"
-      },
-      "serverComponentsShortName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSSHORTNAME",
-        "value": "Server Components"
-      },
-      "serverComponentsLongName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSLONGNAME",
-        "value": "Lineal Server Components"
-      },
-      "serverComponentsModule": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSMODULE",
-        "value": "Lineal Server Components Module"
-      },
-      "clientComponentsShortName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSSHORTNAME",
-        "value": "Client Components"
-      },
-      "clientComponentsLongName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSLONGNAME",
-        "value": "Lineal Client Components"
-      },
-      "clientComponentsModule": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSMODULE",
-        "value": "Lineal Client Components Module"
-      },
-      "agnosticComponentsShortName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSSHORTNAME",
-        "value": "Agnostic Components"
-      },
-      "agnosticComponentsLongName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSLONGNAME",
-        "value": "Lineal Agnostic Components"
-      },
-      "agnosticComponentsModule": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSMODULE",
-        "value": "Lineal Agnostic Components Module"
-      },
-      "serverFunctionsShortName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSSHORTNAME",
-        "value": "Server Functions"
-      },
-      "serverFunctionsLongName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSLONGNAME",
-        "value": "Special Server Functions"
-      },
-      "serverFunctionsModule": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSMODULE",
-        "value": "Special Server Functions Module"
-      },
-      "clientContextsShortName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSSHORTNAME",
-        "value": "Client Contexts"
-      },
-      "clientContextsLongName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSLONGNAME",
-        "value": "Special Client Contexts"
-      },
-      "clientContextsModule": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSMODULE",
-        "value": "Special Client Contexts Module"
-      },
-      "agnosticConditionsShortName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSSHORTNAME",
-        "value": "Agnostic Conditions"
-      },
-      "agnosticConditionsLongName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSLONGNAME",
-        "value": "Special Agnostic Conditions"
-      },
-      "agnosticConditionsModule": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSMODULE",
-        "value": "Special Agnostic Conditions Module"
-      },
-      "agnosticStrategiesShortName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESSHORTNAME",
-        "value": "Agnostic Strategies"
-      },
-      "agnosticStrategiesLongName": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESLONGNAME",
-        "value": "Special Agnostic Strategies"
-      },
-      "agnosticStrategiesModule": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESMODULE",
-        "value": "Special Agnostic Strategies Module"
-      },
-      "_Prime": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_PRIME",
-        "value": "Prime"
-      },
-      "_Lineal": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_LINEAL",
-        "value": "Lineal"
-      },
-      "_Special": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_SPECIAL",
-        "value": "Special"
-      },
-      "_Module": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_MODULE",
-        "value": "Module"
-      },
-      "_Server": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_SERVER",
-        "value": "Server"
-      },
-      "_Client": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_CLIENT",
-        "value": "Client"
-      },
-      "_Agnostic": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_AGNOSTIC",
-        "value": "Agnostic"
-      },
       "_PrimeEnvironmentLogics": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_PRIMEENVIRONMENTLOGICS",
         "value": "Prime Environment Logics"
@@ -769,30 +796,6 @@ export const resolvedConfigData = /** @type {const} */ ({
       "_SpecialEnvironmentDynamicsModule": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_SPECIALENVIRONMENTDYNAMICSMODULE",
         "value": "Special Environment Dynamics Module"
-      },
-      "_Environment": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_ENVIRONMENT",
-        "value": "Environment"
-      },
-      "_Concrete": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_CONCRETE",
-        "value": "Concrete"
-      },
-      "_Abstract": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_ABSTRACT",
-        "value": "Abstract"
-      },
-      "_Logics": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_LOGICS",
-        "value": "Logics"
-      },
-      "_Components": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_COMPONENTS",
-        "value": "Components"
-      },
-      "_Dynamics": {
-        "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#_DYNAMICS",
-        "value": "Dynamics"
       },
       "canComposeOneAnother": {
         "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#CANCOMPOSEONEANOTHER",
