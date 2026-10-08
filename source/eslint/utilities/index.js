@@ -309,7 +309,6 @@ export const handleDissimilarExport = (
   );
 
   if (dissimilarExportRationale) {
-    // if (importingFileCommentedDirective !== importedFileCommentedDirective) {
     const data = {
       [dissimilarExportDataId]: dissimilarExportRationale,
     };

@@ -23,7 +23,7 @@ export type JsExtension = (typeof jsExtensions)[number];
 export type TsExtension = (typeof tsExtensions)[number];
 
 /** @public */
-export type CommentedDirective = (typeof commentedDirectives)[number]; // (Not in public use yet. I'll still need to update `comvar doc` for this. For types and for interfaces. But that will be in the far, far, future...) // DONE.
+export type CommentedDirective = (typeof commentedDirectives)[number];
 
 export type RuleMessageIds<T extends string = string> = T;
 
@@ -66,8 +66,10 @@ export type ImportRulesReport = (
 
 export type { SourceCode } from "eslint";
 
+/** @public */
 export type ReactDirective = (typeof reactDirectives)[number];
 
+/** @public */
 export type ReactDirectiveWithNull = ReactDirective | null;
 
 export type TsconfigResults = NonNullable<ReturnType<typeof getTsconfig>>;

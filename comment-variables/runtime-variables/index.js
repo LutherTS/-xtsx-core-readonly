@@ -1,16 +1,70 @@
 export const runtimeVariables = /** @type {const} */ ([
-  // // inputErrorMessages
-  // [
-  //   // Comment Variables key
-  //   "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#ERRORS#INPUT#MESSAGES#VARIATIONSDATACOULDNTPREZOD",
-  //   [
-  //     // item
-  //     "VARIATIONS_DATA_COULDNT_PRE_ZOD_MESSAGE",
-  //     // relative path
-  //     "source/comment-variables/items.js",
-  //   ],
-  //   // ...
-  // ],
+  // phrases
+  [
+    // Comment Variables key
+    "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#PHRASES#_INTHISCONTEXT",
+    [
+      // item
+      "IN_THIS_CONTEXT",
+      // relative path
+      "source/comment-variables/items.js",
+    ],
+    // ...
+  ],
+  // groupCommentedDirectives
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USESERVERLOGICS",
+    ["USE_SERVER_LOGICS", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USECLIENTLOGICS",
+    ["USE_CLIENT_LOGICS", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICLOGICS",
+    ["USE_AGNOSTIC_LOGICS", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USESERVERCOMPONENTS",
+    ["USE_SERVER_COMPONENTS", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USECLIENTCOMPONENTS",
+    ["USE_CLIENT_COMPONENTS", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICCOMPONENTS",
+    ["USE_AGNOSTIC_COMPONENTS", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USESERVERFUNCTIONS",
+    ["USE_SERVER_FUNCTIONS", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USECLIENTCONTEXTS",
+    ["USE_CLIENT_CONTEXTS", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICCONDITIONS",
+    ["USE_AGNOSTIC_CONDITIONS", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICSTRATEGIES",
+    ["USE_AGNOSTIC_STRATEGIES", "source/comment-variables/items.js"],
+  ],
+  // groupReactDirectives
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USESERVER",
+    ["USE_SERVER", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USECLIENT",
+    ["USE_CLIENT", "source/comment-variables/items.js"],
+  ],
+  [
+    "EN#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC",
+    ["USE_AGNOSTIC", "source/comment-variables/items.js"],
+  ],
 
   // ESLINT
   // pluginNames

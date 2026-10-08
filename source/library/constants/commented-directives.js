@@ -77,7 +77,6 @@ export const reactDirectives = /** @type {const} */ ([
   USE_CLIENT,
   USE_AGNOSTIC,
 ]);
-
 export const reactDirectivesSet = new Set(reactDirectives);
 
 /* commentedDirectives_reactDirectives */

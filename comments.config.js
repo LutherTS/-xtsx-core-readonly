@@ -67,27 +67,6 @@ const libraries = {
 
 const sharedVariables = undefined; // can be omitted
 
-// /* templateFunctions */
-
-// const templateFunctions = {
-//   [EN]: {
-//     // #DISSIMILAREXPORT#
-//     dissimilarExport: {
-//       beforeComposed: (/** @type {string} */ string) => {
-//         const parts = string.split("§");
-//         const partA = parts[0];
-//         const partB = parts[1];
-//         const partC = parts[2];
-
-//         return /** @type {const} */ (
-//           `$COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDB \`'${partA}'\` $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDC \`'${partB}'\` $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDD ${partC}s $COMMENT#EN#COMPOSEDVARIABLESEXCLUSIVES#DISSIMILAREXPORTMESSAGEIDE`
-//         );
-//       },
-//       afterComposed: (/** @type {string} */ string) => string,
-//     },
-//   },
-// }; // can be omitted
-
 /* templateFunctions */
 
 import { templateFunctions } from "./comment-variables/template-functions/index.js"; // can be omitted

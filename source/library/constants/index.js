@@ -9,7 +9,6 @@ export const jsExtensions = /** @type {const} */ ([
   ".mjsx",
   ".cjsx",
 ]);
-
 /** @public */
 export const jsExtensionsSet = new Set(jsExtensions);
 
@@ -21,7 +20,6 @@ export const tsOriginalExtensions = /** @type {const} */ ([
   ".mts",
   ".cts",
 ]);
-
 /** @public */
 export const tsOriginalExtensionsSet = new Set(tsOriginalExtensions);
 
@@ -31,7 +29,6 @@ export const tsReactExtensions = /** @type {const} */ ([
   ".mtsx",
   ".ctsx",
 ]);
-
 /** @public */
 export const tsReactExtensionsSet = new Set(tsReactExtensions);
 

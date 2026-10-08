@@ -70,3 +70,9 @@ export {
 } from "../eslint/utilities/index.js";
 
 export { commentVariablesData } from "../comment-variables/public.js";
+
+export type {
+  CommentedDirective,
+  ReactDirective,
+  ReactDirectiveWithNull,
+} from "../types/index.ts";
