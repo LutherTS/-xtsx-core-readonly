@@ -6,12 +6,12 @@ import type { TSESTree } from '@typescript-eslint/utils';
 
 declare const blockedImportMessageId: "blockedImportMessageId";
 
-declare type CommentedDirective = CommentedDirective_2;
-
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE */
-declare type CommentedDirective_2 = (typeof commentedDirectives)[number];
+export declare type CommentedDirective = (typeof commentedDirectives)[number];
 
-declare type CommentedDirective_3 = CommentedDirective_2;
+declare type CommentedDirective_2 = CommentedDirective;
+
+declare type CommentedDirective_3 = CommentedDirective;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES */
 export declare const commentedDirectives: readonly ["use server logics", "use client logics", "use agnostic logics", "use server components", "use client components", "use agnostic components", "use server functions", "use client contexts", "use agnostic conditions", "use agnostic strategies"];
@@ -372,6 +372,8 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC": "use agnostic";
             readonly "_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVE": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVEWITHNULL": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";
@@ -453,6 +455,8 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC": "use agnostic";
             readonly "_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVE": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVEWITHNULL": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";
@@ -624,7 +628,7 @@ export declare const jsExtensionsSet: Set<".cjs" | ".cjsx" | ".js" | ".jsx" | ".
 export declare const makeResolver: (tsconfigResults: TsconfigResults) => ResolverFactory;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE */
-export declare const makeSpecificViolationMessage: <T extends CommentedDirective, U extends CommentedDirective, V extends string>(importingFileCommentedDirective: T, importedFileCommentedDirective: U, cannotMessage: V) => `In this context, ${{
+export declare const makeSpecificViolationMessage: <T extends CommentedDirective_2, U extends CommentedDirective_2, V extends string>(importingFileCommentedDirective: T, importedFileCommentedDirective: U, cannotMessage: V) => `In this context, ${{
     readonly "use server logics": "Prime Server Logics Module";
     readonly "use client logics": "Prime Client Logics Module";
     readonly "use agnostic logics": "Prime Agnostic Logics Module";
@@ -651,7 +655,15 @@ export declare const makeSpecificViolationMessage: <T extends CommentedDirective
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#NODIRECTIVE */
 export declare const noDirective: null;
 
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVE */
+export declare type ReactDirective = (typeof reactDirectives)[number];
+
 declare const reactDirectiveFailedMessageId: "reactDirectiveFailedMessageId";
+
+declare const reactDirectives: readonly ["use server", "use client", "use agnostic"];
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVEWITHNULL */
+export declare type ReactDirectiveWithNull = ReactDirective | null;
 
 declare type ReportDescriptor<T extends string = string> = TSESLint.ReportDescriptor<RuleMessageIds<T>>;
 

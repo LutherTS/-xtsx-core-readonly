@@ -1705,6 +1705,14 @@ export declare const resolvedConfigData: {
             };
         };
         readonly sharedVariables: {
+            readonly words: {};
+            readonly phrases: {};
+            readonly wordsAndPhrases: {
+                readonly public: {
+                    readonly words: {};
+                    readonly phrases: {};
+                };
+            };
             readonly public: {
                 readonly commentedDirectives: {
                     readonly useServerLogics: {
@@ -1762,6 +1770,9 @@ export declare const resolvedConfigData: {
                         readonly value: "use agnostic";
                     };
                 };
+            };
+            readonly notRuntimeVariables: {
+                readonly public: {};
             };
         };
     };
@@ -1881,6 +1892,14 @@ export declare const resolvedConfigData: {
             readonly runtimeVariables: {};
         };
         readonly sharedVariables: {
+            readonly words: {};
+            readonly phrases: {};
+            readonly wordsAndPhrases: {
+                readonly public: {
+                    readonly words: {};
+                    readonly phrases: {};
+                };
+            };
             readonly public: {
                 readonly commentedDirectives: {
                     readonly useServerLogics: {
@@ -1938,6 +1957,9 @@ export declare const resolvedConfigData: {
                         readonly value: "use agnostic";
                     };
                 };
+            };
+            readonly notRuntimeVariables: {
+                readonly public: {};
             };
         };
     };

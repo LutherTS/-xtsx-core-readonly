@@ -24,7 +24,9 @@ export type ImportRulesRuleNameType = typeof importRulesRuleName;
 export type ReportDescriptor<T extends string = string> = TSESLint.ReportDescriptor<RuleMessageIds<T>>;
 export type ImportRulesReport = (descriptor: ReportDescriptor<ImportRulesMessageId>) => void;
 export type { SourceCode } from "eslint";
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVE */
 export type ReactDirective = (typeof reactDirectives)[number];
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVEWITHNULL */
 export type ReactDirectiveWithNull = ReactDirective | null;
 export type TsconfigResults = NonNullable<ReturnType<typeof getTsconfig>>;
 export type ImportDeclaration = TSESTree.ImportDeclaration;
