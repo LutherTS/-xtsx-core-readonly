@@ -1,4 +1,4 @@
-import { composedVariablesExclusives } from "../../../comment-variables/index.js";
+import { rationales } from "../../../comment-variables/groups.js";
 import {
   // commented directives
   USE_SERVER_LOGICS,
@@ -18,15 +18,15 @@ import { makeSpecificViolationMessage } from "../../utilities/index.js";
 /* valid */
 
 export const agnosticComponentsCanAgnosticLogics =
-  composedVariablesExclusives.agnosticComponentsAgnosticLogics.value;
+  rationales.agnosticComponentsAgnosticLogics.value;
 export const agnosticComponentsCanClientComponents =
-  composedVariablesExclusives.agnosticComponentsClientComponents.value;
+  rationales.agnosticComponentsClientComponents.value;
 export const agnosticComponentsCanAgnosticComponents =
-  composedVariablesExclusives.agnosticComponentsAgnosticComponents.value;
+  rationales.agnosticComponentsAgnosticComponents.value;
 export const agnosticComponentsCanServerFunctions =
-  composedVariablesExclusives.agnosticComponentsServerFunctions.value;
+  rationales.agnosticComponentsServerFunctions.value;
 export const agnosticComponentsCanClientContexts =
-  composedVariablesExclusives.agnosticComponentsClientContexts.value;
+  rationales.agnosticComponentsClientContexts.value;
 
 export const agnosticComponentsValidImports_validRationales =
   /** @type {const} */ ({
@@ -40,15 +40,15 @@ export const agnosticComponentsValidImports_validRationales =
 /* invalid */
 
 export const agnosticComponentsCannotServerLogics =
-  composedVariablesExclusives.agnosticComponentsServerLogics.value;
+  rationales.agnosticComponentsServerLogics.value;
 export const agnosticComponentsCannotClientLogics =
-  composedVariablesExclusives.agnosticComponentsClientLogics.value;
+  rationales.agnosticComponentsClientLogics.value;
 export const agnosticComponentsCannotServerComponents =
-  composedVariablesExclusives.agnosticComponentsServerComponents.value;
+  rationales.agnosticComponentsServerComponents.value;
 export const agnosticComponentsCannotAgnosticConditions =
-  composedVariablesExclusives.agnosticComponentsAgnosticConditions.value;
+  rationales.agnosticComponentsAgnosticConditions.value;
 export const agnosticComponentsCannotAgnosticStrategies =
-  composedVariablesExclusives.agnosticComponentsAgnosticStrategies.value;
+  rationales.agnosticComponentsAgnosticStrategies.value;
 
 export const agnosticComponentsInvalidImports_invalidRationales =
   /** @type {const} */ ({

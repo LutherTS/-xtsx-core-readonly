@@ -1,4 +1,4 @@
-import { composedVariablesExclusives } from "../../../comment-variables/index.js";
+import { rationales } from "../../../comment-variables/groups.js";
 import {
   // commented directives
   USE_SERVER_LOGICS,
@@ -18,19 +18,19 @@ import { makeSpecificViolationMessage } from "../../utilities/index.js";
 /* valid */
 
 export const clientComponentsCanClientLogics =
-  composedVariablesExclusives.clientComponentsClientLogics.value;
+  rationales.clientComponentsClientLogics.value;
 export const clientComponentsCanAgnosticLogics =
-  composedVariablesExclusives.clientComponentsAgnosticLogics.value;
+  rationales.clientComponentsAgnosticLogics.value;
 export const clientComponentsCanClientComponents =
-  composedVariablesExclusives.clientComponentsClientComponents.value;
+  rationales.clientComponentsClientComponents.value;
 export const clientComponentsCanAgnosticComponents =
-  composedVariablesExclusives.clientComponentsAgnosticComponents.value;
+  rationales.clientComponentsAgnosticComponents.value;
 export const clientComponentsCanServerFunctions =
-  composedVariablesExclusives.clientComponentsServerFunctions.value;
+  rationales.clientComponentsServerFunctions.value;
 export const clientComponentsCanClientContexts =
-  composedVariablesExclusives.clientComponentsClientContexts.value;
+  rationales.clientComponentsClientContexts.value;
 export const clientComponentsCanAgnosticConditions =
-  composedVariablesExclusives.clientComponentsAgnosticConditions.value;
+  rationales.clientComponentsAgnosticConditions.value;
 
 export const clientComponentsValidImports_validRationales =
   /** @type {const} */ ({
@@ -46,11 +46,11 @@ export const clientComponentsValidImports_validRationales =
 /* invalid */
 
 export const clientComponentsCannotServerLogics =
-  composedVariablesExclusives.clientComponentsServerLogics.value;
+  rationales.clientComponentsServerLogics.value;
 export const clientComponentsCannotServerComponents =
-  composedVariablesExclusives.clientComponentsServerComponents.value;
+  rationales.clientComponentsServerComponents.value;
 export const clientComponentsCannotAgnosticStrategies =
-  composedVariablesExclusives.clientComponentsAgnosticStrategies.value;
+  rationales.clientComponentsAgnosticStrategies.value;
 
 export const clientComponentsInvalidImports_invalidRationales =
   /** @type {const} */ ({
