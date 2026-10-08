@@ -54,6 +54,48 @@ export declare const groupReactDirectives: {
         readonly value: "use agnostic";
     };
 };
+export declare const modules: {
+    readonly useServerLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USESERVERLOGICS";
+        readonly value: "Prime Server Logics Module";
+    };
+    readonly useClientLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USECLIENTLOGICS";
+        readonly value: "Prime Client Logics Module";
+    };
+    readonly useAgnosticLogics: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICLOGICS";
+        readonly value: "Prime Agnostic Logics Module";
+    };
+    readonly useServerComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USESERVERCOMPONENTS";
+        readonly value: "Lineal Server Components Module";
+    };
+    readonly useClientComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USECLIENTCOMPONENTS";
+        readonly value: "Lineal Client Components Module";
+    };
+    readonly useAgnosticComponents: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICCOMPONENTS";
+        readonly value: "Lineal Agnostic Components Module";
+    };
+    readonly useServerFunctions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USESERVERFUNCTIONS";
+        readonly value: "Special Server Functions Module";
+    };
+    readonly useClientContexts: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USECLIENTCONTEXTS";
+        readonly value: "Special Client Contexts Module";
+    };
+    readonly useAgnosticConditions: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICCONDITIONS";
+        readonly value: "Special Agnostic Conditions Module";
+    };
+    readonly useAgnosticStrategies: {
+        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICSTRATEGIES";
+        readonly value: "Special Agnostic Strategies Module";
+    };
+};
 export declare const rationales: {
     readonly serverLogicsServerLogics: {
         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#RATIONALES#SERVERLOGICSSERVERLOGICS";

@@ -135,8 +135,141 @@ export declare const resolvedConfigData: {
                     readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#COMPONENTS";
                     readonly value: "components";
                 };
+                readonly _Prime: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_PRIME";
+                    readonly value: "Prime";
+                };
+                readonly _Lineal: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_LINEAL";
+                    readonly value: "Lineal";
+                };
+                readonly _Special: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_SPECIAL";
+                    readonly value: "Special";
+                };
+                readonly _Server: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_SERVER";
+                    readonly value: "Server";
+                };
+                readonly _Client: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_CLIENT";
+                    readonly value: "Client";
+                };
+                readonly _Agnostic: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_AGNOSTIC";
+                    readonly value: "Agnostic";
+                };
+                readonly _Logics: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_LOGICS";
+                    readonly value: "Logics";
+                };
+                readonly _Components: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_COMPONENTS";
+                    readonly value: "Components";
+                };
+                readonly _Dynamics: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_DYNAMICS";
+                    readonly value: "Dynamics";
+                };
+                readonly _Module: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_MODULE";
+                    readonly value: "Module";
+                };
+                readonly _Concrete: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_CONCRETE";
+                    readonly value: "Concrete";
+                };
+                readonly _Abstract: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_ABSTRACT";
+                    readonly value: "Abstract";
+                };
+                readonly _Environment: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#WORDS#_ENVIRONMENT";
+                    readonly value: "Environment";
+                };
             };
-            readonly phrases: {};
+            readonly phrases: {
+                readonly serverLogicsShortName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERLOGICSSHORTNAME";
+                    readonly value: "Server Logics";
+                };
+                readonly clientLogicsShortName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTLOGICSSHORTNAME";
+                    readonly value: "Client Logics";
+                };
+                readonly agnosticLogicsShortName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICLOGICSSHORTNAME";
+                    readonly value: "Agnostic Logics";
+                };
+                readonly serverComponentsShortName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERCOMPONENTSSHORTNAME";
+                    readonly value: "Server Components";
+                };
+                readonly clientComponentsShortName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTCOMPONENTSSHORTNAME";
+                    readonly value: "Client Components";
+                };
+                readonly agnosticComponentsShortName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICCOMPONENTSSHORTNAME";
+                    readonly value: "Agnostic Components";
+                };
+                readonly serverFunctionsShortName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERFUNCTIONSSHORTNAME";
+                    readonly value: "Server Functions";
+                };
+                readonly clientContextsShortName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTCONTEXTSSHORTNAME";
+                    readonly value: "Client Contexts";
+                };
+                readonly agnosticConditionsShortName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICCONDITIONSSHORTNAME";
+                    readonly value: "Agnostic Conditions";
+                };
+                readonly agnosticStrategiesShortName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICSTRATEGIESSHORTNAME";
+                    readonly value: "Agnostic Strategies";
+                };
+                readonly serverLogicsLongName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERLOGICSLONGNAME";
+                    readonly value: "Prime Server Logics";
+                };
+                readonly clientLogicsLongName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTLOGICSLONGNAME";
+                    readonly value: "Prime Client Logics";
+                };
+                readonly agnosticLogicsLongName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICLOGICSLONGNAME";
+                    readonly value: "Prime Agnostic Logics";
+                };
+                readonly serverComponentsLongName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERCOMPONENTSLONGNAME";
+                    readonly value: "Lineal Server Components";
+                };
+                readonly clientComponentsLongName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTCOMPONENTSLONGNAME";
+                    readonly value: "Lineal Client Components";
+                };
+                readonly agnosticComponentsLongName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICCOMPONENTSLONGNAME";
+                    readonly value: "Lineal Agnostic Components";
+                };
+                readonly serverFunctionsLongName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#SERVERFUNCTIONSLONGNAME";
+                    readonly value: "Special Server Functions";
+                };
+                readonly clientContextsLongName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#CLIENTCONTEXTSLONGNAME";
+                    readonly value: "Special Client Contexts";
+                };
+                readonly agnosticConditionsLongName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICCONDITIONSLONGNAME";
+                    readonly value: "Special Agnostic Conditions";
+                };
+                readonly agnosticStrategiesLongName: {
+                    readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#PHRASES#AGNOSTICSTRATEGIESLONGNAME";
+                    readonly value: "Special Agnostic Strategies";
+                };
+            };
             readonly runtimeVariables: {
                 readonly commentedDirectives: {
                     readonly useServerLogics: {
@@ -192,6 +325,48 @@ export declare const resolvedConfigData: {
                     readonly useAgnostic: {
                         readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#REACTDIRECTIVES#USEAGNOSTIC";
                         readonly value: "use agnostic";
+                    };
+                };
+                readonly modules: {
+                    readonly useServerLogics: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USESERVERLOGICS";
+                        readonly value: "Prime Server Logics Module";
+                    };
+                    readonly useClientLogics: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USECLIENTLOGICS";
+                        readonly value: "Prime Client Logics Module";
+                    };
+                    readonly useAgnosticLogics: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICLOGICS";
+                        readonly value: "Prime Agnostic Logics Module";
+                    };
+                    readonly useServerComponents: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USESERVERCOMPONENTS";
+                        readonly value: "Lineal Server Components Module";
+                    };
+                    readonly useClientComponents: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USECLIENTCOMPONENTS";
+                        readonly value: "Lineal Client Components Module";
+                    };
+                    readonly useAgnosticComponents: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICCOMPONENTS";
+                        readonly value: "Lineal Agnostic Components Module";
+                    };
+                    readonly useServerFunctions: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USESERVERFUNCTIONS";
+                        readonly value: "Special Server Functions Module";
+                    };
+                    readonly useClientContexts: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USECLIENTCONTEXTS";
+                        readonly value: "Special Client Contexts Module";
+                    };
+                    readonly useAgnosticConditions: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICCONDITIONS";
+                        readonly value: "Special Agnostic Conditions Module";
+                    };
+                    readonly useAgnosticStrategies: {
+                        readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#MODULES#USEAGNOSTICSTRATEGIES";
+                        readonly value: "Special Agnostic Strategies Module";
                     };
                 };
                 readonly rationales: {
@@ -597,154 +772,6 @@ export declare const resolvedConfigData: {
                     };
                 };
             };
-            readonly serverLogicsShortName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSSHORTNAME";
-                readonly value: "Server Logics";
-            };
-            readonly serverLogicsLongName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSLONGNAME";
-                readonly value: "Prime Server Logics";
-            };
-            readonly serverLogicsModule: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERLOGICSMODULE";
-                readonly value: "Prime Server Logics Module";
-            };
-            readonly clientLogicsShortName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSSHORTNAME";
-                readonly value: "Client Logics";
-            };
-            readonly clientLogicsLongName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSLONGNAME";
-                readonly value: "Prime Client Logics";
-            };
-            readonly clientLogicsModule: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTLOGICSMODULE";
-                readonly value: "Prime Client Logics Module";
-            };
-            readonly agnosticLogicsShortName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSSHORTNAME";
-                readonly value: "Agnostic Logics";
-            };
-            readonly agnosticLogicsLongName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSLONGNAME";
-                readonly value: "Prime Agnostic Logics";
-            };
-            readonly agnosticLogicsModule: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICLOGICSMODULE";
-                readonly value: "Prime Agnostic Logics Module";
-            };
-            readonly serverComponentsShortName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSSHORTNAME";
-                readonly value: "Server Components";
-            };
-            readonly serverComponentsLongName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSLONGNAME";
-                readonly value: "Lineal Server Components";
-            };
-            readonly serverComponentsModule: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERCOMPONENTSMODULE";
-                readonly value: "Lineal Server Components Module";
-            };
-            readonly clientComponentsShortName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSSHORTNAME";
-                readonly value: "Client Components";
-            };
-            readonly clientComponentsLongName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSLONGNAME";
-                readonly value: "Lineal Client Components";
-            };
-            readonly clientComponentsModule: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCOMPONENTSMODULE";
-                readonly value: "Lineal Client Components Module";
-            };
-            readonly agnosticComponentsShortName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSSHORTNAME";
-                readonly value: "Agnostic Components";
-            };
-            readonly agnosticComponentsLongName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSLONGNAME";
-                readonly value: "Lineal Agnostic Components";
-            };
-            readonly agnosticComponentsModule: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCOMPONENTSMODULE";
-                readonly value: "Lineal Agnostic Components Module";
-            };
-            readonly serverFunctionsShortName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSSHORTNAME";
-                readonly value: "Server Functions";
-            };
-            readonly serverFunctionsLongName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSLONGNAME";
-                readonly value: "Special Server Functions";
-            };
-            readonly serverFunctionsModule: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#SERVERFUNCTIONSMODULE";
-                readonly value: "Special Server Functions Module";
-            };
-            readonly clientContextsShortName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSSHORTNAME";
-                readonly value: "Client Contexts";
-            };
-            readonly clientContextsLongName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSLONGNAME";
-                readonly value: "Special Client Contexts";
-            };
-            readonly clientContextsModule: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CLIENTCONTEXTSMODULE";
-                readonly value: "Special Client Contexts Module";
-            };
-            readonly agnosticConditionsShortName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSSHORTNAME";
-                readonly value: "Agnostic Conditions";
-            };
-            readonly agnosticConditionsLongName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSLONGNAME";
-                readonly value: "Special Agnostic Conditions";
-            };
-            readonly agnosticConditionsModule: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICCONDITIONSMODULE";
-                readonly value: "Special Agnostic Conditions Module";
-            };
-            readonly agnosticStrategiesShortName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESSHORTNAME";
-                readonly value: "Agnostic Strategies";
-            };
-            readonly agnosticStrategiesLongName: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESLONGNAME";
-                readonly value: "Special Agnostic Strategies";
-            };
-            readonly agnosticStrategiesModule: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#AGNOSTICSTRATEGIESMODULE";
-                readonly value: "Special Agnostic Strategies Module";
-            };
-            readonly _Prime: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_PRIME";
-                readonly value: "Prime";
-            };
-            readonly _Lineal: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_LINEAL";
-                readonly value: "Lineal";
-            };
-            readonly _Special: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_SPECIAL";
-                readonly value: "Special";
-            };
-            readonly _Module: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_MODULE";
-                readonly value: "Module";
-            };
-            readonly _Server: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_SERVER";
-                readonly value: "Server";
-            };
-            readonly _Client: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_CLIENT";
-                readonly value: "Client";
-            };
-            readonly _Agnostic: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_AGNOSTIC";
-                readonly value: "Agnostic";
-            };
             readonly _PrimeEnvironmentLogics: {
                 readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_PRIMEENVIRONMENTLOGICS";
                 readonly value: "Prime Environment Logics";
@@ -768,30 +795,6 @@ export declare const resolvedConfigData: {
             readonly _SpecialEnvironmentDynamicsModule: {
                 readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_SPECIALENVIRONMENTDYNAMICSMODULE";
                 readonly value: "Special Environment Dynamics Module";
-            };
-            readonly _Environment: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_ENVIRONMENT";
-                readonly value: "Environment";
-            };
-            readonly _Concrete: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_CONCRETE";
-                readonly value: "Concrete";
-            };
-            readonly _Abstract: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_ABSTRACT";
-                readonly value: "Abstract";
-            };
-            readonly _Logics: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_LOGICS";
-                readonly value: "Logics";
-            };
-            readonly _Components: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_COMPONENTS";
-                readonly value: "Components";
-            };
-            readonly _Dynamics: {
-                readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#_DYNAMICS";
-                readonly value: "Dynamics";
             };
             readonly canComposeOneAnother: {
                 readonly key: "EN#COMPOSEDVARIABLESEXCLUSIVES#CANCOMPOSEONEANOTHER";
