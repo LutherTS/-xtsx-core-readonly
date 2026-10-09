@@ -23,13 +23,13 @@ export const frData = /** @type {const} */ ({
               },
               configs: {
                 dfaReadonly:
-                  "La config ESLint qui applique les règles d'import de l'Architecture à priorité directive (DFA) à travers votre projet. Ajoutez-la au tableau de configs de votre flat config ESLint en tant qu'élément additionnel en destructurant son object `{ ...dfaReadonlyConfig }`, puis adaptez les clés de l'objet destructuré comme bon vous semble. (Les exports `dfaReadonlyPluginName` et `importRulesRuleName` sont là pour vous aider.)" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY / core: $COMMENT#FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY */,
+                  "La config ESLint qui applique les règles d'import de l'$COMMENT#FR#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE (DFA) à travers votre projet. Ajoutez-la au tableau de configs de votre flat config ESLint en tant qu'élément additionnel en destructurant son object `{ ...dfaReadonlyConfig }`, puis adaptez les clés de l'objet destructuré comme bon vous semble. (Les exports `dfaReadonlyPluginName` et `importRulesRuleName` sont là pour vous aider.)" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY / core: $COMMENT#FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY */,
               },
               _theRulesAre:
                 "Les règles sont" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE / core: $COMMENT#FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE */,
               rules: {
                 importRules:
-                  "Applique les règles d'import de l'Architecture à priorité directive en se basant sur la directive commentée du fichier qui importe et sur les directives commentées des fichiers qu'il importe et/ou ré-exporte." /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES / core: $COMMENT#FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES */,
+                  "Applique les règles d'import de l'$COMMENT#FR#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE en se basant sur la directive commentée du fichier qui importe et sur les directives commentées des fichiers qu'il importe et/ou ré-exporte." /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES / core: $COMMENT#FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES */,
               },
               _theMessagesAre:
                 "Les messages sont" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE / core: $COMMENT#FR#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE */,
@@ -83,12 +83,18 @@ export const frData = /** @type {const} */ ({
 
   sharedVariables: {
     words: {},
-    phrases: {},
+    phrases: {
+      directiveFirstArchitecture:
+        "Architecture à priorité directive" /* variations: $COMMENT#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE / core: $COMMENT#FR#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE */,
+    },
 
     wordsAndPhrases: {
       public: {
         words: {},
-        phrases: {},
+        phrases: {
+          directiveFirstArchitecture:
+            "FR#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE" /* variations: $COMMENT#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#DIRECTIVEFIRSTARCHITECTURE / core: $COMMENT#FR#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#DIRECTIVEFIRSTARCHITECTURE */,
+        },
       },
     },
 
@@ -133,4 +139,6 @@ export const frData = /** @type {const} */ ({
 
 /* manual composedVariablesExclusives */
 
-export const frComposedVariablesExclusives = /** @type {const} */ ([]);
+export const frComposedVariablesExclusives = /** @type {const} */ ([
+  "FR#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE",
+]);

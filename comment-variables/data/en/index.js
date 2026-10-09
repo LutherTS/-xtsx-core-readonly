@@ -29,13 +29,13 @@ export const enData = /** @type {const} */ ({
               },
               configs: {
                 dfaReadonly:
-                  "The ESLint config that applies Directive-First Architecture (DFA) import rules across your project. Add it to your ESLint flat config's array of configs as an added element through object destructuration `{ ...dfaReadonlyConfig }`, then adapt the destructured object's keys as you see fit. (Exported members `dfaReadonlyPluginName` and `importRulesRuleName` are your friends.)" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY */,
+                  "The ESLint config that applies $COMMENT#EN#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE (DFA) import rules across your project. Add it to your ESLint flat config's array of configs as an added element through object destructuration `{ ...dfaReadonlyConfig }`, then adapt the destructured object's keys as you see fit. (Exported members `dfaReadonlyPluginName` and `importRulesRuleName` are your friends.)" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#CONFIGS#DFAREADONLY */,
               },
               _theRulesAre:
                 "The rules are" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THERULESARE */,
               rules: {
                 importRules:
-                  "Enforces DFA (Directive-First Architecture) import rules based on the importing file's commented directive and on that of the files it imports and/or re-exports." /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES */,
+                  "Enforces DFA ($COMMENT#EN#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE) import rules based on the importing file's commented directive and on that of the files it imports and/or re-exports." /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#RULES#IMPORTRULES */,
               },
               _theMessagesAre:
                 "The messages are" /* variations: $COMMENT#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE / core: $COMMENT#EN#TSDOC#SRC#ESLINT#PUBLIC#CONSTS#DESCRIPTIONS#_THEMESSAGESARE */,
@@ -627,12 +627,18 @@ export const enData = /** @type {const} */ ({
 
   sharedVariables: {
     words: {},
-    phrases: {},
+    phrases: {
+      directiveFirstArchitecture:
+        "Directive-First Architecture" /* variations: $COMMENT#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE / core: $COMMENT#EN#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE */,
+    },
 
     wordsAndPhrases: {
       public: {
         words: {},
-        phrases: {},
+        phrases: {
+          directiveFirstArchitecture:
+            "EN#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE" /* variations: $COMMENT#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#DIRECTIVEFIRSTARCHITECTURE / core: $COMMENT#EN#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#DIRECTIVEFIRSTARCHITECTURE */,
+        },
       },
     },
 
@@ -678,6 +684,7 @@ export const enData = /** @type {const} */ ({
 /* manual composedVariablesExclusives */
 
 export const enComposedVariablesExclusives = /** @type {const} */ ([
+  "EN#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE",
   "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USESERVERLOGICS",
   "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USECLIENTLOGICS",
   "EN#SHAREDVARIABLES#PUBLIC#COMMENTEDDIRECTIVES#USEAGNOSTICLOGICS",

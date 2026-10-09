@@ -1707,11 +1707,21 @@ export const resolvedConfigData = /** @type {const} */ ({
     },
     "sharedVariables": {
       "words": {},
-      "phrases": {},
+      "phrases": {
+        "directiveFirstArchitecture": {
+          "key": "EN#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE",
+          "value": "Directive-First Architecture"
+        }
+      },
       "wordsAndPhrases": {
         "public": {
           "words": {},
-          "phrases": {}
+          "phrases": {
+            "directiveFirstArchitecture": {
+              "key": "EN#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#DIRECTIVEFIRSTARCHITECTURE",
+              "value": "Directive-First Architecture"
+            }
+          }
         }
       },
       "public": {
@@ -1894,11 +1904,21 @@ export const resolvedConfigData = /** @type {const} */ ({
     },
     "sharedVariables": {
       "words": {},
-      "phrases": {},
+      "phrases": {
+        "directiveFirstArchitecture": {
+          "key": "FR#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE",
+          "value": "Architecture à priorité directive"
+        }
+      },
       "wordsAndPhrases": {
         "public": {
           "words": {},
-          "phrases": {}
+          "phrases": {
+            "directiveFirstArchitecture": {
+              "key": "FR#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#DIRECTIVEFIRSTARCHITECTURE",
+              "value": "Architecture à priorité directive"
+            }
+          }
         }
       },
       "public": {
