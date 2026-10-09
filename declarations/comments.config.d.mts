@@ -1706,11 +1706,21 @@ export declare const resolvedConfigData: {
         };
         readonly sharedVariables: {
             readonly words: {};
-            readonly phrases: {};
+            readonly phrases: {
+                readonly directiveFirstArchitecture: {
+                    readonly key: "EN#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE";
+                    readonly value: "Directive-First Architecture";
+                };
+            };
             readonly wordsAndPhrases: {
                 readonly public: {
                     readonly words: {};
-                    readonly phrases: {};
+                    readonly phrases: {
+                        readonly directiveFirstArchitecture: {
+                            readonly key: "EN#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#DIRECTIVEFIRSTARCHITECTURE";
+                            readonly value: "Directive-First Architecture";
+                        };
+                    };
                 };
             };
             readonly public: {
@@ -1893,11 +1903,21 @@ export declare const resolvedConfigData: {
         };
         readonly sharedVariables: {
             readonly words: {};
-            readonly phrases: {};
+            readonly phrases: {
+                readonly directiveFirstArchitecture: {
+                    readonly key: "FR#SHAREDVARIABLES#PHRASES#DIRECTIVEFIRSTARCHITECTURE";
+                    readonly value: "Architecture à priorité directive";
+                };
+            };
             readonly wordsAndPhrases: {
                 readonly public: {
                     readonly words: {};
-                    readonly phrases: {};
+                    readonly phrases: {
+                        readonly directiveFirstArchitecture: {
+                            readonly key: "FR#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#DIRECTIVEFIRSTARCHITECTURE";
+                            readonly value: "Architecture à priorité directive";
+                        };
+                    };
                 };
             };
             readonly public: {
