@@ -372,6 +372,7 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC": "use agnostic";
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#WORDSANDPHRASES#PUBLIC#PHRASES#DIRECTIVEFIRSTARCHITECTURE": "Directive-First Architecture";
             readonly "_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#TSEXTENSION": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVEWITHNULL": "";
@@ -456,6 +457,7 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USECLIENT": "use client";
             readonly "_XTSX_CORE_READONLY#SHAREDVARIABLES#PUBLIC#REACTDIRECTIVES#USEAGNOSTIC": "use agnostic";
             readonly "_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#TSEXTENSION": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVEWITHNULL": "";
@@ -578,7 +580,7 @@ export declare const getTsExtensionFromFilename: (filename: string) => {
     readonly success: false;
 } | {
     readonly success: true;
-    readonly tsExtension: TsExtension;
+    readonly tsExtension: TsExtension_2;
 };
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#HANDLEDISSIMILAREXPORT */
@@ -689,9 +691,10 @@ declare type TsconfigResults = TsconfigResults_2;
 
 declare type TsconfigResults_2 = NonNullable<ReturnType<typeof getTsconfig>>;
 
-declare type TsExtension = TsExtension_2;
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#TSEXTENSION */
+export declare type TsExtension = (typeof tsExtensions)[number];
 
-declare type TsExtension_2 = (typeof tsExtensions)[number];
+declare type TsExtension_2 = TsExtension;
 
 declare const tsExtensionFailedMessageId: "tsExtensionFailedMessageId";
 
@@ -753,7 +756,7 @@ export declare const USE_SERVER_FUNCTIONS: "use server functions";
 export declare const USE_SERVER_LOGICS: "use server logics";
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVE */
-export declare const validateCommentedDirective: (commentedDirective: CommentedDirective_3, sourceCode: SourceCode, tsExtension: TsExtension, report: ImportRulesReport, loc: SourceLocation) => {
+export declare const validateCommentedDirective: (commentedDirective: CommentedDirective_3, sourceCode: SourceCode, tsExtension: TsExtension_2, report: ImportRulesReport, loc: SourceLocation) => {
     readonly success: false;
 } | {
     readonly success: true;

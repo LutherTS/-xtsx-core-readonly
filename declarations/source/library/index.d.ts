@@ -8,4 +8,4 @@ export { commentedDirectives_allowedImports, commentedDirectives_blockedImports,
 export { makeSpecificViolationMessage } from "./utilities/index.js";
 export { getTsExtensionFromFilename, getCommentedDirectiveFromSourceCode, getReactDirectiveFromSourceCode, validateCommentedDirective, makeResolver, handleDissimilarExport, } from "../eslint/utilities/index.js";
 export { commentVariablesData } from "../comment-variables/public.js";
-export type { CommentedDirective, ReactDirective, ReactDirectiveWithNull, } from "../types/index.ts";
+export type { TsExtension, CommentedDirective, ReactDirective, ReactDirectiveWithNull, } from "../types/index.ts";

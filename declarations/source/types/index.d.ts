@@ -7,6 +7,7 @@ import type { tsExtensionFailedMessageId, reactDirectiveFailedMessageId, blocked
 import type { importRulesDescription } from "../eslint/constants/descriptions/rules/index.js";
 import type { importRulesRuleName } from "../eslint/rules/import-rules.js";
 export type JsExtension = (typeof jsExtensions)[number];
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#TSEXTENSION */
 export type TsExtension = (typeof tsExtensions)[number];
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE */
 export type CommentedDirective = (typeof commentedDirectives)[number];
