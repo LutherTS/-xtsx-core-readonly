@@ -20,6 +20,7 @@ import type { importRulesRuleName } from "../eslint/rules/import-rules.js";
 
 export type JsExtension = (typeof jsExtensions)[number];
 
+/** @public */
 export type TsExtension = (typeof tsExtensions)[number];
 
 /** @public */

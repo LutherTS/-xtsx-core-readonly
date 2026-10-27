@@ -72,6 +72,7 @@ export {
 export { commentVariablesData } from "../comment-variables/public.js";
 
 export type {
+  TsExtension,
   CommentedDirective,
   ReactDirective,
   ReactDirectiveWithNull,
