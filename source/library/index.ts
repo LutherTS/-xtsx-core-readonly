@@ -76,4 +76,5 @@ export type {
   CommentedDirective,
   ReactDirective,
   ReactDirectiveWithNull,
+  CommentedModule,
 } from "../types/index.ts";

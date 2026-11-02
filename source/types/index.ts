@@ -5,6 +5,7 @@ import type { RuleTester, Linter, ESLint } from "eslint";
 import type { jsExtensions, tsExtensions } from "../library/constants/index.js";
 import type {
   commentedDirectives,
+  commentedDirectives_commentedModules,
   reactDirectives,
 } from "../library/constants/commented-directives.js";
 
@@ -94,3 +95,7 @@ export type InvalidTestCase = RuleTester.InvalidTestCase;
 export type Plugin = ESLint.Plugin;
 
 export type Config = Linter.Config;
+
+/** @public */
+export type CommentedModule =
+  (typeof commentedDirectives_commentedModules)[keyof typeof commentedDirectives_commentedModules];
