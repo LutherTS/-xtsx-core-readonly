@@ -41,6 +41,7 @@ export declare const resolvedPublicData: {
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVEWITHNULL": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDMODULE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";
@@ -126,6 +127,7 @@ export declare const resolvedPublicData: {
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVEWITHNULL": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDMODULE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";

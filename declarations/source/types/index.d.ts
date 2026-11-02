@@ -2,7 +2,7 @@ import type { TSESLint, TSESTree } from "@typescript-eslint/utils";
 import type { getTsconfig } from "get-tsconfig";
 import type { RuleTester, Linter, ESLint } from "eslint";
 import type { jsExtensions, tsExtensions } from "../library/constants/index.js";
-import type { commentedDirectives, reactDirectives } from "../library/constants/commented-directives.js";
+import type { commentedDirectives, commentedDirectives_commentedModules, reactDirectives } from "../library/constants/commented-directives.js";
 import type { tsExtensionFailedMessageId, reactDirectiveFailedMessageId, blockedImportMessageId, dissimilarExportMessageId } from "../eslint/constants/ids/messages/index.js";
 import type { importRulesDescription } from "../eslint/constants/descriptions/rules/index.js";
 import type { importRulesRuleName } from "../eslint/rules/import-rules.js";
@@ -40,3 +40,5 @@ export type ValidTestCase = RuleTester.ValidTestCase;
 export type InvalidTestCase = RuleTester.InvalidTestCase;
 export type Plugin = ESLint.Plugin;
 export type Config = Linter.Config;
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDMODULE */
+export type CommentedModule = (typeof commentedDirectives_commentedModules)[keyof typeof commentedDirectives_commentedModules];

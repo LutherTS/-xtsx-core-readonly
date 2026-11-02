@@ -333,6 +333,9 @@ export declare const commentedDirectives_tsExtensionsSets: {
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVESSET */
 export declare const commentedDirectivesSet: Set<"use agnostic components" | "use agnostic conditions" | "use agnostic logics" | "use agnostic strategies" | "use client components" | "use client contexts" | "use client logics" | "use server components" | "use server functions" | "use server logics">;
 
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDMODULE */
+export declare type CommentedModule = (typeof commentedDirectives_commentedModules)[keyof typeof commentedDirectives_commentedModules];
+
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#RESOLVEDPUBLICDATA */
 export declare const commentVariablesData: {
     readonly libraryKey: "_XTSX_CORE_READONLY";
@@ -376,6 +379,7 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVEWITHNULL": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDMODULE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";
@@ -461,6 +465,7 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#REACTDIRECTIVEWITHNULL": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDMODULE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#JSEXTENSIONSSET": "";
