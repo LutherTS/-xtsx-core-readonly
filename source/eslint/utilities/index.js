@@ -263,10 +263,23 @@ export const validateCommentedDirective = (
 export const makeResolver = (
   /** @type {TsconfigResults} */ tsconfigResults,
 ) => {
+  // Gets the absolute tsconfig paths ...
+  const absoluteTsConfigPaths = getAbsoluteTsConfigPaths(tsconfigResults);
+
+  // ... to dynamically creates the resolver for the rule.
+  const resolver = makeResolverFromAbsoluteTsConfigPaths(absoluteTsConfigPaths);
+
+  return resolver;
+};
+
+/** @public */
+export const getAbsoluteTsConfigPaths = (
+  /** @type {TsconfigResults} */ tsconfigResults,
+) => {
   // Retrieves the paths from the governing tsconfig.json.
   const paths = tsconfigResults.config.compilerOptions?.paths ?? {};
 
-  // Dynamically creates the resolver for the rule.
+  // Turns the retrieved paths into their actual absolute versions.
   const tsconfigDirectoryPath = path.dirname(tsconfigResults.path);
   const absoluteTsConfigPaths = Object.entries(paths).reduce(
     (acc, [alias, targets]) => {
@@ -276,6 +289,13 @@ export const makeResolver = (
     /** @type {Record<string, string[]>} */ ({}),
   );
 
+  return absoluteTsConfigPaths;
+};
+
+/** @public */
+export const makeResolverFromAbsoluteTsConfigPaths = (
+  /** @type {Record<string, string[]>} */ absoluteTsConfigPaths,
+) => {
   const resolver = new ResolverFactory({
     extensions: tsExtensions, // needed to resolve TypeScript files (now only checks the commented directives of TS files)
     alias: absoluteTsConfigPaths, // needed to resolve aliased imports

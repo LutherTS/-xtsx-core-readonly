@@ -6,6 +6,6 @@ export { jsExtensions, jsExtensionsSet, tsOriginalExtensions, tsOriginalExtensio
 export { commentedDirectives, commentedDirectivesSet, commentedDirectives_commentedModules, commentedDirectives_tsExtensionsSets, commentedDirectives_reactDirectives, } from "./constants/commented-directives.js";
 export { commentedDirectives_allowedImports, commentedDirectives_blockedImports, commentedDirectives_rationales, } from "./constants/rationales/index.js";
 export { makeSpecificViolationMessage } from "./utilities/index.js";
-export { getTsExtensionFromFilename, getCommentedDirectiveFromSourceCode, getReactDirectiveFromSourceCode, validateCommentedDirective, makeResolver, handleDissimilarExport, } from "../eslint/utilities/index.js";
+export { getTsExtensionFromFilename, getCommentedDirectiveFromSourceCode, getReactDirectiveFromSourceCode, validateCommentedDirective, makeResolver, getAbsoluteTsConfigPaths, makeResolverFromAbsoluteTsConfigPaths, handleDissimilarExport, } from "../eslint/utilities/index.js";
 export { commentVariablesData } from "../comment-variables/public.js";
 export type { TsExtension, CommentedDirective, ReactDirective, ReactDirectiveWithNull, CommentedModule, } from "../types/index.ts";

@@ -66,6 +66,8 @@ export {
   getReactDirectiveFromSourceCode,
   validateCommentedDirective,
   makeResolver,
+  getAbsoluteTsConfigPaths,
+  makeResolverFromAbsoluteTsConfigPaths,
   handleDissimilarExport,
 } from "../eslint/utilities/index.js";
 

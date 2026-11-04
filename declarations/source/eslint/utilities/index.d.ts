@@ -28,6 +28,10 @@ export declare const validateCommentedDirective: (commentedDirective: CommentedD
 };
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER */
 export declare const makeResolver: (tsconfigResults: TsconfigResults) => ResolverFactory;
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#GETABSOLUTETSCONFIGPATHS */
+export declare const getAbsoluteTsConfigPaths: (tsconfigResults: TsconfigResults) => Record<string, string[]>;
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVERFROMABSOLUTETSCONFIGPATHS */
+export declare const makeResolverFromAbsoluteTsConfigPaths: (absoluteTsConfigPaths: Record<string, string[]>) => ResolverFactory;
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#HANDLEDISSIMILAREXPORT */
 export declare const handleDissimilarExport: (importingFileCommentedDirective: CommentedDirective, importedFileCommentedDirective: CommentedDirective, report: ImportRulesReport, loc: SourceLocation) => {
     readonly success: false;

@@ -402,6 +402,8 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#PUBLIC#GETREACTDIRECTIVEFROMSOURCECODE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#GETABSOLUTETSCONFIGPATHS": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVERFROMABSOLUTETSCONFIGPATHS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#HANDLEDISSIMILAREXPORT": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
@@ -488,6 +490,8 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#PUBLIC#GETREACTDIRECTIVEFROMSOURCECODE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#VALIDATECOMMENTEDDIRECTIVE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#GETABSOLUTETSCONFIGPATHS": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVERFROMABSOLUTETSCONFIGPATHS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#HANDLEDISSIMILAREXPORT": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULE": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#IMPORTRULESRULENAME": "";
@@ -574,6 +578,9 @@ export declare const dfaReadonlyPluginName: "dfa-readonly-plugin";
 
 declare const dissimilarExportMessageId: "dissimilarExportMessageId";
 
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#GETABSOLUTETSCONFIGPATHS */
+export declare const getAbsoluteTsConfigPaths: (tsconfigResults: TsconfigResults) => Record<string, string[]>;
+
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#GETCOMMENTEDDIRECTIVEFROMSOURCECODE */
 export declare const getCommentedDirectiveFromSourceCode: (sourceCode: SourceCode) => "use agnostic components" | "use agnostic conditions" | "use agnostic logics" | "use agnostic strategies" | "use client components" | "use client contexts" | "use client logics" | "use server components" | "use server functions" | "use server logics" | null;
 
@@ -635,6 +642,9 @@ export declare const jsExtensionsSet: Set<".cjs" | ".cjsx" | ".js" | ".jsx" | ".
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVER */
 export declare const makeResolver: (tsconfigResults: TsconfigResults) => ResolverFactory;
+
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKERESOLVERFROMABSOLUTETSCONFIGPATHS */
+export declare const makeResolverFromAbsoluteTsConfigPaths: (absoluteTsConfigPaths: Record<string, string[]>) => ResolverFactory;
 
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#MAKESPECIFICVIOLATIONMESSAGE */
 export declare const makeSpecificViolationMessage: <T extends CommentedDirective_2, U extends CommentedDirective_2, V extends string>(importingFileCommentedDirective: T, importedFileCommentedDirective: U, cannotMessage: V) => `In this context, ${{
