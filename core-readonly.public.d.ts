@@ -178,6 +178,20 @@ export declare const commentedDirectives_commentedModules: {
     readonly "use agnostic strategies": "Special Agnostic Strategies Module";
 };
 
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_LONGNAMES */
+export declare const commentedDirectives_longNames: {
+    readonly "use server logics": "Prime Server Logics";
+    readonly "use client logics": "Prime Client Logics";
+    readonly "use agnostic logics": "Prime Agnostic Logics";
+    readonly "use server components": "Lineal Server Components";
+    readonly "use client components": "Lineal Client Components";
+    readonly "use agnostic components": "Lineal Agnostic Components";
+    readonly "use server functions": "Special Server Functions";
+    readonly "use client contexts": "Special Client Contexts";
+    readonly "use agnostic conditions": "Special Agnostic Conditions";
+    readonly "use agnostic strategies": "Special Agnostic Strategies";
+};
+
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_RATIONALES */
 export declare const commentedDirectives_rationales: {
     readonly "use server logics": {
@@ -316,6 +330,20 @@ export declare const commentedDirectives_reactDirectives: {
     readonly "use agnostic strategies": null;
 };
 
+/** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_SHORTNAMES */
+export declare const commentedDirectives_shortNames: {
+    readonly "use server logics": "Server Logics";
+    readonly "use client logics": "Client Logics";
+    readonly "use agnostic logics": "Agnostic Logics";
+    readonly "use server components": "Server Components";
+    readonly "use client components": "Client Components";
+    readonly "use agnostic components": "Agnostic Components";
+    readonly "use server functions": "Server Functions";
+    readonly "use client contexts": "Client Contexts";
+    readonly "use agnostic conditions": "Agnostic Conditions";
+    readonly "use agnostic strategies": "Agnostic Strategies";
+};
+
 /** @public $COMMENT#_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_TSEXTENSIONSSETS */
 export declare const commentedDirectives_tsExtensionsSets: {
     readonly "use server logics": Set<".cts" | ".mts" | ".ts">;
@@ -392,6 +420,8 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVESSET": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_COMMENTEDMODULES": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_SHORTNAMES": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_LONGNAMES": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_TSEXTENSIONSSETS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_REACTDIRECTIVES": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_ALLOWEDIMPORTS": "";
@@ -480,6 +510,8 @@ export declare const commentVariablesData: {
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVESSET": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_COMMENTEDMODULES": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_SHORTNAMES": "";
+            readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_LONGNAMES": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_TSEXTENSIONSSETS": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_REACTDIRECTIVES": "";
             readonly "_XTSX_CORE_READONLY#PUBLIC#COMMENTEDDIRECTIVES_ALLOWEDIMPORTS": "";
