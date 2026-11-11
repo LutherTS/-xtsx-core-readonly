@@ -1,4 +1,8 @@
-import { modules } from "../../comment-variables/groups.js";
+import {
+  modules,
+  shortNames,
+  longNames,
+} from "../../comment-variables/groups.js";
 import {
   // commented directives
   USE_SERVER_LOGICS,
@@ -52,6 +56,36 @@ export const commentedDirectives_commentedModules = /** @type {const} */ ({
   [USE_CLIENT_CONTEXTS]: modules.useClientContexts.value,
   [USE_AGNOSTIC_CONDITIONS]: modules.useAgnosticConditions.value,
   [USE_AGNOSTIC_STRATEGIES]: modules.useAgnosticStrategies.value,
+});
+
+/* commentedDirectives_names */
+
+/** @public */
+export const commentedDirectives_shortNames = /** @type {const} */ ({
+  [USE_SERVER_LOGICS]: shortNames.useServerLogics.value,
+  [USE_CLIENT_LOGICS]: shortNames.useClientLogics.value,
+  [USE_AGNOSTIC_LOGICS]: shortNames.useAgnosticLogics.value,
+  [USE_SERVER_COMPONENTS]: shortNames.useServerComponents.value,
+  [USE_CLIENT_COMPONENTS]: shortNames.useClientComponents.value,
+  [USE_AGNOSTIC_COMPONENTS]: shortNames.useAgnosticComponents.value,
+  [USE_SERVER_FUNCTIONS]: shortNames.useServerFunctions.value,
+  [USE_CLIENT_CONTEXTS]: shortNames.useClientContexts.value,
+  [USE_AGNOSTIC_CONDITIONS]: shortNames.useAgnosticConditions.value,
+  [USE_AGNOSTIC_STRATEGIES]: shortNames.useAgnosticStrategies.value,
+});
+
+/** @public */
+export const commentedDirectives_longNames = /** @type {const} */ ({
+  [USE_SERVER_LOGICS]: longNames.useServerLogics.value,
+  [USE_CLIENT_LOGICS]: longNames.useClientLogics.value,
+  [USE_AGNOSTIC_LOGICS]: longNames.useAgnosticLogics.value,
+  [USE_SERVER_COMPONENTS]: longNames.useServerComponents.value,
+  [USE_CLIENT_COMPONENTS]: longNames.useClientComponents.value,
+  [USE_AGNOSTIC_COMPONENTS]: longNames.useAgnosticComponents.value,
+  [USE_SERVER_FUNCTIONS]: longNames.useServerFunctions.value,
+  [USE_CLIENT_CONTEXTS]: longNames.useClientContexts.value,
+  [USE_AGNOSTIC_CONDITIONS]: longNames.useAgnosticConditions.value,
+  [USE_AGNOSTIC_STRATEGIES]: longNames.useAgnosticStrategies.value,
 });
 
 /* commentedDirectives_tsExtensionsSets */

@@ -666,6 +666,90 @@
             "value": "Special Agnostic Strategies Module"
           }
         },
+        "shortNames": {
+          "useServerLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#SHORTNAMES#USESERVERLOGICS",
+            "value": "Server Logics"
+          },
+          "useClientLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#SHORTNAMES#USECLIENTLOGICS",
+            "value": "Client Logics"
+          },
+          "useAgnosticLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#SHORTNAMES#USEAGNOSTICLOGICS",
+            "value": "Agnostic Logics"
+          },
+          "useServerComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#SHORTNAMES#USESERVERCOMPONENTS",
+            "value": "Server Components"
+          },
+          "useClientComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#SHORTNAMES#USECLIENTCOMPONENTS",
+            "value": "Client Components"
+          },
+          "useAgnosticComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#SHORTNAMES#USEAGNOSTICCOMPONENTS",
+            "value": "Agnostic Components"
+          },
+          "useServerFunctions": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#SHORTNAMES#USESERVERFUNCTIONS",
+            "value": "Server Functions"
+          },
+          "useClientContexts": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#SHORTNAMES#USECLIENTCONTEXTS",
+            "value": "Client Contexts"
+          },
+          "useAgnosticConditions": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#SHORTNAMES#USEAGNOSTICCONDITIONS",
+            "value": "Agnostic Conditions"
+          },
+          "useAgnosticStrategies": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#SHORTNAMES#USEAGNOSTICSTRATEGIES",
+            "value": "Agnostic Strategies"
+          }
+        },
+        "longNames": {
+          "useServerLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#LONGNAMES#USESERVERLOGICS",
+            "value": "Prime Server Logics"
+          },
+          "useClientLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#LONGNAMES#USECLIENTLOGICS",
+            "value": "Prime Client Logics"
+          },
+          "useAgnosticLogics": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#LONGNAMES#USEAGNOSTICLOGICS",
+            "value": "Prime Agnostic Logics"
+          },
+          "useServerComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#LONGNAMES#USESERVERCOMPONENTS",
+            "value": "Lineal Server Components"
+          },
+          "useClientComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#LONGNAMES#USECLIENTCOMPONENTS",
+            "value": "Lineal Client Components"
+          },
+          "useAgnosticComponents": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#LONGNAMES#USEAGNOSTICCOMPONENTS",
+            "value": "Lineal Agnostic Components"
+          },
+          "useServerFunctions": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#LONGNAMES#USESERVERFUNCTIONS",
+            "value": "Special Server Functions"
+          },
+          "useClientContexts": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#LONGNAMES#USECLIENTCONTEXTS",
+            "value": "Special Client Contexts"
+          },
+          "useAgnosticConditions": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#LONGNAMES#USEAGNOSTICCONDITIONS",
+            "value": "Special Agnostic Conditions"
+          },
+          "useAgnosticStrategies": {
+            "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#LONGNAMES#USEAGNOSTICSTRATEGIES",
+            "value": "Special Agnostic Strategies"
+          }
+        },
         "rationales": {
           "serverLogicsServerLogics": {
             "key": "EN#COMPOSEDVARIABLESEXCLUSIVES#RUNTIMEVARIABLES#RATIONALES#SERVERLOGICSSERVERLOGICS",

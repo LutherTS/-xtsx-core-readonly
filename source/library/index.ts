@@ -48,6 +48,8 @@ export {
   commentedDirectives,
   commentedDirectivesSet,
   commentedDirectives_commentedModules,
+  commentedDirectives_shortNames,
+  commentedDirectives_longNames,
   commentedDirectives_tsExtensionsSets,
   commentedDirectives_reactDirectives,
 } from "./constants/commented-directives.js";

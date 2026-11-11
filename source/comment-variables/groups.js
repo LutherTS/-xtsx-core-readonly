@@ -18,6 +18,11 @@ export const groupReactDirectives = runtimeVariables.reactDirectives;
 
 export const modules = runtimeVariables.modules;
 
+/* names */
+
+export const shortNames = runtimeVariables.shortNames;
+export const longNames = runtimeVariables.longNames;
+
 /* rationales */
 
 export const rationales = runtimeVariables.rationales;
