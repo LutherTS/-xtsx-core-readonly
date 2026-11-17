@@ -1,4 +1,1 @@
-export declare const tsExtensionFailedDataId: "tsExtensionFailedDataId";
-export declare const reactDirectiveFailedDataId: "reactDirectiveFailedDataId";
-export declare const blockedImportDataId: "blockedImportDataId";
-export declare const dissimilarExportDataId: "dissimilarExportDataId";
+export declare const tsExtensionFailedDataId: "tsExtensionFailedDataId", reactDirectiveFailedDataId: "reactDirectiveFailedDataId", blockedImportDataId: "blockedImportDataId", dissimilarExportDataId: "dissimilarExportDataId";

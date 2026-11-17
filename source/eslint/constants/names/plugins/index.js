@@ -2,4 +2,6 @@ import { pluginNames } from "../../../../comment-variables/index.js";
 
 /* plugin names */
 
-export const dfaReadonlyName = pluginNames.dfaReadonly.value;
+export const {
+  dfaReadonly: { value: dfaReadonlyName },
+} = pluginNames;
