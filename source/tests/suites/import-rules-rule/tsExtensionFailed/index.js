@@ -1,6 +1,9 @@
 import { describe, it } from "node:test";
 
-import { typeScriptAndJSXCompatible as languageOptions } from "@lutherts/get-sourcecode";
+import {
+  typeScriptAndJSXCompatible as languageOptions,
+  noInlineConfig as linterOptions,
+} from "@lutherts/get-sourcecode";
 
 import { RuleTester } from "eslint";
 
@@ -22,7 +25,7 @@ import {
 
 /* tsExtensionFailedSuite */
 
-const ruleTester = new RuleTester({ languageOptions });
+const ruleTester = new RuleTester({ languageOptions, linterOptions });
 
 const folderPathValid =
   "./source/tests/suites/import-rules-rule/tsExtensionFailed/valid";
