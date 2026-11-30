@@ -50,8 +50,10 @@ const variations = /** @type {const} */ ({
 
 import { resolvedPublicData as coreReadonlyCommentVariablesData } from "./comments.config.public.mjs";
 
-import { commentVariablesData as errorHandlingCommentVariablesData } from "@lutherts/error-handling";
-import { commentVariablesData as getSourceCodeCommentVariablesData } from "@lutherts/get-sourcecode";
+// import { commentVariablesData as errorHandlingCommentVariablesData } from "@lutherts/error-handling";
+import errorHandlingCommentVariablesData from "@lutherts/error-handling/comments.config.public.json" with { type: "json" };
+// import { commentVariablesData as getSourceCodeCommentVariablesData } from "@lutherts/get-sourcecode";
+import getSourceCodeCommentVariablesData from "@lutherts/get-sourcecode/comments.config.public.json" with { type: "json" };
 
 const libraries = {
   [coreReadonlyCommentVariablesData.libraryKey]:

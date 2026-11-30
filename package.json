@@ -35,8 +35,8 @@
     "latest": "npm i @lutherts/error-handling@latest @lutherts/get-sourcecode@latest"
   },
   "dependencies": {
-    "@lutherts/error-handling": "^0.2.19",
-    "@lutherts/get-sourcecode": "^0.1.36",
+    "@lutherts/error-handling": "^0.2.21",
+    "@lutherts/get-sourcecode": "^0.1.38",
     "eslint": "^10.7.0",
     "get-tsconfig": "^5.0.0-beta.5",
     "oxc-resolver": "^11.24.2"
@@ -50,5 +50,8 @@
     "oxlint": "^1.73.0",
     "tsdown": "^0.22.7",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
+  },
+  "overrides": {
+    "minimatch": "^11.0.1"
   }
 }
