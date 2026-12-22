@@ -46,28 +46,32 @@ const variations = /** @type {const} */ ({
   }, // can be omitted // Defines the declarations directory and the root directory relative to this configuration file for the `comvar doc` command, which reapplies your library's public Comment Variables as documentation to the applicable exported members of your API.
 });
 
-/* libraries */
+/* libraryVariables */
 
 import { resolvedPublicData as coreReadonlyCommentVariablesData } from "./comments.config.public.mjs";
 
-// import { commentVariablesData as errorHandlingCommentVariablesData } from "@lutherts/error-handling";
 import errorHandlingCommentVariablesData from "@lutherts/error-handling/comments.config.public.json" with { type: "json" };
-// import { commentVariablesData as getSourceCodeCommentVariablesData } from "@lutherts/get-sourcecode";
 import getSourceCodeCommentVariablesData from "@lutherts/get-sourcecode/comments.config.public.json" with { type: "json" };
 
-const libraries = {
+const libraryVariables = {
   [coreReadonlyCommentVariablesData.libraryKey]:
-    coreReadonlyCommentVariablesData.libraryVariations.FR,
+    coreReadonlyCommentVariablesData.libraryVariations,
 
   [errorHandlingCommentVariablesData.libraryKey]:
-    errorHandlingCommentVariablesData.libraryVariations.EN,
+    errorHandlingCommentVariablesData.libraryVariations,
   [getSourceCodeCommentVariablesData.libraryKey]:
-    getSourceCodeCommentVariablesData.libraryVariations.EN,
-}; // can be omitted // enables internationalized JSDoc with compatible libraries
+    getSourceCodeCommentVariablesData.libraryVariations,
+}; // can be omitted
 
-/* sharedVariables */
+/* otherVariations */
 
-const sharedVariables = undefined; // can be omitted
+const otherVariations = {
+  variants: {
+    [EN]: ["en"],
+    [FR]: ["fr"],
+  },
+  variant: EN,
+};
 
 /* templateFunctions */
 
@@ -86,8 +90,8 @@ const config = {
   lintConfigImports,
   composedVariablesExclusives,
   variations,
-  libraries,
-  sharedVariables,
+  libraryVariables,
+  otherVariations,
   templateFunctions,
   runtimeVariables,
 };
